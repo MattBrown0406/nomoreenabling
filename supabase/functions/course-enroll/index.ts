@@ -375,7 +375,7 @@ serve(async (req) => {
 
     console.log('Successfully enrolled:', sanitizedEmail);
 
-    await enqueueSpineEvent("lead_captured", {
+    await enqueueSpineEvent("course_enrolled", {
       email: sanitizedEmail,
       name: sanitizedFirstName ?? null,
       props: { source: "course_enroll", course_name },

@@ -8,6 +8,7 @@ export type SpineEventName =
   | "contract_signed"
   | "cart_abandoned"
   | "lead_captured"
+  | "course_enrolled"
   | "checklist_downloaded";
 
 export interface SpinePayload {

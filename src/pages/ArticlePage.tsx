@@ -23,6 +23,7 @@ import PersonJsonLd from "@/components/seo/PersonJsonLd";
 import { useInitialArticleContent } from "@/lib/articleContentContext";
 import CoachingInterventionCTA from "@/components/CoachingInterventionCTA";
 import CommercialIntentCTA from "@/components/CommercialIntentCTA";
+import SoberHelplineAppBanner from "@/components/ads/SoberHelplineAppBanner";
 import { trackFunnelEvent } from "@/lib/funnelAnalytics";
 import LeadMagnetCard from "@/components/LeadMagnetCard";
 import SoberHelplineBridgeCallout from "@/components/blog/SoberHelplineBridgeCallout";
@@ -938,6 +939,10 @@ const ArticlePage = () => {
                     />
                   </div>
                 )}
+
+                <div className="mb-8">
+                  <SoberHelplineAppBanner />
+                </div>
 
                 <div className="flex items-center gap-2 mb-8 pb-6 border-b border-border flex-wrap">
                   <span className="text-sm text-muted-foreground mr-2">Share:</span>

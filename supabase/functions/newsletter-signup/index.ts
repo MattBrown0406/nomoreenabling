@@ -148,7 +148,7 @@ const requestMailchimpDoubleOptIn = async (
     const memberResponse = await mailchimpRequest(memberUrl, apiKey, { method: 'GET' });
     if (memberResponse.ok) {
       const member = await memberResponse.json().catch(() => ({})) as { id?: string; status?: string };
-      if (member.status === 'unsubscribed' || member.status === 'archived') {
+      if (member.status === 'unsubscribed' || member.status === 'archived' || member.status === 'transactional') {
         // Re-request double opt-in; Mailchimp sends a fresh confirmation email
         // when a previously unsubscribed member is moved back to pending.
         const resubscribe = await mailchimpRequest(memberUrl, apiKey, {
