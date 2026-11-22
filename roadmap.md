@@ -5,6 +5,9 @@
 
 # Article publication
 
+- [x] Prepare and verify the November 22 sleep-and-worry article with its symbolic illustration.
+- [ ] Publish the November 22 article and confirm it on the live site.
+
 - [x] Prepare the November 20 in-law boundaries article and symbolic illustration.
 - [x] Verify the November 20 article on desktop and mobile.
 - [ ] Publish the November 20 article and confirm it on the live site.

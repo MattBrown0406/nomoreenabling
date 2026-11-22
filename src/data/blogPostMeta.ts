@@ -200,6 +200,7 @@ import settingBoundariesSpouseImage from "@/assets/setting-boundaries-with-an-ad
 import settingBoundariesAdultChildImage from "@/assets/setting-boundaries-with-an-addicted-adult-child.jpg";
 import settingBoundariesSiblingImage from "@/assets/setting-boundaries-with-an-addicted-sibling.jpg";
 import settingBoundariesInLawImage from "@/assets/setting-boundaries-with-an-addicted-in-law.jpg";
+import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-one.jpg.asset.json";
 
 export interface BlogPostMeta {
   id: string;
@@ -216,6 +217,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "cant-sleep-worrying-about-addicted-loved-one",
+    title: "Can't Sleep Worrying About an Addicted Loved One? How to Rest When Your Mind Won't Stop",
+    excerpt: "Can't sleep worrying about an addicted loved one? Learn why addiction steals a family's rest and practical steps to reclaim your nights without enabling.",
+    category: "Anxiety",
+    categories: ["Anxiety", "Boundaries", "Family Dynamics"],
+    readTime: "6 min read",
+    date: "November 22, 2026",
+    image: sleepWorryImage.url,
+    slug: "cant-sleep-worrying-about-addicted-loved-one",
+    metaTitle: "Can't Sleep Worrying About an Addicted Loved One?",
+    metaDescription: "Can't sleep worrying about an addicted loved one? Learn why addiction steals a family's rest and practical steps to reclaim your nights without enabling.",
+  },
   {
     id: "setting-boundaries-with-an-addicted-in-law",
     title: "Setting Boundaries with an Addicted In-Law: A Guide for Families Caught in the Middle",
