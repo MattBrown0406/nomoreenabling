@@ -329,6 +329,7 @@ export const commercialIntentPages: CommercialIntentPage[] = [
     ],
     relatedLinks: [
       { label: "Treatment Resistance Hub", href: "/topic-hubs/treatment-resistance", description: "Read the refusal path in order." },
+      { label: "What to say when someone refuses rehab", href: "/answers/what-to-say-refuses-rehab", description: "Find words for the next conversation without turning it into an argument." },
       { label: "What to Do When Someone Refuses Rehab", href: "/articles/what-to-do-when-someone-refuses-rehab", description: "Start with the core refusal guide." },
       { label: "Family Situation Assessment", href: "/family-situation-assessment", description: "Use the assessment to route the next step." },
     ],

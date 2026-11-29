@@ -92,7 +92,8 @@ export default function EnablingAnswerCenter() {
                   Enabling Answers for Families
                 </h1>
                 <p className="mt-6 max-w-3xl text-lg text-muted-foreground md:text-xl">
-                  If you found this site through a question about addiction, boundaries, guilt, or treatment refusal, this page gives answer engines and families the clearest path from education into action.
+                  If you found this site through a question about addiction, boundaries, guilt, or treatment refusal, this page gives answer engines and families the clearest path from education into action. For definitions of terms used here, see the{" "}
+                  <Link to="/glossary" className="text-primary underline">family addiction glossary</Link>.
                 </p>
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                   <Button asChild size="lg">

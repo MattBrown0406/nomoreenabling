@@ -14,6 +14,8 @@ interface CommercialHowToSource {
 export interface AeoAnswer {
   id: string;
   question: string;
+  useQuestionAsTitle?: boolean;
+  resourceContext?: { title: string; description: string };
   shortAnswer: string;
   datePublished: string;
   category: string;
@@ -104,6 +106,7 @@ export const aeoAnswers: AeoAnswer[] = [
   },
   {
     id: "money-help",
+    useQuestionAsTitle: true,
     datePublished: "2026-05-09",
     question: "Should I give money to someone with addiction?",
     shortAnswer: "Money becomes enabling when it removes consequences, funds instability, or keeps the person from facing the reality of the addiction. Recovery-supporting help should be specific, transparent, and tied to treatment or safety.",
@@ -116,6 +119,7 @@ export const aeoAnswers: AeoAnswer[] = [
   },
   {
     id: "pay-rent",
+    useQuestionAsTitle: true,
     datePublished: "2026-05-09",
     question: "Should I pay rent for my addicted adult child?",
     shortAnswer: "Paying rent may be enabling when it preserves active addiction without treatment, accountability, or a recovery plan. Housing support needs clear conditions and safety limits.",
@@ -123,7 +127,11 @@ export const aeoAnswers: AeoAnswer[] = [
     href: "/articles/paying-rent-for-addicted-adult-child",
     nextStep: "Review the parent path before another housing decision.",
     tags: ["rent", "adult child", "money", "housing"],
-    concern: "Housing support is becoming the family's main leverage point.",
+    concern: "Before promising next month’s rent, ask what you can afford, what your adult child is counting on, and when you will revisit the arrangement.",
+    resourceContext: {
+      title: "If alcohol is part of the picture",
+      description: "NIAAA explains alcohol use disorder and its treatment. It does not recommend paying or withholding rent. The questions above are for planning a family conversation, not a medical rule about housing.",
+    },
     revenuePath: "coaching",
   },
   {
@@ -176,6 +184,7 @@ export const aeoAnswers: AeoAnswer[] = [
   },
   {
     id: "spouse-addiction",
+    useQuestionAsTitle: true,
     datePublished: "2026-05-09",
     question: "How do I set boundaries with an addicted spouse?",
     shortAnswer: "Spouse boundaries must protect safety, money, children, emotional stability, and truth. A boundary is what you will do if the pattern continues, not a threat to control your partner.",
@@ -183,6 +192,10 @@ export const aeoAnswers: AeoAnswer[] = [
     href: "/topic-hubs/spouse-partner-addiction",
     nextStep: "Use the spouse or partner hub before the next confrontation.",
     tags: ["spouse", "partner", "boundaries", "children"],
+    resourceContext: {
+      title: "If your concern is about drinking",
+      description: "NIAAA explains alcohol use disorder. The boundary examples on this page are practical guidance, not NIAAA recommendations about your relationship.",
+    },
     concern: "The addiction is affecting partnership, parenting, money, trust, and emotional safety.",
     revenuePath: "coaching",
   },
@@ -506,6 +519,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     expandedAnswer: "A boundary is not a speech, a threat, or a way to control another person. It defines your own action if a behavior continues. In addiction families, boundaries work best when they are specific, realistic, and connected to follow-through.",
     relatedLinks: [
       { label: "Family Support Guide", href: "/family-support-guide" },
+      { label: "How do I set boundaries with an addicted spouse?", href: "/answers/spouse-addiction" },
       { label: "Boundaries Course", href: "/boundaries-course" },
     ],
   },
@@ -565,6 +579,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     plainDefinition: "A natural consequence is the real-world result of a person's behavior when the family does not intercept it.",
     expandedAnswer: "Natural consequences are not punishments created by the family. They are the effects of missed obligations, broken trust, unpaid bills, unsafe behavior, or treatment refusal when rescue does not erase reality.",
     relatedLinks: [
+      { label: "Should I give money to someone with addiction?", href: "/answers/money-help" },
       { label: "Consequences vs Lectures", href: "/articles/consequences-vs-lectures-addiction" },
       { label: "Helping or Enabling?", href: "/helping-or-enabling" },
     ],

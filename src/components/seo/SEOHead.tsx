@@ -15,6 +15,7 @@ interface SEOHeadProps {
   articleAuthor?: string;
   keywords?: string;
   noindex?: boolean;
+  omitTitleSuffix?: boolean;
 }
 
 const SEOHead = ({
@@ -29,12 +30,13 @@ const SEOHead = ({
   articleAuthor = "Matt Brown",
   keywords,
   noindex = false,
+  omitTitleSuffix = false,
 }: SEOHeadProps) => {
   const location = useLocation();
 
   const buildTitle = () => {
     const suffix = " | No More Enabling";
-    if (title.includes("No More Enabling")) return title;
+    if (omitTitleSuffix || title.includes("No More Enabling")) return title;
     return `${title}${suffix}`;
   };
 

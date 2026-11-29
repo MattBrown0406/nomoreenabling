@@ -152,6 +152,7 @@ export default function AnswerDetail() {
     <div className="min-h-screen bg-background flex flex-col">
       <SEOHead
         title={answer.question}
+        omitTitleSuffix={answer.useQuestionAsTitle}
         description={answer.shortAnswer}
         canonicalUrl={canonicalUrl}
         keywords={`${answer.question}, ${answer.tags.join(", ")}, addiction family answer`}
@@ -251,6 +252,8 @@ export default function AnswerDetail() {
 
               <TrustedResourceList
                 resources={trustedResources}
+                title={answer.resourceContext?.title}
+                description={answer.resourceContext?.description}
                 source="answer_detail"
                 trackingContext={{
                   answer_id: answer.id,
