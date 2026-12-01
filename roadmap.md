@@ -5,6 +5,10 @@
 
 # Article publication
 
+- [x] Prepare the November 30 drug-testing article and matching symbolic illustration.
+- [x] Verify the November 30 article on desktop and mobile and request publication.
+- [ ] Confirm the November 30 article live after the scheduled deployment finishes.
+
 - [x] Prepare and verify the November 22 sleep-and-worry article with its symbolic illustration.
 - [ ] Publish the November 22 article and confirm it on the live site.
 

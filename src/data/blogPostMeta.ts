@@ -201,6 +201,7 @@ import settingBoundariesAdultChildImage from "@/assets/setting-boundaries-with-a
 import settingBoundariesSiblingImage from "@/assets/setting-boundaries-with-an-addicted-sibling.jpg";
 import settingBoundariesInLawImage from "@/assets/setting-boundaries-with-an-addicted-in-law.jpg";
 import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-one.jpg.asset.json";
+import drugTestingRecoveryImage from "@/assets/drug-testing-loved-one-in-recovery-support-or-enabling.jpg";
 
 export interface BlogPostMeta {
   id: string;
@@ -217,6 +218,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "drug-testing-loved-one-in-recovery-support-or-enabling",
+    title: "Drug Testing a Loved One in Recovery: Accountability Tool or Enabling in Disguise?",
+    excerpt: "Is drug testing a loved one in recovery support or enabling? Learn how to use home drug tests with clear agreements, calm follow-through, and an exit plan.",
+    category: "Recovery",
+    categories: ["Recovery", "Boundaries", "Enabling"],
+    readTime: "6 min read",
+    date: "November 30, 2026",
+    image: drugTestingRecoveryImage,
+    slug: "drug-testing-loved-one-in-recovery-support-or-enabling",
+    metaTitle: "Drug Testing a Loved One in Recovery: Support or Enabling?",
+    metaDescription: "Is drug testing a loved one in recovery support or enabling? Learn how to use home drug tests with clear agreements, calm follow-through, and an exit plan.",
+  },
   {
     id: "cant-sleep-worrying-about-addicted-loved-one",
     title: "Can't Sleep Worrying About an Addicted Loved One? How to Rest When Your Mind Won't Stop",
