@@ -201,6 +201,7 @@ import settingBoundariesAdultChildImage from "@/assets/setting-boundaries-with-a
 import settingBoundariesSiblingImage from "@/assets/setting-boundaries-with-an-addicted-sibling.jpg";
 import settingBoundariesInLawImage from "@/assets/setting-boundaries-with-an-addicted-in-law.jpg";
 import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-one.jpg.asset.json";
+import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import drugTestingRecoveryImage from "@/assets/drug-testing-loved-one-in-recovery-support-or-enabling.jpg";
 
 export interface BlogPostMeta {
@@ -218,6 +219,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "gifts-for-an-addicted-loved-one-holiday-giving-without-enabling",
+    title: "Gifts for an Addicted Loved One: How to Give This Holiday Season Without Enabling",
+    excerpt: "Wondering what gifts for an addicted loved one are safe this holiday? Learn which gifts can quietly enable addiction and how to give with love, not fear.",
+    category: "Enabling",
+    categories: ["Enabling", "Boundaries", "Family Dynamics"],
+    readTime: "6 min read",
+    date: "December 1, 2026",
+    image: holidayGiftsImage.url,
+    slug: "gifts-for-an-addicted-loved-one-holiday-giving-without-enabling",
+    metaTitle: "Gifts for an Addicted Loved One: Give Without Enabling",
+    metaDescription: "Wondering what gifts for an addicted loved one are safe this holiday? Learn which gifts can quietly enable addiction and how to give with love, not fear.",
+  },
   {
     id: "drug-testing-loved-one-in-recovery-support-or-enabling",
     title: "Drug Testing a Loved One in Recovery: Accountability Tool or Enabling in Disguise?",
