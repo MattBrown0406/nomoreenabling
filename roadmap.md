@@ -7,7 +7,7 @@
 
 - [x] Prepare the December 5 grandparents article and matching symbolic illustration.
 - [x] Verify the December 5 article on desktop and mobile and request publication.
-- [ ] Confirm the December 5 article on the live site; deployment is still in progress.
+- [x] Confirm the December 5 article, date, and illustration on the live site.
 
 - [x] Prepare the November 30 drug-testing article and matching symbolic illustration.
 - [x] Verify the November 30 article on desktop and mobile and request publication.
