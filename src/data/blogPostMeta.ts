@@ -202,6 +202,7 @@ import settingBoundariesSiblingImage from "@/assets/setting-boundaries-with-an-a
 import settingBoundariesInLawImage from "@/assets/setting-boundaries-with-an-addicted-in-law.jpg";
 import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-one.jpg.asset.json";
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
+import grandparentsBoundariesImage from "@/assets/grandparents-enabling-addiction-protect-grandkids-without-rescuing-parent.jpg.asset.json";
 import drugTestingRecoveryImage from "@/assets/drug-testing-loved-one-in-recovery-support-or-enabling.jpg";
 
 export interface BlogPostMeta {
@@ -219,6 +220,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "grandparents-enabling-addiction-protect-grandkids-without-rescuing-parent",
+    title: "Grandparents Enabling Addiction: How to Protect Your Grandkids Without Rescuing Their Parent",
+    excerpt: "Grandparents enabling addiction often start by protecting grandkids. Learn how to keep the kids safe without rescuing their parent from the fallout of using.",
+    category: "Enabling",
+    categories: ["Enabling", "Boundaries", "Family Dynamics"],
+    readTime: "6 min read",
+    date: "December 5, 2026",
+    image: grandparentsBoundariesImage.url,
+    slug: "grandparents-enabling-addiction-protect-grandkids-without-rescuing-parent",
+    metaTitle: "Grandparents Enabling Addiction: Protect Your Grandkids",
+    metaDescription: "Grandparents enabling addiction often start by protecting grandkids. Learn how to keep the kids safe without rescuing their parent from the fallout of using.",
+  },
   {
     id: "gifts-for-an-addicted-loved-one-holiday-giving-without-enabling",
     title: "Gifts for an Addicted Loved One: How to Give This Holiday Season Without Enabling",

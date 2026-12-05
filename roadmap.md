@@ -5,16 +5,20 @@
 
 # Article publication
 
+- [x] Prepare the December 5 grandparents article and matching symbolic illustration.
+- [x] Verify the December 5 article on desktop and mobile and request publication.
+- [ ] Confirm the December 5 article on the live site; deployment is still in progress.
+
 - [x] Prepare the November 30 drug-testing article and matching symbolic illustration.
 - [x] Verify the November 30 article on desktop and mobile and request publication.
-- [ ] Confirm the November 30 article live after the scheduled deployment finishes.
+- [x] Confirm the November 30 article live after the scheduled deployment finishes.
 
 - [x] Prepare and verify the November 22 sleep-and-worry article with its symbolic illustration.
-- [ ] Publish the November 22 article and confirm it on the live site.
+- [x] Publish the November 22 article and confirm it on the live site.
 
 - [x] Prepare the November 20 in-law boundaries article and symbolic illustration.
 - [x] Verify the November 20 article on desktop and mobile.
-- [ ] Publish the November 20 article and confirm it on the live site.
+- [x] Publish the November 20 article and confirm it on the live site.
 
 - [x] Prepare the November 18 sibling-boundaries article and symbolic illustration.
 - [x] Verify the November 18 article on desktop and mobile and request publication.
