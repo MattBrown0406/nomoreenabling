@@ -36,6 +36,13 @@
       "when": 1794934780373,
       "tag": "0004_tighten_tracking_insert_policies",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796597891419,
+      "tag": "0005_scope_press_feed_public_read",
+      "breakpoints": true
     }
   ]
 }
