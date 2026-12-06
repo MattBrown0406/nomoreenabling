@@ -203,6 +203,7 @@ import settingBoundariesInLawImage from "@/assets/setting-boundaries-with-an-add
 import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-one.jpg.asset.json";
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
+import holidayCodependencyImage from "@/assets/codependency-during-the-holidays-family-roles-addiction.jpg.asset.json";
 import grandparentsBoundariesImage from "@/assets/grandparents-enabling-addiction-protect-grandkids-without-rescuing-parent.jpg.asset.json";
 import drugTestingRecoveryImage from "@/assets/drug-testing-loved-one-in-recovery-support-or-enabling.jpg";
 
@@ -221,6 +222,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "codependency-during-the-holidays-family-roles-addiction",
+    title: "Codependency During the Holidays: Why Old Family Roles Return and How to Step Out",
+    excerpt: "Codependency during the holidays pulls families back into old roles around addiction. Learn to spot your role and step out of it with love this season.",
+    category: "Codependency",
+    categories: ["Codependency", "Family Dynamics", "Boundaries"],
+    readTime: "6 min read",
+    date: "December 6, 2026",
+    image: holidayCodependencyImage.url,
+    slug: "codependency-during-the-holidays-family-roles-addiction",
+    metaTitle: "Codependency During the Holidays: Step Out of Old Roles",
+    metaDescription: "Codependency during the holidays pulls families back into old roles around addiction. Learn to spot your role and step out of it with love this season.",
+  },
   {
     id: "grandparents-raising-grandchildren-addiction",
     title: "Grandparents Raising Grandchildren Because of Addiction: \"We Thought We Were Done Raising Kids\"",

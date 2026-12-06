@@ -1,6 +1,7 @@
 export type ArticleContentModule = { default: string };
 
 export const articleContentLoaders: Record<string, () => Promise<ArticleContentModule>> = {
+  "codependency-during-the-holidays-family-roles-addiction": () => import("./article-content/codependency-during-the-holidays-family-roles-addiction"),
   "grandparents-raising-grandchildren-addiction": () => import("./article-content/grandparents-raising-grandchildren-addiction"),
   "grandparents-enabling-addiction-protect-grandkids-without-rescuing-parent": () => import("./article-content/grandparents-enabling-addiction-protect-grandkids-without-rescuing-parent"),
   "gifts-for-an-addicted-loved-one-holiday-giving-without-enabling": () => import("./article-content/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling"),

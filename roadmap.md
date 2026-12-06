@@ -5,6 +5,10 @@
 
 # Article publication
 
+- [x] Prepare the December 6 holiday codependency article and symbolic illustration.
+- [x] Verify the holiday codependency article on desktop and mobile and request publication.
+- [ ] Confirm the holiday codependency article on the live site after publication completes.
+
 - [x] Prepare the December 5 grandparents article and matching symbolic illustration.
 - [x] Verify the December 5 article on desktop and mobile and request publication.
 - [x] Confirm the December 5 article, date, and illustration on the live site.
