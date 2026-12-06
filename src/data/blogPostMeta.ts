@@ -202,6 +202,7 @@ import settingBoundariesSiblingImage from "@/assets/setting-boundaries-with-an-a
 import settingBoundariesInLawImage from "@/assets/setting-boundaries-with-an-addicted-in-law.jpg";
 import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-one.jpg.asset.json";
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
+import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
 import grandparentsBoundariesImage from "@/assets/grandparents-enabling-addiction-protect-grandkids-without-rescuing-parent.jpg.asset.json";
 import drugTestingRecoveryImage from "@/assets/drug-testing-loved-one-in-recovery-support-or-enabling.jpg";
 
@@ -220,6 +221,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "grandparents-raising-grandchildren-addiction",
+    title: "Grandparents Raising Grandchildren Because of Addiction: \"We Thought We Were Done Raising Kids\"",
+    excerpt: "Grandparents raising grandchildren because of addiction carry a heavy load. Learn how the whole family can share it, set roles, and keep the kids steady.",
+    category: "Family Dynamics",
+    categories: ["Family Dynamics", "Family Support", "Boundaries"],
+    readTime: "7 min read",
+    date: "December 6, 2026",
+    image: grandparentsRaisingImage.url,
+    slug: "grandparents-raising-grandchildren-addiction",
+    metaTitle: "Grandparents Raising Grandchildren Because of Addiction",
+    metaDescription: "Grandparents raising grandchildren because of addiction carry a heavy load. Learn how the whole family can share it, set roles, and keep the kids steady.",
+  },
   {
     id: "grandparents-enabling-addiction-protect-grandkids-without-rescuing-parent",
     title: "Grandparents Enabling Addiction: How to Protect Your Grandkids Without Rescuing Their Parent",
