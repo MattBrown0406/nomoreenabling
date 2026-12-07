@@ -376,7 +376,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "November 8, 2026",
     image: overfunctioningUnderfunctioningImage,
     slug: "overfunctioning-underfunctioning-addiction-families-codependency",
-    metaTitle: "Overfunctioning in Addiction Families: Doing More, Getting Less",
+    metaTitle: "Overfunctioning and Underfunctioning in Addiction Families",
     metaDescription: "Doing everything while your addicted loved one does less? Learn how overfunctioning in addiction families fuels enabling and how to step back with love.",
   },
   {
@@ -519,7 +519,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "October 24, 2026",
     image: losingYourselfReclaimLifeImage,
     slug: "losing-yourself-loved-ones-addiction-reclaim-your-life",
-    metaTitle: "Losing Yourself in a Loved One's Addiction: Reclaim Your Life",
+    metaTitle: "Losing Yourself in a Loved One's Addiction",
     metaDescription: "Lost yourself in a loved one's addiction? Learn the signs, why it happens, and gentle, practical steps to reclaim your life without abandoning the person you love.",
   },
   {
@@ -1301,7 +1301,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Feb 9, 2026",
     image: flexibilityEnablingAddictionImage,
     slug: "flexibility-enabling-addiction-families",
-    metaTitle: "How Families Use Flexibility to Avoid Conflict—and Create More Chaos | No More Enabling",
+    metaTitle: "When Family Flexibility Turns Into Enabling Addiction",
     metaDescription: "Families pride themselves on being flexible—but in addiction, flexibility often becomes over-accommodation. Learn how moving boundaries creates instability and how predictability restores clarity.",
   },
   {
@@ -1314,7 +1314,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Feb 8, 2026",
     image: helpingVsSacrificingAddictionImage,
     slug: "helping-vs-sacrificing-addiction-families",
-    metaTitle: "Helping vs Sacrificing Addiction: Why Families Lose Themselves | No More Enabling",
+    metaTitle: "Helping vs. Sacrificing: Why Families Lose Themselves",
     metaDescription: "Many families confuse helping with sacrificing in addiction. Learn why self-erasure doesn't create change—and how to support without losing yourself in the process.",
   },
   {
@@ -1340,7 +1340,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Feb 6, 2026",
     image: rewardingChaosAddictionImage,
     slug: "rewarding-chaos-addiction-families-guilt",
-    metaTitle: "Rewarding Chaos Addiction: How Families Reinforce Crisis Behavior | No More Enabling",
+    metaTitle: "Rewarding Chaos: How Families Reinforce Addiction Crises",
     metaDescription: "Learn how families accidentally reward chaos in addiction, why crisis gets attention while stability is ignored, and how to shift reinforcement without guilt.",
   },
   {
@@ -1353,7 +1353,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Feb 4, 2026",
     image: monitoringVsHelpingAddictionImage,
     slug: "monitoring-vs-helping-addiction-burnout",
-    metaTitle: "Monitoring vs Helping Addiction: Why Surveillance Burns Out Families | No More Enabling",
+    metaTitle: "Monitoring vs. Helping: Why Surveillance Burns Families Out",
     metaDescription: "Learn how families confuse monitoring with helping in addiction, why surveillance increases anxiety and enables, and how boundaries replace the need to check.",
   },
   {
@@ -1366,7 +1366,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Feb 3, 2026",
     image: chronicStressFamiliesAddictionImage,
     slug: "chronic-stress-families-addiction-burnout",
-    metaTitle: "Chronic Stress Families Addiction: When Exhaustion Becomes Normal | No More Enabling",
+    metaTitle: "Chronic Stress and Burnout in Addiction Families",
     metaDescription: "Learn how families normalize stress until exhaustion feels like the baseline, why burnout fuels enabling, and how rest makes boundary-setting possible.",
   },
   {
@@ -1379,7 +1379,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Jan 28, 2026",
     image: familySilenceAddictionImage,
     slug: "family-silence-addiction-loyalty-enabling",
-    metaTitle: "Family Silence Addiction: Why Loyalty Through Silence Enables | No More Enabling",
+    metaTitle: "Family Silence and Addiction: When Loyalty Enables",
     metaDescription: "Learn how families mistake loyalty for silence in addiction, why keeping secrets protects addiction not people, and how to choose honesty without betrayal.",
   },
   {
@@ -1392,7 +1392,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Jan 27, 2026",
     image: stoppingRescuingGuiltImage,
     slug: "stopping-rescuing-addiction-guilt-boundaries",
-    metaTitle: "Stopping Rescuing Addiction: Why Guilt When Setting Boundaries Lies | No More Enabling",
+    metaTitle: "Stop Rescuing Addiction: Why the Guilt Is Lying to You",
     metaDescription: "Families feel mean when they stop rescuing. Learn why guilt when setting boundaries in addiction is misleading and how to hold limits without self-blame.",
   },
   {
@@ -1405,7 +1405,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Jan 26, 2026",
     image: helpingTurnsOverfunctioningImage,
     slug: "helping-turns-overfunctioning-families-addiction",
-    metaTitle: "Overfunctioning in Families Addiction: Why Doing Too Much Enables | No More Enabling",
+    metaTitle: "Overfunctioning: How Doing Too Much Enables Addiction",
     metaDescription: "Learn how families drift into overfunctioning without realizing it, why doing too much enables addiction, and how to restore healthy responsibility balance.",
   },
   {
@@ -1522,7 +1522,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Jan 16, 2026",
     image: anxietyDisordersEnablingImage,
     slug: "anxiety-disorders-enabling-fear-family-decisions",
-    metaTitle: "Anxiety Disorders and Enabling: How Fear Takes Over Family Decisions | No More Enabling",
+    metaTitle: "Anxiety and Enabling: How Fear Drives Family Decisions",
     metaDescription: "When anxiety disorders are part of the picture, families often confuse support with protection. Learn how fear-based enabling works—and how boundaries create real stability.",
   },
   {
@@ -1535,7 +1535,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Jan 14, 2026",
     image: helpingStartsHurtingImage,
     slug: "helping-starts-hurting-enabling-addiction",
-    metaTitle: "When Helping Starts Hurting: How Good Intentions Fuel Addiction | No More Enabling",
+    metaTitle: "When Helping Starts Hurting: Good Intentions and Addiction",
     metaDescription: "Most families don't realize they're enabling addiction because what they're doing looks like love. Learn how good intentions can keep addiction alive—and how clarity creates real change.",
   },
   {
@@ -1587,7 +1587,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Jan 8, 2026",
     image: codependencyFearSurvivalImage,
     slug: "codependency-fear-survival",
-    metaTitle: "Codependency Isn't About Control—It's About Fear and Survival | No More Enabling",
+    metaTitle: "Codependency Isn't About Control. It's About Fear.",
     metaDescription: "Understand why codependency develops as a survival response to chaos. Learn how families can unwind fear-based patterns and set healthy boundaries.",
   },
   {
@@ -1600,7 +1600,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Jan 7, 2026",
     image: lettingGoNotAbandonmentImage,
     slug: "letting-go-is-not-abandonment",
-    metaTitle: "Letting Go Is Not Abandonment—It's How Families Stop Disappearing | No More Enabling",
+    metaTitle: "Letting Go Is Not Abandonment in Addiction Families",
     metaDescription: "Discover why letting go is not abandonment but the path to reclaiming yourself. Learn how families can disengage from enabling without cruelty or harm.",
   },
   {
@@ -1613,7 +1613,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Jan 6, 2026",
     image: lettingGoAbandonmentImage,
     slug: "letting-go-without-abandoning-enabling",
-    metaTitle: "Letting Go Without Abandoning: What Families Get Wrong About Enabling | No More Enabling",
+    metaTitle: "Letting Go Without Abandoning: What Families Get Wrong",
     metaDescription: "Learn the difference between enabling and healthy support. Discover how families can let go without abandoning their loved ones struggling with addiction.",
   },
   {
@@ -1626,7 +1626,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Jan 4, 2026",
     image: anxietyAddictionConversationsImage,
     slug: "anxiety-addiction-calm-conversations",
-    metaTitle: "Anxiety and Addiction — Why Calm Conversations Rarely Stay Calm | No More Enabling",
+    metaTitle: "Anxiety and Addiction: Why Calm Talks Rarely Stay Calm",
     metaDescription: "Learn why anxiety derails conversations about addiction and how families can shift from reactive discussions to intentional, regulated communication.",
   },
   {
@@ -1639,7 +1639,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Jan 3, 2026",
     image: codependencyEnduranceLoveImage,
     slug: "families-confuse-endurance-with-love-codependency",
-    metaTitle: "Why Families Confuse Endurance With Love—and How Codependency Keeps Them Stuck | No More Enabling",
+    metaTitle: "Endurance Isn't Love: How Codependency Keeps Families Stuck",
     metaDescription: "Discover why endurance is not the same as love and how codependency keeps families stuck in unhealthy patterns. Learn how to break free without shame.",
   },
   {
@@ -1652,7 +1652,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Jan 1, 2026",
     image: emotionalDistanceFamiliesImage,
     slug: "emotional-distance-before-families-seek-help",
-    metaTitle: "Why Emotional Distance Often Increases Before Families Seek Help | No More Enabling",
+    metaTitle: "Why Emotional Distance Grows Before Families Seek Help",
     metaDescription: "Discover why families often seek help when they feel emotionally disconnected, not overwhelmed. Learn how rebuilding connection begins with acknowledging the distance.",
   },
   {
@@ -1665,7 +1665,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 31, 2025",
     image: addictionChangesCommunicationImage,
     slug: "addiction-changes-family-communication",
-    metaTitle: "How Addiction Changes Family Communication Without Anyone Intending It To | No More Enabling",
+    metaTitle: "How Addiction Changes Family Communication",
     metaDescription: "Discover how addiction silently alters family communication patterns. Learn how restoring honesty and authenticity can be the first step toward healing.",
   },
   {
@@ -1678,7 +1678,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 31, 2025",
     image: helpingTurnsOverfunctioningImage,
     slug: "helping-turns-into-overfunctioning",
-    metaTitle: "How Helping Slowly Turns Into Overfunctioning—and How Families Find Their Way Back | No More Enabling",
+    metaTitle: "How Helping Turns Into Overfunctioning and the Way Back",
     metaDescription: "Discover how enabling develops gradually from care into obligation. Learn how families can restore balance, regain identity, and support recovery without overfunctioning.",
   },
   {
@@ -1691,7 +1691,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 28, 2025",
     image: addictionFamilyCommunicationImage,
     slug: "addiction-reshapes-family-communication",
-    metaTitle: "How Addiction Reshapes Family Communication Without Anyone Noticing | No More Enabling",
+    metaTitle: "How Addiction Quietly Reshapes Family Communication",
     metaDescription: "Discover how addiction quietly rewires family communication patterns. Learn to restore authentic, honest conversations and reclaim emotional health.",
   },
   {
@@ -1717,7 +1717,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 26, 2025",
     image: alcoholismEmotionalSafetyImage,
     slug: "alcoholism-emotional-safety-home",
-    metaTitle: "Alcoholism and the Slow Disappearance of Emotional Safety at Home | No More Enabling",
+    metaTitle: "Alcoholism and the Loss of Emotional Safety at Home",
     metaDescription: "Alcoholism changes the emotional climate of a household gradually. Learn how emotional safety erodes and why naming the loss is the first step toward reclaiming it.",
   },
   {
@@ -1782,7 +1782,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 21, 2025",
     image: sobrietyFeelsWorseImage,
     slug: "sobriety-feels-worse-before-better",
-    metaTitle: "Why Sobriety Feels Worse Before It Feels Better—and What Families Should Know",
+    metaTitle: "Why Sobriety Feels Worse Before It Feels Better",
     metaDescription: "Early sobriety can be emotionally turbulent. Learn why this happens and how families can respond with clarity rather than fear.",
   },
   {
@@ -1847,6 +1847,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 16, 2025",
     image: hiddenRoleEnablingImage,
     slug: "hidden-role-enabling-addiction",
+    metaTitle: "The Hidden Role of Enabling: How Helping Can Hurt",
   },
   {
     id: "50",
@@ -1880,6 +1881,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 13, 2025",
     image: choosingTreatmentCenterImage,
     slug: "choosing-right-addiction-treatment-center-families",
+    metaTitle: "Choosing an Addiction Treatment Center: A Family Guide",
   },
   {
     id: "53",
@@ -1891,6 +1893,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 12, 2025",
     image: emotionalSobrietyFamiliesImage,
     slug: "emotional-sobriety-what-it-is-why-it-matters-families",
+    metaTitle: "Emotional Sobriety: What It Is and Why Families Need It",
   },
   {
     id: "54",
@@ -1902,6 +1905,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 11, 2025",
     image: delta8ThcParentsGuideImage,
     slug: "delta-8-synthetic-thc-parents-guide",
+    metaTitle: "Delta-8 and Synthetic THC: What Parents Need to Know",
   },
   {
     id: "55",
@@ -1913,6 +1917,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 10, 2025",
     image: addictionResponseToPainImage,
     slug: "addiction-response-to-pain-rethinking-substance-use",
+    metaTitle: "Addiction as a Response to Pain: What Drives Substance Use",
   },
   {
     id: "56",
@@ -1924,6 +1929,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 9, 2025",
     image: socialMediaAddictionImage,
     slug: "social-media-fuels-drinking-gambling-recovery-2025",
+    metaTitle: "How Social Media Fuels Drinking, Gambling and Recovery",
   },
   {
     id: "57",
@@ -1935,6 +1941,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 9, 2025",
     image: selfEsteemParentingImage,
     slug: "truth-about-self-esteem-parents",
+    metaTitle: "Self-Esteem: Why Parents Can't Give It, Only Help Build It",
   },
   {
     id: "58",
@@ -1946,6 +1953,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 8, 2025",
     image: cocaineFamilyCrisisImage,
     slug: "cocaine-deadly-resurgence-american-families",
+    metaTitle: "Cocaine's Deadly Resurgence in American Families",
   },
   {
     id: "59",
@@ -1957,6 +1965,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 7, 2025",
     image: fentanylRecoveryImage,
     slug: "fentanyl-addiction-recovery-hope",
+    metaTitle: "Fentanyl Addiction: The Danger and the Hope for Recovery",
   },
   {
     id: "60",
@@ -1968,6 +1977,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 6, 2025",
     image: thcPsychosisImage,
     slug: "thc-induced-psychosis-young-adults",
+    metaTitle: "THC-Induced Psychosis in Young Adults: A Family Guide",
   },
   {
     id: "61",
@@ -1979,6 +1989,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Dec 4, 2025",
     image: boundariesEmotionalFatigueImage,
     slug: "boundaries-reduce-emotional-fatigue",
+    metaTitle: "How Strong Boundaries Reduce Emotional Fatigue",
   },
   {
     id: "62",
@@ -2056,6 +2067,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "Jul 18, 2025",
     image: "https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=800&auto=format&fit=crop",
     slug: "sports-betting-gambling-addiction",
+    metaTitle: "When Sports Betting Becomes a Gambling Addiction",
   },
   {
     id: "69",
@@ -2091,7 +2103,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "February 16, 2026",
     image: stressExcuseAddictionImage,
     slug: "stress-excuse-addiction-families",
-    metaTitle: "Why \"They're Just Stressed\" Becomes the Go-To Excuse | Stress and Addiction",
+    metaTitle: "Why \"They're Just Stressed\" Becomes the Go-To Excuse",
     metaDescription: "When stress becomes the default excuse for addiction, families risk minimizing progression. Learn to recognize when 'just stressed' is masking substance dependence.",
   },
   {
@@ -2104,7 +2116,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "February 17, 2026",
     image: scheduleAccommodationEnablingImage,
     slug: "over-accommodating-schedules-enabling-addiction",
-    metaTitle: "How Over-Accommodating Schedules Enables Addiction | Family Patterns",
+    metaTitle: "How Over-Accommodating Schedules Enables Addiction",
     metaDescription: "When families constantly rearrange life around addiction, flexibility becomes enabling. Learn how schedule accommodation protects addiction from natural consequences.",
   },
   {
@@ -2130,7 +2142,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "February 21, 2026",
     image: takingOverResponsibilitiesImage,
     slug: "taking-over-responsibilities-delays-maturity-addiction",
-    metaTitle: "How Taking Over Responsibilities Delays Maturity in Addiction | No More Enabling",
+    metaTitle: "Taking Over Responsibilities Delays Maturity in Addiction",
     metaDescription: "Learn how taking over responsibilities in an addiction-affected family delays maturity, reinforces dependence, and keeps everyone stuck in overfunctioning.",
   },
   {
@@ -2169,7 +2181,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "March 2, 2026",
     image: loveBecomesEnablingFamiliesImage,
     slug: "when-love-becomes-enabling-supporting-families-addiction",
-    metaTitle: "When Love Becomes Enabling: Supporting Families of Those with Addiction",
+    metaTitle: "When Love Becomes Enabling: Support for Addiction Families",
     metaDescription: "Understand how love turns into enabling in addiction. Learn to recognize enabling patterns, set strategic boundaries, and find family support — without shame or blame.",
   },
   {
@@ -2182,7 +2194,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "March 4, 2025",
     image: financialEnablingAddictionImage,
     slug: "how-financial-help-quietly-sustains-addiction",
-    metaTitle: "How Financial Help Quietly Sustains Addiction | Financial Enabling",
+    metaTitle: "How Financial Help Quietly Sustains Addiction",
     metaDescription: "Discover how paying bills, covering rent, and absorbing financial consequences can unintentionally sustain addiction. Learn to set financial boundaries that support recovery.",
   },
   {
@@ -2286,7 +2298,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "March 14, 2026",
     image: codependentRescuingBehaviorImage,
     slug: "codependent-rescuing-behavior-addiction",
-    metaTitle: "The Codependent Rescue Trap: Why Protecting Your Loved One Keeps Them Sick | No More Enabling",
+    metaTitle: "The Codependent Rescue Trap: Why Protecting Keeps Them Sick",
     metaDescription: "Learn why codependent rescuing behavior fuels addiction, how to recognize common rescue patterns, and what families can do to stop enabling and start supporting real recovery.",
   },
   {
@@ -2299,7 +2311,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "March 15, 2026",
     image: howToSetBoundariesAddictedImage,
     slug: "how-to-set-boundaries-with-addicted-loved-one",
-    metaTitle: "How to Set Boundaries With an Addicted Loved One, A Family Guide | No More Enabling",
+    metaTitle: "How to Set Boundaries With an Addicted Loved One",
     metaDescription: "Need to set boundaries with an addicted loved one? Learn what boundaries are, how to communicate them clearly, and how to follow through without cruelty.",
   },
   {
@@ -2429,7 +2441,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "April 12, 2026",
     image: settingLimitsAddictedLovedOneImage,
     slug: "why-setting-limits-addicted-loved-one-feels-impossible",
-    metaTitle: "Why Setting Limits With an Addicted Loved One Feels Impossible | No More Enabling",
+    metaTitle: "Why Limits With an Addicted Loved One Feel Impossible",
     metaDescription: "Learn why setting limits with an addicted loved one feels so hard, what guilt and fear do to family decisions, and what helps boundaries hold.",
   },
   {
@@ -2442,7 +2454,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "April 14, 2026",
     image: boundariesNotSelfishImage,
     slug: "boundaries-not-selfish-addicted-loved-one",
-    metaTitle: "Are Boundaries Selfish? Why Limits With an Addicted Loved One Are Love",
+    metaTitle: "Are Boundaries Selfish? Limits With an Addicted Loved One",
     metaDescription: "Think setting limits with your addicted loved one is selfish or cruel? Learn why boundaries are actually one of the most loving things you can do — for both of you.",
   },
   {
@@ -2637,7 +2649,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "May 1, 2026",
     image: financialEnablingAddictionImage,
     slug: "financial-boundaries-with-addiction",
-    metaTitle: "Financial Boundaries With Addiction: What to Pay For vs What to Stop",
+    metaTitle: "Financial Boundaries With Addiction: What to Stop Paying For",
     metaDescription: "Learn how to set financial boundaries with addiction around cash, bills, and rent, stop repeated rescue, and offer support that points toward recovery instead of enabling.",
   },
   {
@@ -3014,7 +3026,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "May 1, 2026",
     image: stoppingRescuingGuiltImage,
     slug: "when-to-call-911-crisis-line-treatment-interventionist",
-    metaTitle: "When to Call 911, a Crisis Line, Treatment, or an Interventionist",
+    metaTitle: "When to Call 911, a Crisis Line or an Interventionist",
     metaDescription: "Know when to call 911, 988, treatment resources, or an interventionist when addiction crisis, refusal, or family safety concerns escalate.",
   },
   {
@@ -3079,7 +3091,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "May 6, 2026",
     image: codependencySpousesParentsSiblingsImage,
     slug: "codependency-spouses-parents-siblings-addiction",
-    metaTitle: "Codependency in Addiction Families: Spouse, Parent, Sibling Signs",
+    metaTitle: "Codependency Signs in Spouses, Parents and Siblings",
     metaDescription: "Learn how codependency shows up for spouses, parents, and siblings in addiction families, plus the first steps to stop rescuing and rebuild boundaries.",
   },
   {

@@ -5,6 +5,7 @@ import Footer from "@/components/layout/Footer";
 import SEOHead from "@/components/seo/SEOHead";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import DefinedTermJsonLd from "@/components/seo/DefinedTermJsonLd";
+import FAQJsonLd from "@/components/seo/FAQJsonLd";
 import { Button } from "@/components/ui/button";
 import { glossaryTerms } from "@/data/aeoAnswers";
 
@@ -31,6 +32,9 @@ export default function GlossaryTerm() {
   }
 
   const canonicalUrl = `https://nomoreenabling.com/glossary/${term.slug}`;
+  const relatedTerms = (term.relatedTerms ?? [])
+    .map((slug) => glossaryTerms.find((item) => item.slug === slug))
+    .filter((item): item is NonNullable<typeof item> => Boolean(item));
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
@@ -53,6 +57,7 @@ export default function GlossaryTerm() {
         }
       />
       <DefinedTermJsonLd term={term} />
+      {term.faqs && term.faqs.length > 0 && <FAQJsonLd faqs={term.faqs} />}
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://nomoreenabling.com" },
@@ -86,6 +91,47 @@ export default function GlossaryTerm() {
               <p className="text-sm font-semibold uppercase tracking-wide text-primary">Plain answer</p>
               <p className="mt-4 text-lg leading-relaxed text-muted-foreground">{term.expandedAnswer}</p>
             </article>
+            {term.examples && term.examples.length > 0 && (
+              <section className="mt-8 rounded-2xl border border-border bg-card p-6 md:p-8">
+                <h2 className="font-serif text-2xl font-bold text-foreground">What {term.term.toLowerCase()} looks like in a family</h2>
+                <ul className="mt-4 list-disc space-y-2 pl-5 text-muted-foreground">
+                  {term.examples.map((example) => (
+                    <li key={example}>{example}</li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {term.notThis && (
+              <section className="mt-8 rounded-2xl border border-border bg-card p-6 md:p-8">
+                <h2 className="font-serif text-2xl font-bold text-foreground">What {term.term.toLowerCase()} is not</h2>
+                <p className="mt-4 leading-relaxed text-muted-foreground">{term.notThis}</p>
+              </section>
+            )}
+            {term.instead && term.instead.length > 0 && (
+              <section className="mt-8 rounded-2xl border border-border bg-card p-6 md:p-8">
+                <h2 className="font-serif text-2xl font-bold text-foreground">
+                  {term.slug === "crisis-support" ? "What to do in a crisis" : "What families can do"}
+                </h2>
+                <ol className="mt-4 list-decimal space-y-2 pl-5 text-muted-foreground">
+                  {term.instead.map((step) => (
+                    <li key={step}>{step}</li>
+                  ))}
+                </ol>
+              </section>
+            )}
+            {term.faqs && term.faqs.length > 0 && (
+              <section className="mt-8 rounded-2xl border border-border bg-card p-6 md:p-8">
+                <h2 className="font-serif text-2xl font-bold text-foreground">Common questions</h2>
+                <div className="mt-4 grid gap-4">
+                  {term.faqs.map((faq) => (
+                    <div key={faq.question} className="rounded-xl bg-secondary/40 p-4">
+                      <h3 className="font-semibold text-foreground">{faq.question}</h3>
+                      <p className="mt-2 text-muted-foreground">{faq.answer}</p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
 
             {term.slug === "enabling" && (
               <section aria-labelledby="enabling-examples-heading" className="mt-8 rounded-2xl border border-border bg-card p-6 md:p-8">
@@ -119,6 +165,19 @@ export default function GlossaryTerm() {
 
             <section className="mt-8 rounded-2xl border border-border bg-card p-6 md:p-8">
               <h2 className="font-serif text-2xl font-bold text-foreground">Related guidance</h2>
+              {relatedTerms.length > 0 && (
+                <p className="mt-3 text-sm text-muted-foreground">
+                  Related terms:{" "}
+                  {relatedTerms.map((related, index) => (
+                    <span key={related.slug}>
+                      {index > 0 && ", "}
+                      <Link to={`/glossary/${related.slug}`} className="text-primary underline-offset-2 hover:underline">
+                        {related.term}
+                      </Link>
+                    </span>
+                  ))}
+                </p>
+              )}
               <div className="mt-5 grid gap-3 sm:grid-cols-2">
                 {term.relatedLinks.map((link) => (
                   <Link
