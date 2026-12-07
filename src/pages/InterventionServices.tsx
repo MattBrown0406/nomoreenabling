@@ -274,7 +274,10 @@ const HubPage = () => {
 const StatePage = ({ state }: { state: WesternState }) => {
   const url = `${SITE}${INTERVENTION_HUB_PATH}/${state.slug}`;
   const title = `Addiction Intervention Services in ${state.name}`;
-  const description = `Professional interventionist Matt Brown travels from Oregon to families in ${state.name}, including ${state.metros.slice(0, 3).join(", ")}. What ${state.name} families should know first.`;
+  const description =
+    state.slug === "oregon"
+      ? `Oregon-based interventionist Matt Brown meets families in person in Portland, Salem, Eugene, Bend and statewide. What Oregon families should know first.`
+      : `Interventionist Matt Brown travels from Oregon to families in ${state.name}, including ${state.metros[0]} and ${state.metros[1]}. What ${state.name} families should know first.`;
   const others = westernStates.filter((other) => other.slug !== state.slug);
   return (
     <div className="min-h-screen bg-background flex flex-col">
