@@ -203,6 +203,7 @@ import settingBoundariesInLawImage from "@/assets/setting-boundaries-with-an-add
 import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-one.jpg.asset.json";
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
+import codependentPatternsImage from "@/assets/codependent-relationship-patterns-why-do-i-keep-falling-for-people-with-addiction.jpg.asset.json";
 import holidayCodependencyImage from "@/assets/codependency-during-the-holidays-family-roles-addiction.jpg.asset.json";
 import grandparentsBoundariesImage from "@/assets/grandparents-enabling-addiction-protect-grandkids-without-rescuing-parent.jpg.asset.json";
 import drugTestingRecoveryImage from "@/assets/drug-testing-loved-one-in-recovery-support-or-enabling.jpg";
@@ -222,6 +223,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "codependent-relationship-patterns-why-do-i-keep-falling-for-people-with-addiction",
+    title: "Why Do I Keep Falling for People with Addiction? Understanding Codependent Relationship Patterns",
+    excerpt: "Keep falling for people with addiction? Learn why codependent relationship patterns repeat, the signs to watch for, and how to break the cycle with compassion.",
+    category: "Codependency",
+    categories: ["Codependency", "Family Dynamics", "Boundaries"],
+    readTime: "6 min read",
+    date: "December 7, 2026",
+    image: codependentPatternsImage.url,
+    slug: "codependent-relationship-patterns-why-do-i-keep-falling-for-people-with-addiction",
+    metaTitle: "Codependent Relationship Patterns: Why They Repeat",
+    metaDescription: "Keep falling for people with addiction? Learn why codependent relationship patterns repeat, the signs to watch for, and how to break the cycle with compassion.",
+  },
   {
     id: "codependency-during-the-holidays-family-roles-addiction",
     title: "Codependency During the Holidays: Why Old Family Roles Return and How to Step Out",
