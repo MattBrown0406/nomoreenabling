@@ -1,3 +1,4 @@
+import { westernStatePaths } from "@/data/westernInterventions";
 import { blogPostsMeta } from "@/data/blogPostMeta";
 import { topicHubs } from "@/data/topicHubs";
 import { supportOffers } from "@/data/supportOffers";
@@ -28,6 +29,7 @@ const staticRoutes = [
   "/family-situation-assessment",
   "/topic-hubs",
   "/work-with-matt",
+  "/intervention-services",
   "/trusted-tools",
   "/enabling-cost-calculator",
   "/tools",
@@ -40,6 +42,8 @@ const staticRoutes = [
   "/unsubscribe",
   "/404",
 ];
+
+const interventionServiceRoutes = westernStatePaths();
 
 const categoryRoutes = Array.from(
   new Set(
@@ -54,7 +58,7 @@ const topicHubRoutes = topicHubs.map((hub) => `/topic-hubs/${hub.slug}`);
 const supportRoutes = supportOffers.map((offer) => `/support/${offer.slug}`);
 const commercialIntentRoutes = commercialIntentPages.map((page) => `/${page.slug}`);
 
-export const prerenderRoutes = [...staticRoutes, ...answerDetailPaths, ...glossaryTermPaths, ...commercialIntentRoutes, ...categoryRoutes, ...articleRoutes, ...topicHubRoutes, ...supportRoutes];
+export const prerenderRoutes = [...staticRoutes, ...interventionServiceRoutes, ...answerDetailPaths, ...glossaryTermPaths, ...commercialIntentRoutes, ...categoryRoutes, ...articleRoutes, ...topicHubRoutes, ...supportRoutes];
 
 export const prerenderAliases: Record<string, string> = {
   ...legacyPageRedirects,

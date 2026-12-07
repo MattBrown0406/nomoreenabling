@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Instagram, Facebook, Youtube } from "lucide-react";
 import logo from "@/assets/logo.jpg";
+import { INTERVENTION_HUB_PATH, westernStates } from "@/data/westernInterventions";
 
 const TikTokIcon = ({ size = 20 }: { size?: number }) => (
   <svg
@@ -121,6 +122,26 @@ const Footer = () => {
             </ul>
           </nav>
         </div>
+
+        <nav aria-label="Intervention services by state" className="border-t border-border mt-10 pt-8">
+          <h3 className="font-serif text-lg font-bold text-foreground">
+            <Link to={INTERVENTION_HUB_PATH} className="hover:text-primary transition-colors">
+              In-person intervention services in the western U.S.
+            </Link>
+          </h3>
+          <p className="mt-2 text-sm text-muted-foreground">
+            Matt Brown is based in Oregon and travels to families in:
+          </p>
+          <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+            {westernStates.map((state) => (
+              <li key={state.slug}>
+                <Link to={`${INTERVENTION_HUB_PATH}/${state.slug}`} className="text-muted-foreground hover:text-primary transition-colors">
+                  {state.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         <div className="border-t border-border mt-10 pt-8 text-center text-muted-foreground text-sm">
           <p>© {new Date().getFullYear()} No More Enabling. All rights reserved.</p>

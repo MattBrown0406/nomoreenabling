@@ -18,7 +18,7 @@ const aboutFaqs = [
   {
     question: "Who founded No More Enabling?",
     answer:
-      "No More Enabling was founded by Matt Brown, a professional interventionist who has worked with families affected by substance use disorders since 2004.",
+      "No More Enabling was founded by Matt Brown, an Oregon-based professional interventionist who has worked with families affected by substance use disorders since 2004 and travels to families across the western United States.",
   },
   {
     question: "How do I contact Matt Brown for family addiction guidance?",
@@ -57,10 +57,10 @@ const About = () => {
   return (
     <div className="min-h-screen flex flex-col">
       <SEOHead
-        title="Matt Brown Interventionist | Private Family Addiction Guidance"
-        description="Matt Brown is a professional interventionist and family addiction coach. Learn his background and request private guidance for treatment refusal, enabling, boundaries, or intervention decisions."
+        title="Matt Brown, Interventionist in Oregon & the Western U.S."
+        description="Matt Brown is an Oregon-based professional interventionist and family addiction coach who has worked with families since 2004 and travels to families across the western U.S."
         canonicalUrl="https://nomoreenabling.com/about"
-        keywords="Matt Brown interventionist, family addiction coaching, addiction family coach, professional interventionist, treatment refusal, enabling boundaries resource"
+        keywords="Matt Brown interventionist, interventionist Oregon, addiction interventionist western United States, family addiction coaching, addiction family coach, professional interventionist, treatment refusal, enabling boundaries resource"
         articleAuthor="Matt Brown"
       />
       
@@ -90,7 +90,12 @@ const About = () => {
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Direct answer</p>
                 <h2 className="mt-2 font-serif text-2xl font-bold text-foreground">Who is Matt Brown?</h2>
                 <p className="mt-3 text-muted-foreground leading-relaxed">
-                  Matt Brown is a professional interventionist and family addiction coach who has worked with families affected by addiction since 2004. If your family is stuck in enabling, treatment refusal, relapse, or a possible intervention decision, the next step is to request private guidance so the situation can be routed toward coaching, Monday night family support, Family Bridge structure, intervention planning, or another appropriate support path.
+                  Matt Brown is a professional interventionist and family addiction coach based in Oregon who has worked with families affected by addiction since 2004 and travels in person to families across the western United States. If your family is stuck in enabling, treatment refusal, relapse, or a possible intervention decision, the next step is to request private guidance so the situation can be routed toward coaching, Monday night family support, Family Bridge structure, intervention planning, or another appropriate support path.
+                </p>
+                <p className="mt-3 text-muted-foreground">
+                  <Link to="/intervention-services" className="font-medium text-primary hover:underline">
+                    See the 11 western states where Matt travels for interventions
+                  </Link>
                 </p>
               </div>
               <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">

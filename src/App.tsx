@@ -46,6 +46,7 @@ import TermsOfService from "./pages/TermsOfService";
 import CookiePolicy from "./pages/CookiePolicy";
 import NotFound from "./pages/NotFound";
 import Unsubscribe from "./pages/Unsubscribe";
+import InterventionServices from "./pages/InterventionServices";
 import ContactFormWidget from "@/components/ContactFormWidget";
 import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
 import SocialShareUrlGuard from "@/components/SocialShareUrlGuard";
@@ -121,6 +122,8 @@ export const AppRoutes = () => {
       <Route path="/enabling-cost-calculator" element={<EnablingCostCalculator />} />
       <Route path="/tools" element={<FreeTools />} />
       <Route path="/press" element={<Press />} />
+      <Route path="/intervention-services" element={<InterventionServices />} />
+      <Route path="/intervention-services/:stateSlug" element={<InterventionServices />} />
       <Route path="/intervention-help" element={<CommercialIntentPage pageSlug="intervention-help" />} />
       <Route path="/family-addiction-coaching" element={<CommercialIntentPage pageSlug="family-addiction-coaching" />} />
       <Route path="/addiction-intervention-for-adult-child" element={<CommercialIntentPage pageSlug="addiction-intervention-for-adult-child" />} />

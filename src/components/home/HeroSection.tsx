@@ -84,7 +84,10 @@ const HeroSection = () => {
               That’s not weakness. It’s love without a plan. Learn where helping ends and enabling begins, and how to answer the next crisis differently.
             </p>
             <p className="nme-hero-credential">
-              Free, practical guidance from Matt Brown, a professional interventionist working with families since 2004.
+              Free, practical guidance from Matt Brown, a professional interventionist working with families since 2004. Based in Oregon, he{" "}
+              <Link to="/intervention-services" className="underline decoration-1 underline-offset-2 hover:text-white">
+                travels to families across the western U.S.
+              </Link>
             </p>
 
             <div className="nme-hero-actions">

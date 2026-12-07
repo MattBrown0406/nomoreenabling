@@ -41,7 +41,12 @@ const SEOHead = ({
   };
 
   const fullTitle = buildTitle();
-  const optimizedTitle = location.pathname.startsWith("/articles/") ? fullTitle : fitSeoTitle(fullTitle);
+  // Article titles are never truncated (their keywords are the point), but
+  // when the brand suffix pushes one past ~65 characters Google cuts it off
+  // mid-phrase; drop the suffix instead so the whole headline shows.
+  const optimizedTitle = location.pathname.startsWith("/articles/")
+    ? (fullTitle.length > 65 && !title.includes("No More Enabling") ? title : fullTitle)
+    : fitSeoTitle(fullTitle);
   const optimizedDescription = fitSeoDescription(description);
   const effectiveNoIndex = noindex || isNoIndexRoute(location.pathname);
 

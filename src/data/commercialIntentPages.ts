@@ -22,9 +22,9 @@ export const commercialIntentPages: CommercialIntentPage[] = [
     slug: "intervention-help",
     eyebrow: "Intervention help",
     title: "Addiction intervention help for families who need a structured plan",
-    metaTitle: "Addiction Intervention Help for Families | No More Enabling",
+    metaTitle: "Addiction Intervention Help for Families in the Western U.S.",
     description:
-      "Learn when addiction intervention help may be appropriate, what families should prepare, and how to request private guidance from Matt Brown.",
+      "When intervention help is appropriate and what families should prepare. Oregon-based interventionist Matt Brown travels to families in 11 western states.",
     keywords:
       "addiction intervention help, professional interventionist, family addiction intervention, intervention help for families, treatment refusal help",
     audience:
@@ -60,6 +60,7 @@ export const commercialIntentPages: CommercialIntentPage[] = [
       },
     ],
     relatedLinks: [
+      { label: "Intervention services by state", href: "/intervention-services", description: "Matt travels in person to families in 11 western states, from Washington to New Mexico." },
       { label: "Treatment Resistance Hub", href: "/topic-hubs/treatment-resistance", description: "Read the structured path for refusal and repeated broken promises." },
       { label: "When Is an Intervention Necessary?", href: "/articles/when-is-an-addiction-intervention-necessary", description: "Understand the signs that informal conversations are no longer enough." },
       { label: "Work With Matt", href: "/work-with-matt", description: "Share what is happening and ask for private guidance." },
@@ -162,7 +163,7 @@ export const commercialIntentPages: CommercialIntentPage[] = [
     slug: "addiction-intervention-for-adult-child",
     eyebrow: "Adult child addiction",
     title: "Addiction intervention help when your adult child refuses treatment",
-    metaTitle: "Addiction Intervention for Adult Child | Parent Guidance",
+    metaTitle: "Addiction Intervention for an Adult Child | Parent Guidance",
     description:
       "Guidance for parents considering addiction intervention help for an adult child who refuses treatment, keeps relapsing, or relies on money and housing rescue.",
     keywords:
@@ -200,6 +201,7 @@ export const commercialIntentPages: CommercialIntentPage[] = [
       },
     ],
     relatedLinks: [
+      { label: "Intervention services by state", href: "/intervention-services", description: "Matt travels in person to families in 11 western states, from Washington to New Mexico." },
       { label: "Adult Child Addiction Hub", href: "/topic-hubs/adult-child-addiction", description: "Start with the parent-specific reading path." },
       { label: "Financial Enabling Hub", href: "/topic-hubs/financial-enabling", description: "Clarify money, rent, and bills before the next request." },
       { label: "Request Guidance", href: "/work-with-matt", description: "Share the parent situation privately." },
@@ -264,6 +266,7 @@ export const commercialIntentPages: CommercialIntentPage[] = [
       },
     ],
     relatedLinks: [
+      { label: "Intervention services by state", href: "/intervention-services", description: "Matt travels in person to families in 11 western states, from Washington to New Mexico." },
       { label: "Alcoholic Family Member Hub", href: "/topic-hubs/alcoholic-family-member", description: "Read alcohol-specific family guidance." },
       { label: "Family Intervention for Alcoholism", href: "/articles/family-intervention-for-alcoholism", description: "Understand intervention planning for alcohol use." },
       { label: "Work With Matt", href: "/work-with-matt", description: "Ask for private guidance about alcohol refusal." },
@@ -328,6 +331,7 @@ export const commercialIntentPages: CommercialIntentPage[] = [
       },
     ],
     relatedLinks: [
+      { label: "Intervention services by state", href: "/intervention-services", description: "Matt travels in person to families in 11 western states, from Washington to New Mexico." },
       { label: "Treatment Resistance Hub", href: "/topic-hubs/treatment-resistance", description: "Read the refusal path in order." },
       { label: "What to say when someone refuses rehab", href: "/answers/what-to-say-refuses-rehab", description: "Find words for the next conversation without turning it into an argument." },
       { label: "What to Do When Someone Refuses Rehab", href: "/articles/what-to-do-when-someone-refuses-rehab", description: "Start with the core refusal guide." },
@@ -355,7 +359,7 @@ export const commercialIntentPages: CommercialIntentPage[] = [
     slug: "family-addiction-consultation",
     eyebrow: "Private family consultation",
     title: "Family addiction consultation to decide the next right step",
-    metaTitle: "Family Addiction Consultation | Private Guidance From Matt Brown",
+    metaTitle: "Family Addiction Consultation With Matt Brown",
     description:
       "Request a private family addiction consultation to sort enabling, treatment refusal, relapse, boundaries, and whether coaching or intervention help fits.",
     keywords:

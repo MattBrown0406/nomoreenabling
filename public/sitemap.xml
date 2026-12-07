@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://nomoreenabling.com/</loc>
-    <lastmod>2026-09-07</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://nomoreenabling.com/next-step</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://nomoreenabling.com/work-with-matt</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -43,38 +43,44 @@
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://nomoreenabling.com/intervention-services</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://nomoreenabling.com/intervention-help</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://nomoreenabling.com/family-addiction-coaching</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://nomoreenabling.com/addiction-intervention-for-adult-child</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://nomoreenabling.com/alcohol-intervention-help</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://nomoreenabling.com/what-to-do-when-they-refuse-treatment</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://nomoreenabling.com/family-addiction-consultation</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -368,7 +374,7 @@
   </url>
   <url>
     <loc>https://nomoreenabling.com/about</loc>
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -488,6 +494,12 @@
   </url>
   <url>
     <loc>https://nomoreenabling.com/category/alcoholic-family-member</loc>
+    <lastmod>2026-10-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/category/anxiety</loc>
     <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
@@ -749,6 +761,108 @@
     <lastmod>2026-05-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/codependency-during-the-holidays-family-roles-addiction</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/grandparents-raising-grandchildren-addiction</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/grandparents-enabling-addiction-protect-grandkids-without-rescuing-parent</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/drug-testing-loved-one-in-recovery-support-or-enabling</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/cant-sleep-worrying-about-addicted-loved-one</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/setting-boundaries-with-an-addicted-in-law</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/setting-boundaries-with-an-addicted-sibling</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/setting-boundaries-with-an-addicted-adult-child</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/setting-boundaries-with-an-addicted-spouse</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/overfunctioning-underfunctioning-addiction-families-codependency</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/family-go-between-role-addiction-messenger-codependency</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/drama-triangle-addiction-rescuer-persecutor-victim-family</loc>
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/is-drinking-with-an-alcoholic-enabling-family-guide</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/harm-reduction-vs-enabling-is-narcan-enabling</loc>
+    <lastmod>2026-11-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/minimizing-addiction-its-not-that-bad-enabling</loc>
+    <lastmod>2026-11-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nomoreenabling.com/articles/enabling-an-addicted-parent-adult-children-guide</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nomoreenabling.com/articles/going-back-to-rehab</loc>

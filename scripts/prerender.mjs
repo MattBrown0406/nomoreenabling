@@ -150,6 +150,37 @@ try {
     "utf8",
   );
   console.log(`✅ Wrote blog-feed.json (${feed.length} posts)`);
+
+  // llms-full.txt is read by AI assistants. Its hand-written article catalog
+  // drifted (it listed a fraction of the published articles), so rebuild that
+  // section from the same metadata the site uses on every build.
+  const llmsPath = path.join(distDir, "llms-full.txt");
+  const llmsFull = await fs.readFile(llmsPath, "utf8");
+  const catalogStart = llmsFull.indexOf("## Article Catalog");
+  const catalogEnd = llmsFull.indexOf("\n## ", catalogStart + 1);
+  if (catalogStart !== -1 && catalogEnd !== -1) {
+    const byCategory = new Map();
+    for (const post of blogPostsMeta) {
+      const list = byCategory.get(post.category) ?? [];
+      list.push(post);
+      byCategory.set(post.category, list);
+    }
+    const catalog = [
+      "## Article Catalog",
+      "",
+      `${blogPostsMeta.length} articles, grouped by category.`,
+      ...[...byCategory.entries()]
+        .sort(([a], [b]) => String(a).localeCompare(String(b)))
+        .flatMap(([category, posts]) => [
+          "",
+          `### ${category}`,
+          ...posts.map((post) => `- ${post.title}: https://nomoreenabling.com/articles/${post.slug}`),
+        ]),
+      "",
+    ].join("\n");
+    await fs.writeFile(llmsPath, llmsFull.slice(0, catalogStart) + catalog + llmsFull.slice(catalogEnd), "utf8");
+    console.log(`✅ Rebuilt llms-full.txt article catalog (${blogPostsMeta.length} articles)`);
+  }
 } finally {
   await vite.close();
 }

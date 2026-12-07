@@ -20,8 +20,10 @@ export function fitSeoTitle(value: string, maxLength = 60): string {
   if (cleaned.length <= maxLength) return cleaned;
   if (cleaned.endsWith(BRAND_SUFFIX)) {
     const base = cleaned.slice(0, -BRAND_SUFFIX.length).trim();
-    const maxBase = maxLength - BRAND_SUFFIX.length;
-    return `${truncateAtWord(base, maxBase)}${BRAND_SUFFIX}`;
+    // A whole, specific title beats a truncated one with the brand attached:
+    // drop the suffix when that's what it takes to show the full title.
+    if (base.length <= maxLength) return base;
+    return truncateAtWord(base, maxLength);
   }
   return truncateAtWord(cleaned, maxLength);
 }
