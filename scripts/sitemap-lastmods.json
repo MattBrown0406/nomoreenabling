@@ -223,6 +223,10 @@
     "hash": "59b5b081c7c71b12bafbc79307ae9b3b8286c1d8",
     "lastmod": "2026-10-07"
   },
+  "src/data/article-content/codependent-relationship-patterns-why-do-i-keep-falling-for-people-with-addiction.ts": {
+    "hash": "b8b1f3068cd172e421e44795bd2cc82c1924d8d0",
+    "lastmod": "2026-12-07"
+  },
   "src/data/article-content/codependent-rescuing-behavior-addiction.ts": {
     "hash": "a2c896108d6a3b56ba35663e6df5ebd04eb811d4",
     "lastmod": "2026-08-31"
@@ -1016,7 +1020,7 @@
     "lastmod": "2026-08-31"
   },
   "src/data/blogPostMeta.ts": {
-    "hash": "8a2607562cf64b4453108507080190cd6b2296a7",
+    "hash": "c417e53172b65de6bf7b939c3ffde9f7273a013e",
     "lastmod": "2026-12-07"
   },
   "src/data/commercialIntentPages.ts": {
