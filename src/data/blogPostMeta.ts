@@ -203,6 +203,7 @@ import settingBoundariesInLawImage from "@/assets/setting-boundaries-with-an-add
 import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-one.jpg.asset.json";
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
+import familyBlameImage from "@/assets/family-blame-in-addiction-why-families-turn-on-each-other.jpg.asset.json";
 import codependentPatternsImage from "@/assets/codependent-relationship-patterns-why-do-i-keep-falling-for-people-with-addiction.jpg.asset.json";
 import holidayCodependencyImage from "@/assets/codependency-during-the-holidays-family-roles-addiction.jpg.asset.json";
 import grandparentsBoundariesImage from "@/assets/grandparents-enabling-addiction-protect-grandkids-without-rescuing-parent.jpg.asset.json";
@@ -223,6 +224,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "family-blame-in-addiction-why-families-turn-on-each-other",
+    title: "Family Blame in Addiction: Why Families Turn on Each Other (and How to Stop)",
+    excerpt: "Is your family fighting over whose fault the addiction is? Learn why family blame in addiction happens, how it keeps addiction going, and how to stop.",
+    category: "Family Dynamics",
+    categories: ["Family Dynamics", "Enabling", "Boundaries"],
+    readTime: "6 min read",
+    date: "December 8, 2026",
+    image: familyBlameImage.url,
+    slug: "family-blame-in-addiction-why-families-turn-on-each-other",
+    metaTitle: "Family Blame in Addiction: Why Families Turn on Each Other",
+    metaDescription: "Is your family fighting over whose fault the addiction is? Learn why family blame in addiction happens, how it keeps addiction going, and how to stop.",
+  },
   {
     id: "codependent-relationship-patterns-why-do-i-keep-falling-for-people-with-addiction",
     title: "Why Do I Keep Falling for People with Addiction? Understanding Codependent Relationship Patterns",
