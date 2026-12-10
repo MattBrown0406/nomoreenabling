@@ -112,7 +112,7 @@ export default function StartHere() {
   return (
     <div className="min-h-screen bg-background flex flex-col">
       <SEOHead
-        title="Start Here — Family Addiction Help Without Enabling"
+        title="Start Here: New to a Loved One's Addiction?"
         description="A practical starting page for families dealing with addiction, enabling, chaos, and boundary breakdowns."
         canonicalUrl="https://nomoreenabling.com/start-here"
         keywords="family addiction help, start here addiction family, helping vs enabling, addiction boundaries"

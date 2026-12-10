@@ -2,6 +2,16 @@ export default `
       <p>When someone you love refuses rehab, the family often feels trapped between two painful choices: keep pushing and risk another fight, or stop pushing and watch the addiction keep taking ground. Neither option feels right because treatment refusal is not just a decision. It is a family crisis that changes how everyone behaves.</p>
       <p>The first thing to know is this: a refusal does not mean the conversation is over. It means the family needs a better plan than repeating the same plea with more panic.</p>
 
+      <h2>What to Do When Someone Refuses Rehab: Six Steps</h2>
+      <ol>
+        <li><strong>Stay calm and end the argument.</strong> A refusal in the middle of a fight is not their final answer.</li>
+        <li><strong>Check for danger first.</strong> Overdose risk, suicidal talk, violence or dangerous withdrawal change the plan; call 911 or 988.</li>
+        <li><strong>Agree as a family on what changes now.</strong> Money, housing, rides, covering: decide what you will stop providing while use continues.</li>
+        <li><strong>Keep a real treatment option ready</strong>, with an intake date, so a later "yes" can happen the same day.</li>
+        <li><strong>Make one clear, short offer</strong>, then stop repeating the request every day.</li>
+        <li><strong>Get outside help</strong> if refusal keeps repeating: family coaching, or a professional intervention.</li>
+      </ol>
+
       <h2>Why Someone May Refuse Rehab</h2>
       <p>People refuse rehab for many reasons. Some are afraid of withdrawal. Some are ashamed. Some do not believe the problem is severe enough. Some have had a bad treatment experience before. Some are worried about work, children, money, or what other people will think. And sometimes addiction itself is protecting the status quo by making any change feel threatening.</p>
       <p>NIDA describes addiction treatment as a long-term process that often has to address medical, mental health, family, legal, and practical needs. That matters because families sometimes talk about rehab as if it is one simple yes-or-no decision. To the person struggling, it may feel like a hundred fears all arriving at once.</p>
@@ -42,6 +52,15 @@ export default `
       <p>If there is overdose risk, severe withdrawal risk, threats of self-harm, violence, psychosis, children in danger, or medical instability, do not treat refusal as a normal family argument. In immediate danger, call emergency services or a crisis line. For urgent but non-immediate situations, contact medical, crisis, or addiction professionals for guidance.</p>
       <p>Some substances can involve dangerous withdrawal. Some mental health symptoms require emergency evaluation. Families should not try to manage medical risk with willpower or negotiation.</p>
 
+      <h2>When It Is Your Adult Child Who Refuses Rehab</h2>
+      <p>Parents face a particular bind: your son or daughter is a legal adult, yet you are often still providing housing, money or a car. That gives you more influence than you may feel you have. The question is how to use it without threats you will not keep. Read <a href="/articles/when-adult-child-refuses-addiction-treatment">my adult child refuses rehab: what parents can do</a> for a plan built around that situation.</p>
+
+      <h2>How to Help Someone With Addiction Who Doesn't Want Help</h2>
+      <p>"They don't want help" is often true today and less true next month. People enter treatment after a consequence lands, after a family stops absorbing the cost, or after a structured conversation makes saying yes easier. Your job is to stop making refusal comfortable while keeping the door to treatment visible and open. There is a full guide to <a href="/articles/loved-one-refuses-addiction-treatment">helping someone with addiction who doesn't want help</a>.</p>
+
+      <h2>Can You Force Someone Into Rehab? It Depends on Where You Live</h2>
+      <p>In most of the U.S. and Canada, an adult cannot be made to attend addiction treatment just because their family wants them to. A few places do let families ask a court or health authority to order it under specific conditions, such as Washington's Ricky's Law, Florida's Marchman Act, Massachusetts' Section 35 and Kentucky's Casey's Law. These processes are narrow, vary widely and are no substitute for a plan. The <a href="/intervention-services">intervention services by location</a> pages summarize what applies in each state and province we cover.</p>
+
       <h2>When A Refusal Means It Is Time For Intervention</h2>
       <p>If your loved one keeps refusing rehab after repeated consequences, repeated conversations, and repeated family rescue, a professional intervention may be appropriate. Intervention is not about ambushing someone. It is about preparing the family, aligning the message, arranging treatment options, and creating a structured moment where the person is asked to accept help.</p>
       <p>If the family is divided, afraid, exhausted, or unsure what to do after a no, get help before the next conversation. <a href="https://soberhelpline.com" target="_blank" rel="noopener noreferrer">Sober Helpline</a> can help families think through next steps. If the situation is escalating or treatment refusal is entrenched, <a href="https://freedominterventions.com" target="_blank" rel="noopener noreferrer">Freedom Interventions</a> is the stronger path.</p>
@@ -52,6 +71,9 @@ export default `
 
       <h3>What should I say when someone refuses rehab?</h3>
       <p>Keep it calm and clear: "I hear that you are saying no. I love you, and I am still very concerned. I will support treatment. I will not keep supporting the addiction pattern."</p>
+
+      <h3>What if my adult child refuses rehab?</h3>
+      <p>Decide as parents what you will stop funding or providing while use continues, keep a specific treatment option ready, and tell your adult child once, calmly, that the offer stands. Then follow through. If refusal keeps repeating or safety is at risk, bring in a family coach or interventionist.</p>
 
       <h3>Should I keep bringing up rehab?</h3>
       <p>Do not repeat the same argument every day. Instead, create structure, align the family, and choose planned conversations when the person is more stable and options are ready.</p>

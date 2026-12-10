@@ -1,9 +1,11 @@
 import { withOwnedUtm } from "../lib/ownedLinks";
+import { metroPages, nationalStates, westernProvinces } from "./serviceLocationsData";
 
 /**
- * Regional intervention service pages: a western-U.S. hub plus one page per
- * state. Matt Brown is based in Oregon and travels in person to families in
- * these states; intervention requests are handled by Freedom Interventions.
+ * Regional intervention service pages: a hub plus one page per western state
+ * and Western Canadian province, and metro pages under /family-addiction-help.
+ * Matt Brown is based in Oregon and travels in person to families across the
+ * U.S. and Western Canada; intervention requests go to Freedom Interventions.
  *
  * State facts (laws, helplines, naloxone access) are sourced from official
  * pages and dated. Re-check them when `FACTS_REVIEWED` gets old: families may
@@ -12,6 +14,7 @@ import { withOwnedUtm } from "../lib/ownedLinks";
 
 export const FACTS_REVIEWED = "December 2026";
 export const INTERVENTION_HUB_PATH = "/intervention-services";
+export const FAMILY_HELP_HUB_PATH = "/family-addiction-help";
 
 export interface SourceLink {
   label: string;
@@ -30,10 +33,19 @@ export interface StateResource {
   description: string;
 }
 
+export interface Helpline {
+  label: string;
+  number: string;
+}
+
 export interface WesternState {
   slug: string;
   name: string;
   abbr: string;
+  /** Defaults to "US". Canadian provinces use "CA". */
+  country?: "US" | "CA";
+  /** Official phone lines, shown as a list (optional). */
+  helplines?: Helpline[];
   /** Largest cities/metros, for the service-area copy. */
   metros: string[];
   /** One or two state-specific sentences about how Matt reaches families there. */
@@ -43,6 +55,27 @@ export interface WesternState {
   /** State or statewide family-support resources (verified to exist). */
   resources: StateResource[];
   faqs: { question: string; answer: string }[];
+}
+
+/** A major metro page at /family-addiction-help/:slug. */
+export interface MetroPage {
+  slug: string;
+  name: string;
+  country: "US" | "CA";
+  /** west = one of the 11 western states; canada = Western Canada; national = elsewhere in the U.S. */
+  group: "west" | "canada" | "national";
+  regionName: string;
+  regionAbbr: string;
+  /** Set when the state/province has its own page under /intervention-services. */
+  regionSlug?: string;
+  area: string;
+  nearby: string[];
+  localFacts: SourcedFact[];
+  /** State law and helpline facts, for metros whose state has no page of its own. */
+  regionFacts: SourcedFact[];
+  helplines: Helpline[];
+  resources: StateResource[];
+  lawFaq?: { question: string; answer: string };
 }
 
 export const freedomBookingUrl = (content: string) =>
@@ -63,7 +96,7 @@ export const hubProcess = [
   },
   {
     title: "Matt travels to you",
-    body: "Matt is based in Oregon and travels in person to families across the western United States, so the intervention happens where your family is instead of over a video call.",
+    body: "Matt is based in Oregon and travels in person to families across the United States and Western Canada, so the intervention happens where your family is instead of over a video call.",
   },
   {
     title: "A plan for yes, and for no",
@@ -73,14 +106,14 @@ export const hubProcess = [
 
 export const hubFaqs = [
   {
-    question: "Who provides in-person addiction interventions in the western United States?",
+    question: "Who provides in-person addiction interventions in the western United States and Western Canada?",
     answer:
-      "Matt Brown is a professional interventionist based in Oregon who has worked with families affected by addiction since 2004. He travels in person to families in Washington, Oregon, California, Idaho, Nevada, Arizona, Utah, Montana, Wyoming, Colorado and New Mexico. Intervention requests are handled through Freedom Interventions.",
+      "Matt Brown is a professional interventionist based in Oregon who has worked with families affected by addiction since 2004. He travels in person to families throughout the western United States (Washington, Oregon, California, Idaho, Nevada, Arizona, Utah, Montana, Wyoming, Colorado and New Mexico), to British Columbia, Alberta, Saskatchewan and Manitoba, and to families anywhere else in the U.S. Intervention requests are handled through Freedom Interventions.",
   },
   {
     question: "Does the interventionist travel to our home?",
     answer:
-      "Yes. Matt travels in person to the family's location in any of the eleven western states listed on this page. Planning and family preparation happen before the intervention day.",
+      "Yes. Matt travels in person to the family's location anywhere in the United States and in Western Canada. Planning and family preparation happen before the intervention day, and family coaching is available online wherever you live.",
   },
   {
     question: "What if our loved one says no?",
@@ -711,6 +744,15 @@ export const westernStates: WesternState[] = [
   },
 ];
 
-export const getWesternState = (slug?: string) => westernStates.find((state) => state.slug === slug);
+/** Every region with its own page: the 11 western states, Western Canada, then other states with city pages. */
+export const serviceRegions: WesternState[] = [...westernStates, ...westernProvinces, ...nationalStates];
 
-export const westernStatePaths = () => westernStates.map((state) => `${INTERVENTION_HUB_PATH}/${state.slug}`);
+export const getWesternState = (slug?: string) => serviceRegions.find((state) => state.slug === slug);
+
+export const westernStatePaths = () => serviceRegions.map((state) => `${INTERVENTION_HUB_PATH}/${state.slug}`);
+
+export { metroPages, nationalStates, westernProvinces };
+
+export const getMetroPage = (slug?: string) => metroPages.find((metro) => metro.slug === slug);
+
+export const metroPagePaths = () => metroPages.map((metro) => `${FAMILY_HELP_HUB_PATH}/${metro.slug}`);

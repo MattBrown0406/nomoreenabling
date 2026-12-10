@@ -1,4 +1,4 @@
-import { westernStatePaths } from "@/data/westernInterventions";
+import { metroPagePaths, westernStatePaths } from "@/data/westernInterventions";
 import { blogPostsMeta } from "@/data/blogPostMeta";
 import { topicHubs } from "@/data/topicHubs";
 import { supportOffers } from "@/data/supportOffers";
@@ -30,6 +30,8 @@ const staticRoutes = [
   "/topic-hubs",
   "/work-with-matt",
   "/intervention-services",
+  "/family-addiction-help",
+  "/help-for-parents",
   "/trusted-tools",
   "/enabling-cost-calculator",
   "/tools",
@@ -43,7 +45,7 @@ const staticRoutes = [
   "/404",
 ];
 
-const interventionServiceRoutes = westernStatePaths();
+const interventionServiceRoutes = [...westernStatePaths(), ...metroPagePaths()];
 
 const categoryRoutes = Array.from(
   new Set(

@@ -2,6 +2,31 @@ export default `
       <p>When your adult child is struggling with addiction, the line between love and enabling can feel almost impossible to find. You may know they are legally an adult, but they are still your child. When the phone rings, when rent is due, when they are scared, sick, angry, or desperate, your nervous system does not respond to a legal category. It responds like a parent.</p>
       <p>That is why stopping enabling with an addicted adult child is not simply a matter of "tough love." It is a process of learning how to stay loving without continuing to absorb the consequences of choices you did not make.</p>
 
+      <h2>How to Stop Enabling an Adult Child With Addiction: The Short Version</h2>
+      <p>To stop enabling an adult child with addiction, change what <em>you</em> do, one step at a time, while keeping the relationship open:</p>
+      <ol>
+        <li><strong>Name the pattern.</strong> List the specific things you do that remove consequences: cash, rent, bail, excuses, replacing lost items.</li>
+        <li><strong>Get the other adults on the same page.</strong> One parent holding a line while another quietly pays undoes both.</li>
+        <li><strong>Pick one boundary you can actually hold</strong>, such as "no cash, for any reason."</li>
+        <li><strong>Say it once, calmly, and in advance</strong>, not in the middle of a crisis.</li>
+        <li><strong>Redirect help toward recovery</strong>: rides to an assessment, paying a treatment provider directly, attending a family meeting.</li>
+        <li><strong>Expect pushback and hold steady.</strong> Anger, guilt and new emergencies are common the first few weeks.</li>
+        <li><strong>Get support for yourself</strong> and bring in professional help if there is danger, repeated overdoses or a firm refusal of treatment.</li>
+      </ol>
+      <p>The rest of this guide walks through each step and what to say when it gets hard.</p>
+
+      <h2>Am I Enabling My Adult Son or Daughter? A Quick Check</h2>
+      <p>Parents often ask, "Am I enabling my adult son?" or "Am I enabling my daughter?" long before they say it out loud. Answer these honestly:</p>
+      <ul>
+        <li>Have you paid a bill, a fine or rent after money went to drugs or alcohol?</li>
+        <li>Do you explain away missed work, missed family events or police contact?</li>
+        <li>Do you give money "just this once" more than once a month?</li>
+        <li>Have you stopped saying what you see because you are afraid of the reaction?</li>
+        <li>Is your own sleep, marriage, health or savings being used up by their addiction?</li>
+        <li>Do they reliably come to you first when there is a consequence to avoid?</li>
+      </ul>
+      <p>Two or more "yes" answers usually means some of your help is protecting the addiction instead of your child. That is not a judgment of your love. It is information you can act on. For a longer list, see <a href="/articles/enabling-adult-child-addiction">signs you are enabling your adult child's addiction</a>, or use the <a href="/helping-or-enabling">helping or enabling check</a> on a specific decision.</p>
+
       <h2>Why Enabling an Adult Child Feels Different</h2>
       <p>Parents often carry a particular kind of guilt. You may wonder if you missed something, caused something, or failed to prevent something. Addiction uses that guilt. It tells you that if you stop paying, stop rescuing, or stop opening the door, you are giving up on your child.</p>
       <p>But enabling is not measured by how much you love them. It is measured by whether your help reduces accountability, protects the addiction from consequences, or keeps the same cycle repeating.</p>
@@ -34,6 +59,32 @@ export default `
       </ul>
       <p>The boundary should describe your behavior, not command theirs. That is what makes it enforceable.</p>
 
+      <h2>Money, Rent and Living at Home: The Three Biggest Decisions</h2>
+      <p>Most parents get stuck on the same three questions. Each has its own guide:</p>
+      <ul>
+        <li><strong>Rent and housing:</strong> <a href="/articles/paying-rent-for-addicted-adult-child">should I pay rent for my adult child who uses drugs?</a></li>
+        <li><strong>Living at home:</strong> <a href="/articles/should-i-let-addicted-adult-child-live-at-home">should my addicted adult child live at home?</a></li>
+        <li><strong>Money in general:</strong> <a href="/articles/financial-boundaries-with-addicted-adult-child">financial boundaries with an addicted adult child</a></li>
+      </ul>
+      <p>The common thread: pay for things that move toward recovery (a treatment intake, a sober living deposit paid to the house, a phone bill you control) and stop paying for things that let active use continue without cost.</p>
+
+      <h2>How to Help Your Son or Daughter With Addiction Without Enabling Them</h2>
+      <p>Not enabling is different from not helping. Helpful support for an adult child usually has three features: it goes to a person or provider rather than as cash, it is tied to a step toward recovery, and you can repeat it calmly next month without resentment.</p>
+      <ul>
+        <li><strong>Helping:</strong> "I will drive you to the assessment Tuesday at 10." <strong>Enabling:</strong> "Here is $200, please be careful."</li>
+        <li><strong>Helping:</strong> "I will pay the treatment center directly." <strong>Enabling:</strong> paying a fine created by use, again, with no change.</li>
+        <li><strong>Helping:</strong> staying in touch with regular, sober conversations. <strong>Enabling:</strong> late-night crisis calls that end with a transfer.</li>
+      </ul>
+
+      <h2>What to Say When It Gets Hard</h2>
+      <p>Short, calm sentences hold better than long explanations. A few that parents use:</p>
+      <ul>
+        <li><strong>When they ask for money:</strong> "I'm not giving cash. If you want help getting into treatment, I'll make the calls with you today."</li>
+        <li><strong>When they say you are abandoning them:</strong> "I'm not going anywhere. I'm just not paying for the addiction anymore."</li>
+        <li><strong>When they want to move home:</strong> "You can come home when you're in treatment or recovery and we've agreed on house rules together."</li>
+        <li><strong>When a new emergency appears:</strong> "That sounds really hard. Let me think about it and I'll call you back tomorrow." (Then talk to your partner or coach before deciding.)</li>
+      </ul>
+
       <h2>Expect Pushback Without Treating It As Proof You Are Wrong</h2>
       <p>When the system changes, the addiction pushes back. Your adult child may accuse you of abandoning them. They may say you are making things worse. They may escalate emotion because escalation has worked before.</p>
       <p>Pushback does not automatically mean the boundary is cruel. It often means the boundary is real.</p>
@@ -49,14 +100,21 @@ export default `
         <li>Work with a family coach or interventionist to align the family</li>
       </ul>
       <p>The message becomes: "I will support recovery. I will not support the pattern that is hurting you."</p>
+      <p>Parents rarely do this well alone. <a href="/family-addiction-coaching">Family addiction coaching for parents</a> gives you a plan and someone to call before you give in, and the <a href="/help-for-parents">help for parents of an addicted son or daughter</a> page lists the support options in one place.</p>
 
       <h2>When A Family Needs More Than Boundaries</h2>
       <p>If your adult child has repeated overdoses, untreated mental health concerns, violence, severe withdrawal risk, homelessness risk, legal crises, or repeated treatment refusal, the family may need more structure than articles can provide.</p>
-      <p><a href="https://soberhelpline.com" target="_blank" rel="noopener noreferrer">Sober Helpline</a> can help families talk through next steps and get support. If the situation has reached the point where a structured intervention may be needed, <a href="https://freedominterventions.com" target="_blank" rel="noopener noreferrer">Freedom Interventions</a> is the stronger path.</p>
+      <p><a href="https://soberhelpline.com" target="_blank" rel="noopener noreferrer">Sober Helpline</a> can help families talk through next steps and get support. If the situation has reached the point where a structured intervention may be needed, <a href="https://freedominterventions.com" target="_blank" rel="noopener noreferrer">Freedom Interventions</a> is the stronger path. Matt Brown, based in Oregon, travels in person to families across the U.S. and Western Canada; see <a href="/intervention-services">intervention services by location</a>. If your son or daughter is refusing treatment, start with <a href="/articles/when-adult-child-refuses-addiction-treatment">what to do when your adult child refuses rehab</a>.</p>
 
       <h2>Frequently Asked Questions</h2>
       <h3>How do I know if I am enabling my addicted adult child?</h3>
       <p>You may be enabling if your help repeatedly removes consequences, lowers accountability, or allows the same pattern to continue without meaningful change. The key question is not whether your intention is loving. It is whether the outcome supports recovery or protects addiction.</p>
+
+      <h3>Am I enabling my adult son if I still pay his phone bill?</h3>
+      <p>Not necessarily. A phone you pay for and control can keep a line of contact open, which many families want. It becomes enabling when it is one of many things you cover while active use continues and nothing is expected in return. Ask what the payment protects: the relationship, or the addiction.</p>
+
+      <h3>How do I help my daughter with addiction without enabling her?</h3>
+      <p>Offer help that moves toward recovery and is hard to convert into drugs or alcohol: rides to appointments, paying a treatment provider directly, food rather than cash, and regular calm contact. Decline help that removes consequences, such as cash, bail without a plan, or covering for her with work or family.</p>
 
       <h3>Is it wrong to stop giving my adult child money?</h3>
       <p>No. Refusing cash can be a healthy and necessary boundary. You can still offer support in ways that point toward recovery, such as helping them contact treatment, attending family support, or paying a legitimate provider directly if that fits your plan.</p>

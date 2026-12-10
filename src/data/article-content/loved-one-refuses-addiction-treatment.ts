@@ -1,5 +1,6 @@
 export default `
       <p>When a loved one refuses addiction treatment, families often take the refusal personally. It can feel like they are choosing the addiction over you, over the children, over their future, or over life itself. That pain is real. But treatment refusal is usually more complicated than a simple lack of love.</p>
+      <p>If you need the step-by-step version first, start with <a href="/articles/what-to-do-when-someone-refuses-rehab">what to do when someone refuses rehab</a>.</p>
       <p>The family still needs to respond clearly. Compassion without structure becomes enabling. Structure without compassion becomes punishment. The work is learning how to hold both.</p>
 
       <h2>Refusal Is Information</h2>

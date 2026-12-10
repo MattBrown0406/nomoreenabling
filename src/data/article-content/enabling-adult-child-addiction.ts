@@ -1,5 +1,6 @@
 export default `
       <p>If you are here, you probably already suspect it. You have wondered whether the money, the rides, the cleaned-up messes, and the second chances are helping your grown child or quietly keeping them stuck. Enabling an adult child's addiction is one of the most confusing and painful patterns a parent can fall into, precisely because it looks so much like love. You are not a bad parent. You are a parent trying to keep your child alive and okay, doing what parents have always done. The problem is that addiction turns ordinary parental care into fuel.</p>
+      <p>This article focuses on recognizing the signs. For a step-by-step plan, see <a href="/articles/how-to-stop-enabling-adult-child-addiction">how to stop enabling an adult child with addiction</a>.</p>
       <p>This is not about blame. It is about clarity. Once you can see the pattern for what it is, you get your choices back. Let's look at what enabling an adult child's addiction actually is, why it is so hard to stop, and what you can begin to do differently starting today.</p>
 
       <h2>What does it mean to be enabling an adult child's addiction?</h2>
@@ -53,6 +54,8 @@ export default `
       <h2>A word of hope before you go</h2>
       <p>You have been carrying this for a long time, probably in silence, probably blaming yourself. Set some of that down. The fact that you are reading about enabling an adult child's addiction means the part of you that wants something better is still awake and working. That part is right.</p>
       <p>You do not have to fix everything this week. You do not have to be perfect. You just have to stop, decide, and take one small, clear step, and then another. Consistency beats intensity. Change one thing this week and let it hold. Your child's recovery is theirs to do. Yours is to stop standing between them and the truth, while staying close enough to catch the hand they eventually reach out.</p>
+
+            <p>Parents can find groups, coaching and intervention options on the <a href="/help-for-parents">help for parents</a> page.</p>
 
       <h2>Frequently Asked Questions</h2>
       <h3>Is enabling an adult child the same as helping them?</h3>

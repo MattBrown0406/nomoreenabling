@@ -183,6 +183,8 @@ export function sitemapPlugin(): Plugin {
           let source = routeSourceFiles.get(page.path) || "src/App.tsx";
           if (page.path.startsWith("/answers/") || page.path.startsWith("/glossary/")) source = "src/data/aeoAnswers.ts";
           if (page.path.startsWith("/intervention-services")) source = "src/data/westernInterventions.ts";
+          if (page.path.startsWith("/family-addiction-help")) source = "src/data/serviceLocationsData.ts";
+          if (page.path === "/help-for-parents") source = "src/pages/HelpForParents.tsx";
           if (["/intervention-help", "/family-addiction-coaching", "/addiction-intervention-for-adult-child", "/alcohol-intervention-help", "/what-to-do-when-they-refuse-treatment", "/family-addiction-consultation"].includes(page.path)) source = "src/data/commercialIntentPages.ts";
           lastmods[page.path] = gitLastModified(source, page.path);
         }

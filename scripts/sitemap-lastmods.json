@@ -1,11 +1,11 @@
 {
   "src/App.tsx": {
-    "hash": "4a29a6c67bb00e7327d28fe021dd9a8bc05ed0af",
-    "lastmod": "2026-12-07"
+    "hash": "c7bc86b8906487f0524e3caf5e3b2c84be0e9b0e",
+    "lastmod": "2026-12-10"
   },
   "src/data/aeoAnswers.ts": {
-    "hash": "03b216072b94980a1adfc4bf87ace4fa06a71fb9",
-    "lastmod": "2026-12-07"
+    "hash": "8038bd487fc44254926743e529edadbfcb501f85",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/8-stages-family-addiction-journey.ts": {
     "hash": "74fade72ba6953abd81c3b64edaf2781121fee7a",
@@ -132,8 +132,8 @@
     "lastmod": "2026-09-14"
   },
   "src/data/article-content/boundaries-with-addicted-spouse.ts": {
-    "hash": "abdbda659802a9142440d4947ef82f3c064c9810",
-    "lastmod": "2026-04-30"
+    "hash": "b2ac0f2417e5cac1195283581f81973f5648d3db",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/boundaries-with-yourself-internal-boundaries-addicted-loved-one.ts": {
     "hash": "8f2e258b4937190d9ae822d46b913274e1df34e3",
@@ -198,6 +198,10 @@
   "src/data/article-content/codependency-addiction-families-breaking-the-cycle.ts": {
     "hash": "d3b04808a2afec95619b4b5b65b3b31b224a4990",
     "lastmod": "2026-04-25"
+  },
+  "src/data/article-content/codependency-at-work-family-members-of-addicts-caretaking-at-the-office.ts": {
+    "hash": "ea63b56ef5e2deffd816bb5a18241102ed9387b3",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/codependency-during-the-holidays-family-roles-addiction.ts": {
     "hash": "ab491f8d8172289d9a09c46196b98b77cd39fc8c",
@@ -304,8 +308,8 @@
     "lastmod": "2026-04-25"
   },
   "src/data/article-content/enabling-adult-child-addiction.ts": {
-    "hash": "4977b63a0394aaf867b90bc89f20bb9d4fa6674c",
-    "lastmod": "2026-07-02"
+    "hash": "faee42fa30ca788ca403bcce71e5016d2385d488",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/enabling-an-addicted-parent-adult-children-guide.ts": {
     "hash": "f82090e5b8885bd1f0a9f29cb2447b985658806a",
@@ -336,8 +340,8 @@
     "lastmod": "2026-07-13"
   },
   "src/data/article-content/enabling-vs-helping-stop-enabling-support-real-recovery.ts": {
-    "hash": "32f7a17df982c01c4e69f25e2ce60f47d09a3440",
-    "lastmod": "2026-04-25"
+    "hash": "70aa910704ecdbcfe76d65e2290bff171d822b81",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/families-confuse-endurance-with-love-codependency.ts": {
     "hash": "39b1bb8d3554d6189ca5ef2dbe920124cff0a503",
@@ -346,6 +350,10 @@
   "src/data/article-content/families-lose-themselves-trying-to-help.ts": {
     "hash": "7f497b972bdeea0bc0cd60da985c4dbb9863e36e",
     "lastmod": "2026-04-25"
+  },
+  "src/data/article-content/family-blame-in-addiction-why-families-turn-on-each-other.ts": {
+    "hash": "207f0e424c208dedf29773bb7607d955ff0204b8",
+    "lastmod": "2026-12-08"
   },
   "src/data/article-content/family-go-between-role-addiction-messenger-codependency.ts": {
     "hash": "44a85de46c02a36581696e64def8231b2aacc3e5",
@@ -408,8 +416,8 @@
     "lastmod": "2026-04-25"
   },
   "src/data/article-content/financial-boundaries-with-addicted-adult-child.ts": {
-    "hash": "c29a9e1e820dee232bebc18e39f9988f3e0c4e82",
-    "lastmod": "2026-05-14"
+    "hash": "a61e47371dc3f6926699853cd89449b9c300a7c4",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/financial-boundaries-with-addiction.ts": {
     "hash": "b1f580b0877a8b7c3441bd777f476e2a1697cceb",
@@ -560,12 +568,12 @@
     "lastmod": "2026-08-31"
   },
   "src/data/article-content/how-to-stop-enabling-adult-child-addiction.ts": {
-    "hash": "4ee39a4f92eac3261d1cfe5a23136c4e6e492513",
-    "lastmod": "2026-04-30"
+    "hash": "99da9a4249db521c33448ae62a99803257d6e0bf",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/how-to-stop-enabling-an-addict.ts": {
-    "hash": "f0640efbeb3e21c06625d70cd76acd434f5114d4",
-    "lastmod": "2026-04-25"
+    "hash": "3347d8c29d70164173ddc70a44a5c27987ee405f",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/how-to-stop-enabling-an-alcoholic.ts": {
     "hash": "72da5082c971a8d7f36a3209c812b3610bb714a7",
@@ -628,8 +636,8 @@
     "lastmod": "2026-04-25"
   },
   "src/data/article-content/living-with-an-alcoholic-spouse.ts": {
-    "hash": "d858b7515c43aa5003d18556238b4f48cccadb10",
-    "lastmod": "2026-04-30"
+    "hash": "5ca95c3af876904f0e0ae8315f9c55615eed79ca",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/living-your-own-life-loved-one-addiction.ts": {
     "hash": "69a62bc02f85bfd2b688d8b413ab18ddbb4e6cc1",
@@ -648,12 +656,12 @@
     "lastmod": "2026-08-28"
   },
   "src/data/article-content/loved-one-refuses-addiction-treatment.ts": {
-    "hash": "c78205bd9470f71bd6b3491052f38e49a9d2f0b2",
-    "lastmod": "2026-04-30"
+    "hash": "ec9aaba0d6c637a4b7189db36913d5d85a2a88aa",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/loved-one-refuses-treatment-what-next.ts": {
-    "hash": "e34fcc11c650267e09276a71559246dc3286be64",
-    "lastmod": "2026-09-04"
+    "hash": "882fb8c31b0fc90a4192260d534a04f707d46a7d",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/loved-one-using-drugs-in-my-house.ts": {
     "hash": "1b85c4295602963d6346ff7a94abef07c3186226",
@@ -716,16 +724,16 @@
     "lastmod": "2026-08-24"
   },
   "src/data/article-content/parents-disagree-about-childs-addiction.ts": {
-    "hash": "493d9bf9c6ac1464a944060b08691080ee85a757",
-    "lastmod": "2026-11-01"
+    "hash": "44282ed9c86849164c48527e401cec21ab908bbe",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/patience-vs-passivity-addiction-families.ts": {
     "hash": "07f8b956ac6c5d7e24167af8116164f37a5b78c7",
     "lastmod": "2026-04-25"
   },
   "src/data/article-content/paying-rent-for-addicted-adult-child.ts": {
-    "hash": "9568e48c4974b632e3da8dd3d35fd7e4d3cc8f77",
-    "lastmod": "2026-06-22"
+    "hash": "bc85d5bb56c4d92e5da586d38d3bf775d3241ca5",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/peace-vs-progress-addiction-families.ts": {
     "hash": "65b2ac401eba3bd3423e6d6b9e79d2ca2102681c",
@@ -824,8 +832,8 @@
     "lastmod": "2026-11-18"
   },
   "src/data/article-content/setting-boundaries-with-an-addicted-spouse.ts": {
-    "hash": "459798e5c50d925cd929415f5e08a7a81df64a05",
-    "lastmod": "2026-11-16"
+    "hash": "9996548e257388479189d463f4a9440558ca7596",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/shame-secrecy-codependency-addiction-families.ts": {
     "hash": "9615349301a497bfaaf583107fbf270332bb48b2",
@@ -840,8 +848,8 @@
     "lastmod": "2026-04-30"
   },
   "src/data/article-content/should-i-let-addicted-adult-child-live-at-home.ts": {
-    "hash": "84104e91f6971449cf09cec10d53f5cec33c9c35",
-    "lastmod": "2026-08-03"
+    "hash": "e112d4b6e0bffe5f54bcce52b8455e9375030652",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/sobriety-feels-worse-before-better.ts": {
     "hash": "392f0a34217dca64aaa543e22c22c48dfdc2f47e",
@@ -936,8 +944,8 @@
     "lastmod": "2026-08-31"
   },
   "src/data/article-content/what-to-do-when-someone-refuses-rehab.ts": {
-    "hash": "5a952f1ea573e2c39695d7cfc0d5d938d82dc26c",
-    "lastmod": "2026-04-30"
+    "hash": "c1717f50b79e9d5fed93ba96d3b357b80b5392ec",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/what-to-expect-first-al-anon-meeting.ts": {
     "hash": "9fb16aa9a7b6cb5aa54905dfb354c8fe2a4fd71b",
@@ -952,8 +960,8 @@
     "lastmod": "2026-09-04"
   },
   "src/data/article-content/when-adult-child-refuses-addiction-treatment.ts": {
-    "hash": "4dc4fda3db60034356a286dd497ebac34a07a0d1",
-    "lastmod": "2026-04-30"
+    "hash": "68b2f62d8a06b565e88a15cfbc68f60a08939d7a",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/when-codependency-feels-like-love.ts": {
     "hash": "55c3b17fc868a01f5a2ff3897c1f40a982865b52",
@@ -1008,8 +1016,8 @@
     "lastmod": "2026-09-04"
   },
   "src/data/article-content/why-good-parents-enable.ts": {
-    "hash": "d6e571285e9de7861c16f3a19aa2fe169a4d8f4e",
-    "lastmod": "2026-04-25"
+    "hash": "dc233e3b31f6e3961bd1056142341f7d61acd83b",
+    "lastmod": "2026-12-10"
   },
   "src/data/article-content/why-setting-limits-addicted-loved-one-feels-impossible.ts": {
     "hash": "66509bc74e1b0baad29008953d3ffdc9e68daed8",
@@ -1020,12 +1028,16 @@
     "lastmod": "2026-08-31"
   },
   "src/data/blogPostMeta.ts": {
-    "hash": "c417e53172b65de6bf7b939c3ffde9f7273a013e",
-    "lastmod": "2026-12-07"
+    "hash": "985eda91cbe8079ddf5f826d78ce257e5a63805c",
+    "lastmod": "2026-12-10"
   },
   "src/data/commercialIntentPages.ts": {
-    "hash": "72bd9dfc481f67390d3057472709e0e847c18147",
-    "lastmod": "2026-12-07"
+    "hash": "4f3e0830f3d226f20a4c1eb5e5905805f6aa5fae",
+    "lastmod": "2026-12-10"
+  },
+  "src/data/serviceLocationsData.ts": {
+    "hash": "5f51c90b7668074dcb800e8a73975b285960d439",
+    "lastmod": "2026-12-10"
   },
   "src/data/supportOffers.ts": {
     "hash": "8c0a951afbf65fa4083ed23db811b8db696f8bfb",
@@ -1036,12 +1048,12 @@
     "lastmod": "2026-08-16"
   },
   "src/data/westernInterventions.ts": {
-    "hash": "7c8f5da1b1261cb9f284fe7d12186018546bcaca",
-    "lastmod": "2026-12-07"
+    "hash": "a5666392e64f22050ed3108c1fc0e214741054a1",
+    "lastmod": "2026-12-10"
   },
   "src/pages/About.tsx": {
-    "hash": "ce58629b3ee7a1db246eeec71632bc36f7f465f4",
-    "lastmod": "2026-12-07"
+    "hash": "58bf6de3c9c2e3bcbbe6bab45d9ddb5b820f1148",
+    "lastmod": "2026-12-10"
   },
   "src/pages/Advertise.tsx": {
     "hash": "567b5c9b7418b6c95ec696c5ad04a9ae34379d83",
@@ -1099,13 +1111,17 @@
     "hash": "4dee90af97909de85c912d1cb2aa051b590f8e22",
     "lastmod": "2026-05-02"
   },
+  "src/pages/HelpForParents.tsx": {
+    "hash": "0dafee2b48ce6a4ea0ef64fdfa35e6c93855d6f3",
+    "lastmod": "2026-12-10"
+  },
   "src/pages/HelpingOrEnabling.tsx": {
-    "hash": "97c74771656f36a06cec9d71aa371253a7e20ccd",
-    "lastmod": "2026-11-01"
+    "hash": "e94c12e52e279acf75fcddafb2ca4dedcea6191c",
+    "lastmod": "2026-12-10"
   },
   "src/pages/Index.tsx": {
-    "hash": "9b69f963fec5e490895325bff6ce69cdd4e135ac",
-    "lastmod": "2026-12-07"
+    "hash": "1bc35f7bb6bf7dbdc2bfb98ce2aafa54556650cd",
+    "lastmod": "2026-12-10"
   },
   "src/pages/Press.tsx": {
     "hash": "1522633afb4cd4d4f1a243d1bd63ac477b3167a3",
@@ -1120,8 +1136,8 @@
     "lastmod": "2026-05-02"
   },
   "src/pages/StartHere.tsx": {
-    "hash": "50ae030283e8230d3e9cb18668c20af256da688b",
-    "lastmod": "2026-11-01"
+    "hash": "937207fd65bdcf6c3822f9c465179ef7f1788eed",
+    "lastmod": "2026-12-10"
   },
   "src/pages/TermsOfService.tsx": {
     "hash": "afdb9d46a56720ab39783400ca8ae9d0f7f1b633",

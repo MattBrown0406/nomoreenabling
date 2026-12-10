@@ -12,6 +12,7 @@ import { Link } from "react-router-dom";
 import AdSpace from "@/components/ads/AdSpace";
 import SEOHead from "@/components/seo/SEOHead";
 import { topicHubs } from "@/data/topicHubs";
+import EnablingGuide from "@/components/enabling/EnablingGuide";
 
 const handlePrint = () => {
   window.print();
@@ -200,10 +201,10 @@ const HelpingOrEnabling = () => {
   return (
     <>
       <SEOHead
-        title="Helping or Enabling? | Decision Tool for Families"
-        description="An interactive decision tool to help families affected by addiction understand whether their actions support recovery or unintentionally protect the addiction."
+        title="Enabling an Addicted Loved One: Helping or Enabling Check"
+        description="What enabling is, the signs you may be enabling an addicted loved one, enabling vs. helping examples, and a free tool to check one decision in five minutes."
         canonicalUrl="https://nomoreenabling.com/helping-or-enabling"
-        keywords="helping vs enabling, addiction decision tool, family boundaries, codependency quiz"
+        keywords="enabling, enabling an addicted loved one, what is enabling, signs of enabling, helping vs enabling, how to stop enabling"
       />
 
       <Header />
@@ -248,7 +249,7 @@ const HelpingOrEnabling = () => {
                     <HelpCircle className="w-8 h-8 text-primary" />
                   </div>
                   <h1 className="text-3xl md:text-4xl font-bold text-foreground">
-                    Helping or Enabling?
+                    Am I Helping or Enabling an Addicted Loved One?
                   </h1>
                   <p className="text-lg text-primary font-medium">
                     An interactive decision tool for families affected by addiction
@@ -780,6 +781,7 @@ const HelpingOrEnabling = () => {
               </div>
             </div>
 
+            <EnablingGuide />
           </div>
 
             {/* Right Sidebar Ad - Desktop Only */}

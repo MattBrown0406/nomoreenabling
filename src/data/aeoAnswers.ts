@@ -161,8 +161,8 @@ export const aeoAnswers: AeoAnswer[] = [
     question: "What should I do when someone refuses addiction treatment?",
     shortAnswer: "Stop making the entire plan depend on their yes. The family can align, change rescue patterns, prepare options, and decide whether coaching or intervention guidance is needed.",
     category: "Treatment refusal",
-    href: "/what-to-do-when-they-refuse-treatment",
-    nextStep: "Use the treatment refusal page to decide between coaching and intervention readiness.",
+    href: "/articles/what-to-do-when-someone-refuses-rehab",
+    nextStep: "Use the six-step refusal guide, then decide between coaching and intervention help.",
     tags: ["refuses", "treatment", "intervention", "coaching"],
     concern: "The family is waiting for a yes that may not come without a different structure.",
     revenuePath: "intervention",
@@ -198,8 +198,8 @@ export const aeoAnswers: AeoAnswer[] = [
     question: "How do I set boundaries with an addicted spouse?",
     shortAnswer: "Spouse boundaries must protect safety, money, children, emotional stability, and truth. A boundary is what you will do if the pattern continues, not a threat to control your partner.",
     category: "Spouse addiction",
-    href: "/topic-hubs/spouse-partner-addiction",
-    nextStep: "Use the spouse or partner hub before the next confrontation.",
+    href: "/articles/setting-boundaries-with-an-addicted-spouse",
+    nextStep: "Use the spouse boundary examples and scripts before the next confrontation.",
     tags: ["spouse", "partner", "boundaries", "children"],
     resourceContext: {
       title: "If your concern is about drinking",
@@ -600,7 +600,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     relatedLinks: [
       { label: "Intervention Help", href: "/intervention-help" },
       { label: "Adult Child Intervention", href: "/addiction-intervention-for-adult-child" },
-      { label: "Intervention services in the western U.S.", href: "/intervention-services" },
+      { label: "Intervention services by state, province and city", href: "/intervention-services" },
     ],
   },
   {

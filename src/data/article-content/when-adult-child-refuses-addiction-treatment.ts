@@ -1,5 +1,6 @@
 export default `
       <p>When your adult child refuses addiction treatment, the family can feel trapped between panic and paralysis. You see the pattern. You see the risk. You may have offered options, pleaded, argued, begged, threatened, and tried to reason with them. Still, they say no.</p>
+      <p>For the general plan that applies to any family member, see <a href="/articles/what-to-do-when-someone-refuses-rehab">what to do when someone refuses rehab</a>. This guide is for parents whose son or daughter is the one saying no.</p>
       <p>The refusal is painful, but it does not mean the family is powerless. It means the strategy has to change.</p>
 
       <h2>Stop Having The Same Conversation</h2>
@@ -49,6 +50,8 @@ export default `
       <h2>You Still Have Choices</h2>
       <p>When an adult child refuses treatment, parents often feel as if the only options are rescue or rejection. There is another path: structured support, aligned boundaries, and professional guidance when needed.</p>
       <p>If your family needs help deciding what the next step should be, <a href="https://soberhelpline.com" target="_blank" rel="noopener noreferrer">Sober Helpline</a> can help you get oriented. If the situation is escalating and treatment refusal is entrenched, <a href="https://freedominterventions.com" target="_blank" rel="noopener noreferrer">Freedom Interventions</a> can help assess whether a professional intervention makes sense.</p>
+
+            <p>Parents looking for support of their own can start with <a href="/help-for-parents">help for parents of an addicted son or daughter</a>.</p>
 
       <h2>Frequently Asked Questions</h2>
       <h3>What do I do if my adult child refuses addiction treatment?</h3>

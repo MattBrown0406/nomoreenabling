@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { Instagram, Facebook, Youtube } from "lucide-react";
 import logo from "@/assets/logo.jpg";
-import { INTERVENTION_HUB_PATH, westernStates } from "@/data/westernInterventions";
+import { FAMILY_HELP_HUB_PATH, INTERVENTION_HUB_PATH, serviceRegions } from "@/data/westernInterventions";
 
 const TikTokIcon = ({ size = 20 }: { size?: number }) => (
   <svg
@@ -123,17 +123,17 @@ const Footer = () => {
           </nav>
         </div>
 
-        <nav aria-label="Intervention services by state" className="border-t border-border mt-10 pt-8">
+        <nav aria-label="Intervention services and family help by location" className="border-t border-border mt-10 pt-8">
           <h3 className="font-serif text-lg font-bold text-foreground">
             <Link to={INTERVENTION_HUB_PATH} className="hover:text-primary transition-colors">
-              In-person intervention services in the western U.S.
+              In-person interventions across the U.S. and Western Canada
             </Link>
           </h3>
           <p className="mt-2 text-sm text-muted-foreground">
-            Matt Brown is based in Oregon and travels to families in:
+            Matt Brown is based in Oregon and travels to families nationwide. State, province and city guides:
           </p>
           <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
-            {westernStates.map((state) => (
+            {serviceRegions.map((state) => (
               <li key={state.slug}>
                 <Link to={`${INTERVENTION_HUB_PATH}/${state.slug}`} className="text-muted-foreground hover:text-primary transition-colors">
                   {state.name}
@@ -141,6 +141,17 @@ const Footer = () => {
               </li>
             ))}
           </ul>
+          <p className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+            <Link to={FAMILY_HELP_HUB_PATH} className="font-medium text-foreground hover:text-primary transition-colors">
+              Family addiction help by city
+            </Link>
+            <Link to="/help-for-parents" className="font-medium text-foreground hover:text-primary transition-colors">
+              Help for parents
+            </Link>
+            <Link to="/helping-or-enabling" className="font-medium text-foreground hover:text-primary transition-colors">
+              Enabling: helping or enabling check
+            </Link>
+          </p>
         </nav>
 
         <div className="border-t border-border mt-10 pt-8 text-center text-muted-foreground text-sm">

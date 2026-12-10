@@ -1,5 +1,6 @@
 export default `
       <p>Boundaries with an addicted spouse can feel different from boundaries with anyone else. You may share a home, children, money, history, faith, family expectations, and a future you once trusted. That makes every limit feel heavier.</p>
+      <p>For a list of concrete <a href="/articles/setting-boundaries-with-an-addicted-spouse">examples of boundaries with an alcoholic or addicted spouse</a>, and what to say when promises are broken, see our main spouse boundaries guide.</p>
       <p>But marriage does not require you to absorb addiction without structure. Loving someone does not mean giving the addiction unlimited access to your peace, finances, children, or safety.</p>
 
       <h2>Start With The Areas Addiction Has Been Using</h2>

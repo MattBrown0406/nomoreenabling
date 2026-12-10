@@ -14,7 +14,7 @@ const DOMAIN = "https://nomoreenabling.com";
 // Derived from the same data the router and prerenderer use, so a new answer
 // or glossary entry can never be prerendered yet missing from the sitemap.
 import { answerDetailPaths, glossaryTermPaths } from "../src/data/aeoAnswers";
-import { westernStatePaths } from "../src/data/westernInterventions";
+import { metroPagePaths, westernStatePaths } from "../src/data/westernInterventions";
 
 export interface SitemapArticle {
   slug: string;
@@ -40,6 +40,9 @@ export const staticPages: { path: string; priority: string; changefreq: string }
   { path: "/enabling-answer-center", priority: "0.95", changefreq: "monthly" },
   { path: "/intervention-services", priority: "0.95", changefreq: "monthly" },
   ...westernStatePaths().map((path) => ({ path, priority: "0.9", changefreq: "monthly" })),
+  { path: "/family-addiction-help", priority: "0.95", changefreq: "monthly" },
+  ...metroPagePaths().map((path) => ({ path, priority: "0.85", changefreq: "monthly" })),
+  { path: "/help-for-parents", priority: "0.95", changefreq: "monthly" },
   { path: "/intervention-help", priority: "0.95", changefreq: "monthly" },
   { path: "/family-addiction-coaching", priority: "0.95", changefreq: "monthly" },
   { path: "/addiction-intervention-for-adult-child", priority: "0.95", changefreq: "monthly" },

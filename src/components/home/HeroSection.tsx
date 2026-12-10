@@ -86,7 +86,7 @@ const HeroSection = () => {
             <p className="nme-hero-credential">
               Free, practical guidance from Matt Brown, a professional interventionist working with families since 2004. Based in Oregon, he{" "}
               <Link to="/intervention-services" className="underline decoration-1 underline-offset-2 hover:text-white">
-                travels to families across the western U.S.
+                travels to families across the U.S. and Western Canada.
               </Link>
             </p>
 

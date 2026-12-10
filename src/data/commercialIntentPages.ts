@@ -22,9 +22,9 @@ export const commercialIntentPages: CommercialIntentPage[] = [
     slug: "intervention-help",
     eyebrow: "Intervention help",
     title: "Addiction intervention help for families who need a structured plan",
-    metaTitle: "Addiction Intervention Help for Families in the Western U.S.",
+    metaTitle: "Addiction Intervention Help for Families | U.S. & Canada",
     description:
-      "When intervention help is appropriate and what families should prepare. Oregon-based interventionist Matt Brown travels to families in 11 western states.",
+      "When intervention help is appropriate and what families should prepare. Oregon-based interventionist Matt Brown travels to families across the U.S. and Western Canada.",
     keywords:
       "addiction intervention help, professional interventionist, family addiction intervention, intervention help for families, treatment refusal help",
     audience:
@@ -60,7 +60,7 @@ export const commercialIntentPages: CommercialIntentPage[] = [
       },
     ],
     relatedLinks: [
-      { label: "Intervention services by state", href: "/intervention-services", description: "Matt travels in person to families in 11 western states, from Washington to New Mexico." },
+      { label: "Intervention services by location", href: "/intervention-services", description: "Matt travels in person to families across the U.S. and Western Canada; local guides by state, province and city." },
       { label: "Treatment Resistance Hub", href: "/topic-hubs/treatment-resistance", description: "Read the structured path for refusal and repeated broken promises." },
       { label: "When Is an Intervention Necessary?", href: "/articles/when-is-an-addiction-intervention-necessary", description: "Understand the signs that informal conversations are no longer enough." },
       { label: "Work With Matt", href: "/work-with-matt", description: "Share what is happening and ask for private guidance." },
@@ -86,12 +86,12 @@ export const commercialIntentPages: CommercialIntentPage[] = [
   {
     slug: "family-addiction-coaching",
     eyebrow: "Family addiction coaching",
-    title: "Family addiction coaching with Matt Brown for enabling and boundaries",
-    metaTitle: "Family Addiction Coaching With Matt Brown",
+    title: "Family addiction coaching for parents, spouses and families",
+    metaTitle: "Family Addiction Coaching for Parents | Matt Brown",
     description:
-      "Get private family addiction coaching from Matt Brown for enabling, boundaries, treatment refusal, relapse, money decisions, and a clear next step.",
+      "Family addiction coaching for parents of adult children with addiction, spouses and families. An addiction family coach for boundaries, money, refusal and relapse.",
     keywords:
-      "family addiction coaching, addiction family coach, family recovery coaching, help for families of addicts, addiction boundaries coaching",
+      "family addiction coaching, family addiction coaching for parents, addiction family coach, coaching for parents of adults with addiction, help for families of addicts, parent addiction help",
     audience:
       "parents, spouses, siblings, and other loved ones who need help deciding what to say, what financial or housing support to offer, and how to follow through on boundaries when addiction affects the family.",
     urgency: "steady",
@@ -106,6 +106,7 @@ export const commercialIntentPages: CommercialIntentPage[] = [
     ],
     signs: [
       "You keep second-guessing whether you are helping or enabling",
+      "You are the parent of an adult son or daughter with addiction and keep paying for rent, phones, cars or emergencies",
       "Boundaries are clear in your head but collapse in real conversations",
       "Relapse, money, housing, or treatment questions keep taking over the family",
       "Different family members are making different promises or threats",
@@ -127,6 +128,8 @@ export const commercialIntentPages: CommercialIntentPage[] = [
     ],
     relatedLinks: [
       { label: "Check if you are helping or enabling", href: "/helping-or-enabling", description: "Start with a quick pattern check before the next rescue, money decision, or argument." },
+      { label: "Help for parents of an addicted son or daughter", href: "/help-for-parents", description: "Every support option for parents in one place, from free groups to coaching and intervention." },
+      { label: "How to stop enabling an adult child", href: "/articles/how-to-stop-enabling-adult-child-addiction", description: "A 7-step plan, a quick self-check and wording for money, rent and moving home." },
       { label: "Join the free Monday Family Squares call", href: "/support/sober-helpline", description: "Use the Monday night support call when the family needs live help staying aligned." },
       { label: "Get the FamilyBridge App", href: "/support/family-bridge", description: "Already have a family plan? Explore the app for shared follow-through after treatment, relapse concerns, or new boundaries." },
       { label: "Request private coaching from Matt", href: "/work-with-matt", description: "Share what is happening when your family needs a specific plan instead of more guessing." },
@@ -146,6 +149,16 @@ export const commercialIntentPages: CommercialIntentPage[] = [
         question: "Who is family addiction coaching for?",
         answer:
           "It is for family members affected by a loved one's addiction who need help with boundaries, communication, treatment refusal, relapse, or family alignment.",
+      },
+      {
+        question: "Do you offer coaching for parents of adults with addiction?",
+        answer:
+          "Yes. Much of Matt Brown's coaching is with parents of adult sons and daughters: deciding about rent, money, cars and living at home, getting both parents on the same page, and knowing when treatment refusal calls for an intervention.",
+      },
+      {
+        question: "Can I work with an addiction family coach if I don't live near Matt?",
+        answer:
+          "Yes. Coaching is online, so families anywhere in the United States and Canada can work with Matt. If an in-person intervention becomes the right step, Matt, who is based in Oregon, travels to families across the U.S. and Western Canada.",
       },
       {
         question: "Is coaching only for families in crisis?",
@@ -201,7 +214,7 @@ export const commercialIntentPages: CommercialIntentPage[] = [
       },
     ],
     relatedLinks: [
-      { label: "Intervention services by state", href: "/intervention-services", description: "Matt travels in person to families in 11 western states, from Washington to New Mexico." },
+      { label: "Intervention services by location", href: "/intervention-services", description: "Matt travels in person to families across the U.S. and Western Canada; local guides by state, province and city." },
       { label: "Adult Child Addiction Hub", href: "/topic-hubs/adult-child-addiction", description: "Start with the parent-specific reading path." },
       { label: "Financial Enabling Hub", href: "/topic-hubs/financial-enabling", description: "Clarify money, rent, and bills before the next request." },
       { label: "Request Guidance", href: "/work-with-matt", description: "Share the parent situation privately." },
@@ -266,7 +279,7 @@ export const commercialIntentPages: CommercialIntentPage[] = [
       },
     ],
     relatedLinks: [
-      { label: "Intervention services by state", href: "/intervention-services", description: "Matt travels in person to families in 11 western states, from Washington to New Mexico." },
+      { label: "Intervention services by location", href: "/intervention-services", description: "Matt travels in person to families across the U.S. and Western Canada; local guides by state, province and city." },
       { label: "Alcoholic Family Member Hub", href: "/topic-hubs/alcoholic-family-member", description: "Read alcohol-specific family guidance." },
       { label: "Family Intervention for Alcoholism", href: "/articles/family-intervention-for-alcoholism", description: "Understand intervention planning for alcohol use." },
       { label: "Work With Matt", href: "/work-with-matt", description: "Ask for private guidance about alcohol refusal." },
@@ -292,12 +305,12 @@ export const commercialIntentPages: CommercialIntentPage[] = [
   {
     slug: "what-to-do-when-they-refuse-treatment",
     eyebrow: "Treatment refusal",
-    title: "What to do when someone refuses rehab or addiction treatment",
-    metaTitle: "What to Do When Someone Refuses Rehab or Addiction Treatment",
+    title: "Intervention help when a loved one refuses addiction treatment",
+    metaTitle: "Loved One Refusing Treatment? Intervention Help for Families",
     description:
-      "A practical next-step page for families facing rehab refusal, treatment denial, repeated promises, and the question of whether coaching or intervention help is needed.",
+      "When a loved one keeps refusing rehab, a professional intervention can help. How intervention works, when it fits, and how families across the U.S. and Canada get help.",
     keywords:
-      "what to do when someone refuses addiction treatment, refuses rehab, loved one refuses treatment, treatment refusal addiction, family plan refusal",
+      "intervention when someone refuses treatment, loved one refuses rehab intervention, professional interventionist, treatment refusal intervention, family intervention help",
     audience:
       "families who just heard no again and need a plan that does not depend on winning another argument.",
     urgency: "high",
@@ -331,7 +344,8 @@ export const commercialIntentPages: CommercialIntentPage[] = [
       },
     ],
     relatedLinks: [
-      { label: "Intervention services by state", href: "/intervention-services", description: "Matt travels in person to families in 11 western states, from Washington to New Mexico." },
+      { label: "What to do when someone refuses rehab", href: "/articles/what-to-do-when-someone-refuses-rehab", description: "The six-step family plan to use before, or alongside, an intervention." },
+      { label: "Intervention services by location", href: "/intervention-services", description: "Matt travels in person to families across the U.S. and Western Canada; local guides by state, province and city." },
       { label: "Treatment Resistance Hub", href: "/topic-hubs/treatment-resistance", description: "Read the refusal path in order." },
       { label: "What to say when someone refuses rehab", href: "/answers/what-to-say-refuses-rehab", description: "Find words for the next conversation without turning it into an argument." },
       { label: "What to Do When Someone Refuses Rehab", href: "/articles/what-to-do-when-someone-refuses-rehab", description: "Start with the core refusal guide." },

@@ -1,5 +1,6 @@
 export default `
       <p>One of the hardest questions a parent can face is whether to let an addicted adult child live at home. The question is rarely theoretical. Usually something has already happened: they lost housing, left treatment, got kicked out by a partner, ran out of money, or called in panic with nowhere to go.</p>
+      <p>This is one part of a bigger plan: <a href="/articles/how-to-stop-enabling-adult-child-addiction">how to stop enabling an adult child with addiction</a>.</p>
       <p>In that moment, "no" can feel unbearable. But "yes" without structure can put the whole household back inside the addiction cycle.</p>
 
       <p><strong>Direct answer:</strong> only say yes when the home can be safe and the arrangement includes written recovery expectations and consequences the family will follow. If you are being pressured to decide today or the adults disagree, <a href="/family-addiction-coaching">request family addiction coaching</a> before promising housing. Build one plan first; do not negotiate separate deals in the middle of a crisis.</p>

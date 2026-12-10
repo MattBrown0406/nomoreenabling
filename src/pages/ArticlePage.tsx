@@ -703,6 +703,7 @@ const ArticlePage = () => {
         description={article.metaDescription || article.excerpt}
         image={imageUrl}
         datePublished={getISODate(article.date)}
+        dateModified={article.updated ? getISODate(article.updated) : undefined}
         url={articleUrl}
         authorName="Matt Brown"
         articleSection={article.category}
@@ -758,6 +759,9 @@ const ArticlePage = () => {
                     <Calendar className="w-4 h-4" />
                     {article.date}
                   </span>
+                  {article.updated && (
+                    <span>Updated {article.updated}</span>
+                  )}
                   <span className="inline-flex items-center gap-1.5">
                     <Clock className="w-4 h-4" />
                     {article.readTime}

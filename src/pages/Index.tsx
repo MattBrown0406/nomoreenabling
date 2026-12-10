@@ -158,7 +158,7 @@ const Index = () => {
     <>
       <SEOHead
         title="Family Addiction Support & Boundaries | No More Enabling"
-        description="Helping or enabling a loved one with addiction? Practical boundary guidance from Matt Brown, an Oregon-based interventionist who travels to families across the western U.S."
+        description="Helping or enabling a loved one with addiction? Practical boundary guidance from Matt Brown, an Oregon-based interventionist who travels to families across the U.S. and Canada."
         canonicalUrl="https://nomoreenabling.com/"
         keywords="family addiction support, enabling addiction, boundaries with addiction, help vs enabling, codependency family recovery"
       />

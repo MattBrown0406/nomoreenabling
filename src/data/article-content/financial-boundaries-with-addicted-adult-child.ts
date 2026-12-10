@@ -1,5 +1,6 @@
 export default `
       <p>If you are paying rent, phone bills, car insurance, legal costs, groceries, or emergency expenses for an addicted adult child, the question is not whether you love them. The question is whether the money is helping recovery or quietly protecting the addiction from consequences.</p>
+      <p>Rent is usually the hardest money decision; see <a href="/articles/paying-rent-for-addicted-adult-child">should I pay rent for my adult child who uses drugs?</a></p>
       <p>Financial boundaries with an addicted adult child are not about punishment. They are about deciding what you will stop paying for, what recovery support you are still willing to provide, and how to stop letting crisis calls make the decision for you.</p>
       <p>Parents often say, "I am not giving them money for drugs. I am paying rent." Or, "I am not enabling. I am making sure the car insurance stays active." That distinction makes sense emotionally, but addiction often benefits from money indirectly.</p>
 

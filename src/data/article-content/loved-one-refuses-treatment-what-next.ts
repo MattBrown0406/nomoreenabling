@@ -1,5 +1,6 @@
 export default `
       <p>You did the hard thing. You said the true thing. Maybe you sat in a room with people you love and laid it all out — the fear, the evidence, the offer of help waiting on the other side of one word. And the answer was no.</p>
+      <p>This guide covers the hours and weeks after a refusal. For the overall plan, see <a href="/articles/what-to-do-when-someone-refuses-rehab">what to do when someone refuses rehab</a>.</p>
       <p>When a loved one refuses treatment, most families describe the same three feelings at once: crushing disappointment, quiet relief that the confrontation is over, and a creeping sense that they just made everything worse. None of that means you failed. A refusal is not the end of the story. It is one moment in a longer process, and what you do in the days after it matters more than the answer you got in the room.</p>
       <p>Here is the part nobody tells you: the period after a refusal is where enabling comes roaring back. The guilt is fresh, the fear is loud, and going back to how things were feels like the only way to keep your loved one close.</p>
 

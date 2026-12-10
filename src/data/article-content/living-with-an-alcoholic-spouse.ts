@@ -1,5 +1,6 @@
 export default `
       <p>Living with an alcoholic spouse can make home feel unpredictable. One day may look normal. The next may be filled with arguments, broken promises, secrecy, fear, or cleanup. Many partners start adapting without realizing how much of their life has become organized around someone else's drinking.</p>
+      <p>When you are ready to change something, start with these <a href="/articles/setting-boundaries-with-an-addicted-spouse">examples of boundaries with an alcoholic spouse</a>.</p>
       <p>This article is not here to tell you whether to stay or leave. It is here to help you see the pattern clearly, protect your safety, and stop confusing endurance with support.</p>
 
       <h2>Name What Is Actually Happening</h2>

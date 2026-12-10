@@ -17,7 +17,7 @@ const PersonJsonLd = ({ imageUrl }: PersonJsonLdProps) => {
     image: imageUrl,
     jobTitle: "Professional Interventionist",
     description:
-      "Matt Brown is a professional interventionist based in Oregon and founder of No More Enabling. Since 2004 he has helped families navigate addiction, treatment resistance, relapse, and recovery planning, and he travels in person to families across the western United States.",
+      "Matt Brown is a professional interventionist based in Oregon and founder of No More Enabling. Since 2004 he has helped families navigate addiction, treatment resistance, relapse, and recovery planning, and he travels in person to families across the United States and Western Canada.",
     homeLocation: {
       "@type": "Place",
       address: { "@type": "PostalAddress", addressRegion: "OR", addressCountry: "US" },

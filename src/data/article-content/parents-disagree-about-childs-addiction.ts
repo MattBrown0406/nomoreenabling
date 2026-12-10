@@ -44,6 +44,8 @@ export default `
       <p>You won't get this perfect. You'll slip back into your corners. When you do, the fix isn't to be more right. It's to say, "We split again. Let's get back on the same side." That sentence, said enough times, is what recovery looks like for a family.</p>
       <p>If you need help getting there, <a href="https://soberhelpline.com" target="_blank" rel="noopener noreferrer">SoberHelpline.com</a> offers family coaching and education built for exactly this kind of stuck. Come as you are, even as two people who don't agree yet. If things have moved past the point where a conversation is enough, <a href="https://freedominterventions.com" target="_blank" rel="noopener noreferrer">FreedomInterventions.com</a> can help you plan a professional intervention that turns a divided family into one voice.</p>
 
+            <p>For more support for parents, see <a href="/help-for-parents">help for parents of an addicted son or daughter</a>.</p>
+
       <h2>Frequently Asked Questions</h2>
       <h3>Is it normal for parents to disagree about how to handle a child's addiction?</h3>
       <p>Yes. It's one of the most common patterns in families dealing with addiction. Each parent responds to a real fear with a different strategy, and those strategies polarize over time. Disagreement isn't the problem. Acting separately is.</p>

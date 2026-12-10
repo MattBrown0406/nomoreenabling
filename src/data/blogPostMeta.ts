@@ -219,6 +219,8 @@ export interface BlogPostMeta {
   categories: string[];
   readTime: string;
   date: string;
+  /** Set when the article body was substantially revised ("Month D, YYYY"). */
+  updated?: string;
   image: string;
   slug: string;
   metaTitle?: string;
@@ -397,16 +399,17 @@ export const blogPostsMeta: BlogPostMeta[] = [
   },
   {
     id: "setting-boundaries-with-an-addicted-spouse",
-    title: "Setting Boundaries With an Addicted Spouse: How to Protect Your Marriage, Your Kids, and Yourself",
+    title: "Boundaries With an Alcoholic or Addicted Spouse: Examples, Scripts and How to Hold Them",
     excerpt: "Setting boundaries with an addicted spouse is harder when you share a home, money, and kids. Learn what limits a marriage needs and how to hold them with love.",
     category: "Boundaries",
     categories: ["Boundaries", "Relationships", "Family Dynamics"],
-    readTime: "7 min read",
+    readTime: "11 min read",
     date: "November 16, 2026",
     image: settingBoundariesSpouseImage,
     slug: "setting-boundaries-with-an-addicted-spouse",
-    metaTitle: "Setting Boundaries With an Addicted Spouse",
-    metaDescription: "Setting boundaries with an addicted spouse is harder when you share a home, money, and kids. Learn what limits a marriage needs and how to hold them with love.",
+    metaTitle: "Examples of Boundaries With an Alcoholic Spouse",
+    metaDescription: "Real examples of boundaries with an alcoholic or addicted spouse, how to set boundaries with a husband or wife who drinks, and what to say when promises break.",
+    updated: "December 10, 2026",
   },
   {
     id: "overfunctioning-underfunctioning-addiction-families-codependency",
@@ -1147,8 +1150,8 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "July 28, 2026",
     image: lovedOneRefusesTreatmentImage,
     slug: "loved-one-refuses-treatment-what-next",
-    metaTitle: "When a Loved One Refuses Treatment: What to Do Next | No More Enabling",
-    metaDescription: "Your loved one refused treatment. Here's what families can do next — without enabling, without giving up, and without losing yourself in the waiting.",
+    metaTitle: "After a Treatment Refusal: The First 48 Hours and Beyond",
+    metaDescription: "Your loved one refused treatment. What to do in the first 48 hours, how to keep loving them without enabling, and how long to wait, and for what.",
   },
   {
 
@@ -2605,16 +2608,17 @@ export const blogPostsMeta: BlogPostMeta[] = [
   },
   {
     id: "107",
-    title: "How to Stop Enabling an Addicted Adult Child Without Abandoning Them",
+    title: "How to Stop Enabling an Adult Child With Addiction (Without Abandoning Them)",
     excerpt: "Parents can love their adult child deeply and still stop rescuing the addiction. Learn how to separate support from enabling and build boundaries that hold.",
     category: "Adult Child Addiction",
     categories: ["Adult Child Addiction", "Enabling", "Boundaries", "Family Support"],
-    readTime: "9 min read",
+    readTime: "13 min read",
     date: "May 1, 2026",
     image: howToStopEnablingImage,
     slug: "how-to-stop-enabling-adult-child-addiction",
-    metaTitle: "How to Stop Enabling an Addicted Adult Child",
-    metaDescription: "Learn how to stop enabling an addicted adult child without abandoning them. Practical guidance for money, housing, boundaries, guilt, and treatment support.",
+    metaTitle: "How to Stop Enabling an Adult Child With Addiction",
+    metaDescription: "How to stop enabling an adult child with addiction: a 7-step plan, a quick \"am I enabling my adult son?\" check, and what to say about money, rent and moving home.",
+    updated: "December 10, 2026",
   },
   {
     id: "108",
@@ -2644,7 +2648,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
   },
   {
     id: "110",
-    title: "What to Do When Your Adult Child Refuses Addiction Treatment",
+    title: "My Adult Child Refuses Rehab: What Parents Can Do",
     excerpt: "If your adult child refuses treatment, repeating the same conversation rarely works. Learn how to change the family system and when to consider intervention.",
     category: "Adult Child Addiction",
     categories: ["Adult Child Addiction", "Intervention", "Family Support", "Boundaries"],
@@ -2652,8 +2656,8 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "May 1, 2026",
     image: talkToLovedOneTreatmentImage,
     slug: "when-adult-child-refuses-addiction-treatment",
-    metaTitle: "When Your Adult Child Refuses Addiction Treatment",
-    metaDescription: "What should parents do when an adult child refuses addiction treatment? Learn how to change the family response, set boundaries, and consider intervention.",
+    metaTitle: "My Adult Child Refuses Rehab: What Parents Can Do",
+    metaDescription: "When your adult son or daughter refuses addiction treatment: how parents can change the family response, use their real influence, and consider intervention.",
   },
   {
     id: "111",
@@ -2670,16 +2674,17 @@ export const blogPostsMeta: BlogPostMeta[] = [
   },
   {
     id: "112",
-    title: "Should I Keep Paying Rent for My Addicted Adult Child?",
+    title: "Should I Pay Rent for My Adult Child Who Uses Drugs?",
     excerpt: "Rent support can stabilize recovery or stabilize active addiction. Learn how parents can make housing decisions without funding the same cycle.",
     category: "Financial Enabling",
     categories: ["Financial Enabling", "Adult Child Addiction", "Boundaries", "Enabling"],
-    readTime: "8 min read",
+    readTime: "11 min read",
     date: "May 1, 2026",
     image: settingLimitsAddictedLovedOneImage,
     slug: "paying-rent-for-addicted-adult-child",
-    metaTitle: "Should You Pay Rent for an Addicted Adult Child?",
-    metaDescription: "Parent guidance on paying rent for an addicted adult child: when housing support helps, when it enables addiction, and the next boundary to set.",
+    metaTitle: "Should I Pay Rent for My Adult Child Who Uses Drugs?",
+    metaDescription: "Is paying your son's or daughter's rent enabling them? A quick test, what to say when your adult child asks for rent money, and a housing plan you can hold.",
+    updated: "December 10, 2026",
   },
   {
     id: "113",
@@ -2713,16 +2718,17 @@ export const blogPostsMeta: BlogPostMeta[] = [
     excerpt: "A refusal does not mean the conversation is over. Learn how families can respond to rehab refusal with boundaries, treatment options, and a clearer plan.",
     category: "Treatment Resistance",
     categories: ["Treatment Resistance", "Intervention", "Family Support", "Boundaries"],
-    readTime: "8 min read",
+    readTime: "11 min read",
     date: "May 1, 2026",
     image: talkToLovedOneTreatmentImage,
     slug: "what-to-do-when-someone-refuses-rehab",
-    metaTitle: "What to Do When Someone Refuses Rehab",
-    metaDescription: "What should families do when someone refuses rehab? Learn how to respond calmly, set boundaries, prepare options, and know when intervention may be needed.",
+    metaTitle: "What to Do When Someone Refuses Rehab: 6 Steps for Families",
+    metaDescription: "What to do when someone refuses rehab: six steps for families, what to do if your adult child refuses, how to help someone who doesn't want help, and the law.",
+    updated: "December 10, 2026",
   },
   {
     id: "116",
-    title: "When a Loved One Refuses Addiction Treatment",
+    title: "How to Help Someone With Addiction Who Doesn't Want Help",
     excerpt: "Treatment refusal can leave families stuck in fear and guilt. Learn how to separate your loved one's choice from the boundaries your family can control.",
     category: "Treatment Resistance",
     categories: ["Treatment Resistance", "Family Support", "Enabling", "Boundaries"],
@@ -2730,8 +2736,8 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "May 1, 2026",
     image: talkToLovedOneTreatmentImage,
     slug: "loved-one-refuses-addiction-treatment",
-    metaTitle: "When a Loved One Refuses Addiction Treatment",
-    metaDescription: "When a loved one refuses addiction treatment, families need more than another argument. Learn practical next steps, boundaries, and support options.",
+    metaTitle: "How to Help Someone With Addiction Who Doesn't Want Help",
+    metaDescription: "How to help someone with addiction who doesn't want help: treat refusal as information, separate their choice from your boundaries, and look for the open door.",
   },
   {
     id: "117",
@@ -2847,8 +2853,8 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "May 1, 2026",
     image: communicateBoundariesAddictedImage,
     slug: "boundaries-with-addicted-spouse",
-    metaTitle: "Boundaries With an Addicted Husband or Wife",
-    metaDescription: "Learn how to set boundaries with an addicted husband or wife around money, children, safety, home life, and recovery without empty threats.",
+    metaTitle: "Boundaries With an Addicted Husband or Wife: Kids and Safety",
+    metaDescription: "How to build child safety, money and home-life boundaries with an addicted husband or wife, and why announced boundaries must be ones you can enforce.",
   },
   {
     id: "126",
@@ -3489,7 +3495,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
   },
   {
     id: "175",
-    title: "Enabling an Adult Child's Addiction: How to Recognize It and Start to Stop",
+    title: "Signs You're Enabling Your Adult Child's Addiction, and Why It's So Hard to Stop",
     excerpt: "Enabling an adult child's addiction feels like love, but it protects the addiction. Learn the signs and how to stop, without shame.",
     category: "Enabling",
     categories: ["Enabling", "Family Support", "Boundaries"],
@@ -3497,8 +3503,9 @@ export const blogPostsMeta: BlogPostMeta[] = [
     date: "July 2, 2026",
     image: enablingAdultChildAddictionImage,
     slug: "enabling-adult-child-addiction",
-    metaTitle: "Enabling an Adult Child's Addiction: Recognize & Stop",
-    metaDescription: "Enabling an adult child's addiction feels like love, but it protects the addiction. Learn the signs and how to stop, without shame.",
+    metaTitle: "Signs You're Enabling Your Adult Child's Addiction",
+    metaDescription: "The signs you may be enabling your adult child's addiction, why loving parents fall into it, and what supporting recovery looks like instead.",
+    updated: "December 10, 2026",
   },
   {
     id: "176",

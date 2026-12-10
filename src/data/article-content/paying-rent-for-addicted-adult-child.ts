@@ -4,6 +4,15 @@ export default `
 
       <p><strong>Next step for parents:</strong> before paying again, decide whether this rent payment supports a recovery plan or protects the addiction from consequences. If the family is divided, frightened, or being pressured for an immediate answer, use <a href="/family-addiction-coaching">family addiction coaching</a> or <a href="/addiction-intervention-for-adult-child">adult child intervention guidance</a> to build one clear housing and treatment plan.</p>
 
+      <h2>Is Paying My Son's Rent Enabling Him? A Quick Test</h2>
+      <p>Paying rent for an adult child who uses drugs is enabling when it lets active use continue without cost. It can be helpful when it is temporary, paid straight to the landlord, and tied to recovery steps. Three questions sort most situations:</p>
+      <ol>
+        <li><strong>Is the money going to the landlord or to your child?</strong> Cash or app transfers for "rent" are the easiest money to redirect to drugs or alcohol.</li>
+        <li><strong>Is anything expected in return?</strong> Treatment, an assessment, work, staying sober in the home. If nothing is expected, the rent is funding the status quo.</li>
+        <li><strong>Is there an end date you have both heard out loud?</strong> Open-ended rent becomes an entitlement, and stopping it later feels like a betrayal.</li>
+      </ol>
+      <p>If the answers are "to my child," "nothing" and "no," the rent is probably part of how the addiction keeps going. This guide explains how to change that without putting your son or daughter on the street overnight. For the bigger picture, see <a href="/articles/how-to-stop-enabling-adult-child-addiction">how to stop enabling an adult child with addiction</a>.</p>
+
       <h2>Why Rent Is Such A Hard Boundary</h2>
       <p>Rent is not like spending money. It carries the weight of shelter, safety, and survival. Parents often think, "If I do not pay, where will they go?" That question deserves compassion. It also deserves a plan that is bigger than another emergency payment.</p>
       <p>Families need to separate two different goals: preventing immediate harm and funding an unchanged pattern. Sometimes a short-term housing decision is necessary. But if every month becomes another rescue, rent support may be protecting addiction from the consequences that could push the system toward help.</p>
@@ -54,6 +63,25 @@ export default `
       </ul>
       <p>The clearer the boundary, the less room addiction has to turn the decision into a debate.</p>
 
+      <h2>What to Say When Your Adult Child Asks for Rent Money</h2>
+      <p>Requests for rent often come at the last minute and with high stakes, which is exactly when parents give in. Decide your answer before the call comes. Some wording that holds up:</p>
+      <ul>
+        <li>"I'm not sending money for rent. If you're in treatment or an outpatient program, I'll pay part of a sober living fee directly to the house."</li>
+        <li>"I paid rent in March and April while you said you'd look for work. I'm not paying May. I love you and I'm still here to help you find a program."</li>
+        <li>"I need to talk to Dad first. I'll call you back tomorrow." (Then actually talk it over before answering.)</li>
+        <li>"If you lose the apartment, I'll help you find a shelter bed or a detox, and I'll drive you there. I won't pay to keep things the way they are."</li>
+      </ul>
+      <p>You do not need to argue the decision. Repeat it once, kindly, and end the call if it turns into pressure.</p>
+
+      <h2>A Rent Plan You Can Actually Hold</h2>
+      <p>If you decide some housing help is right, write it down so it cannot quietly grow:</p>
+      <ul>
+        <li><strong>Who gets paid:</strong> the landlord or sober living house, never your child.</li>
+        <li><strong>How much and for how long:</strong> a fixed amount and an end date, such as three months.</li>
+        <li><strong>What it depends on:</strong> attending treatment or meetings, a job search, no use in the home.</li>
+        <li><strong>What happens if it falls apart:</strong> decided now, not during the next crisis.</li>
+      </ul>
+
       <h2>Do Not Co-Sign Without Understanding The Risk</h2>
       <p>Co-signing can quietly put parents in a long-term financial trap. If rent is missed, damages occur, or eviction happens, the parent may carry the debt. More importantly, co-signing can make it harder to hold a boundary later because your credit and finances are now attached to the outcome.</p>
       <p>If you are considering co-signing, slow down and get advice from someone outside the crisis. A decision made under pressure can bind you to months or years of consequences.</p>
@@ -69,6 +97,9 @@ export default `
       <h2>Frequently Asked Questions</h2>
       <h3>Should I pay my addicted adult child's rent?</h3>
       <p>Only if the help is specific, temporary, affordable, and connected to recovery or safety. Repeated rent payments without accountability often become financial enabling.</p>
+
+      <h3>Is paying my son's rent enabling him?</h3>
+      <p>It is enabling if the rent lets active drug or alcohol use continue with no expectations and no end date, especially if the money goes to him rather than the landlord. Short-term rent paid directly to a landlord or sober living house, tied to treatment or recovery steps, is support rather than enabling.</p>
 
       <h3>Is it better to pay the landlord directly?</h3>
       <p>Yes, if you choose to help. Paying directly reduces the risk that money is redirected, but it does not solve the bigger issue unless there is a plan.</p>
