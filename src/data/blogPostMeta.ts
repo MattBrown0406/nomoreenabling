@@ -204,6 +204,7 @@ import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-o
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
 import familyBlameImage from "@/assets/family-blame-in-addiction-why-families-turn-on-each-other.jpg.asset.json";
+import workplaceCodependencyImage from "@/assets/codependency-at-work-family-members-of-addicts-caretaking-at-the-office.jpg.asset.json";
 import codependentPatternsImage from "@/assets/codependent-relationship-patterns-why-do-i-keep-falling-for-people-with-addiction.jpg.asset.json";
 import holidayCodependencyImage from "@/assets/codependency-during-the-holidays-family-roles-addiction.jpg.asset.json";
 import grandparentsBoundariesImage from "@/assets/grandparents-enabling-addiction-protect-grandkids-without-rescuing-parent.jpg.asset.json";
@@ -224,6 +225,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "codependency-at-work-family-members-of-addicts-caretaking-at-the-office",
+    title: "Codependency at Work: When Caretaking for an Addicted Loved One Follows You to the Office",
+    excerpt: "Codependency at work drains family members of addicts. Learn the signs of workplace caretaking, why it follows you to the office, and how to set healthy limits.",
+    category: "Codependency",
+    categories: ["Codependency", "Family Dynamics", "Boundaries"],
+    readTime: "6 min read",
+    date: "December 9, 2026",
+    image: workplaceCodependencyImage.url,
+    slug: "codependency-at-work-family-members-of-addicts-caretaking-at-the-office",
+    metaTitle: "Codependency at Work: When Family Caretaking Follows You",
+    metaDescription: "Codependency at work drains family members of addicts. Learn the signs of workplace caretaking, why it follows you to the office, and how to set healthy limits.",
+  },
   {
     id: "family-blame-in-addiction-why-families-turn-on-each-other",
     title: "Family Blame in Addiction: Why Families Turn on Each Other (and How to Stop)",

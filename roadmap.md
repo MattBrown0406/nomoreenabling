@@ -5,6 +5,9 @@
 
 # Article publication
 
+- [x] Prepare the December 9 workplace codependency article and symbolic illustration.
+- [x] Verify the December 9 article on desktop and mobile in preview without publishing.
+
 - [x] Prepare the December 6 holiday codependency article and symbolic illustration.
 - [x] Verify the holiday codependency article on desktop and mobile and request publication.
 - [x] Confirm the holiday codependency article on the live site after publication completes.
