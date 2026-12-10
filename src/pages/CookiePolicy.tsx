@@ -25,7 +25,7 @@ const CookiePolicy = () => {
                 How we use cookies and similar technologies on our website
               </p>
               <p className="mt-2 text-sm text-muted-foreground">
-                Last updated: February 26, 2026
+                Last updated: December 10, 2026
               </p>
             </div>
           </div>
@@ -90,6 +90,25 @@ const CookiePolicy = () => {
                   <li>Basic placement performance reporting</li>
                 </ul>
 
+                <h3>Advertising Cookies (Google AdSense)</h3>
+                <p>
+                  We use Google AdSense to show ads on some pages of this site. Third-party vendors, including
+                  Google, use cookies to serve ads based on your prior visits to this website or other websites.
+                  Google's use of advertising cookies enables it and its partners to serve ads to you based on
+                  your visits to this site and/or other sites on the internet.
+                </p>
+                <ul>
+                  <li>Ads may be personalized (based on your browsing) or non-personalized (based on general factors such as the page you are reading and your approximate location)</li>
+                  <li>Advertising cookies may be set by Google and by other ad vendors and ad networks that Google works with</li>
+                  <li>Visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent before personalized ads are shown</li>
+                  <li>We do not show ads on our private family guide, the embeddable Mirror tool, the admin area or the unsubscribe page</li>
+                </ul>
+                <p>
+                  You can opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Google Ads Settings</a>. You can also opt out of
+                  some third-party vendors' use of cookies for personalized advertising by visiting <a href="https://optout.aboutads.info/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">www.aboutads.info</a>
+                  (or <a href="https://www.youronlinechoices.eu/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">www.youronlinechoices.eu</a> in Europe). For more about how Google uses this information, see <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">How Google uses information from sites or apps that use its services</a>.
+                </p>
+
                 <h3>Functionality Cookies</h3>
                 <p>
                   These cookies enable enhanced functionality and personalization, such as remembering 
@@ -118,7 +137,8 @@ const CookiePolicy = () => {
                   <li><strong>Google Analytics:</strong> Website analytics and performance tracking</li>
                   <li><strong>Google Tag Manager:</strong> Managing marketing and analytics tags</li>
                   <li><strong>Social Media Platforms:</strong> If you share our content on social media</li>
-                  <li><strong>Advertising Networks:</strong> Various ad partners for targeted advertising</li>
+                  <li><strong>Google AdSense:</strong> Serves ads on some pages and may use cookies to personalize them</li>
+                  <li><strong>Other ad vendors and ad networks:</strong> Partners that Google AdSense works with may also set advertising cookies</li>
                   <li><strong>YouTube/Vimeo:</strong> Video content embedding (if applicable)</li>
                 </ul>
 
@@ -148,7 +168,8 @@ const CookiePolicy = () => {
                 <p>You can also opt out of certain tracking:</p>
                 <ul>
                   <li><strong>Google Analytics:</strong> Use the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener" className="text-primary hover:underline">Google Analytics Opt-out Browser Add-on</a></li>
-                  <li><strong>Advertising cookies:</strong> Visit <a href="http://optout.aboutads.info/" target="_blank" rel="noopener" className="text-primary hover:underline">Digital Advertising Alliance</a> or <a href="http://optout.networkadvertising.org/" target="_blank" rel="noopener" className="text-primary hover:underline">Network Advertising Initiative</a></li>
+                  <li><strong>Google personalized ads:</strong> Turn off ad personalization in <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Google Ads Settings</a></li>
+                  <li><strong>Other advertising cookies:</strong> Visit <a href="https://optout.aboutads.info/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Digital Advertising Alliance</a> or <a href="https://optout.networkadvertising.org/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Network Advertising Initiative</a></li>
                 </ul>
 
                 <h2>Impact of Disabling Cookies</h2>

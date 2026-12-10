@@ -25,7 +25,7 @@ const PrivacyPolicy = () => {
                 How we collect, use, and protect your personal information
               </p>
               <p className="mt-2 text-sm text-muted-foreground">
-                Last updated: February 26, 2026
+                Last updated: December 10, 2026
               </p>
             </div>
           </div>
@@ -89,12 +89,29 @@ const PrivacyPolicy = () => {
                 <p>We work with several third-party services that may collect information:</p>
                 <ul>
                   <li><strong>Google Analytics:</strong> Tracks website usage and performance</li>
+                  <li><strong>Google AdSense:</strong> Shows ads on some pages and may use cookies to personalize them (see Advertising below)</li>
                   <li><strong>Supabase:</strong> Stores newsletter subscriber information and user data</li>
                   <li><strong>Owned Brand Placements:</strong> We may measure clicks to Freedom Interventions, Family Bridge, and The Party Wreckers Podcast</li>
                 </ul>
                 <p>
                   These third parties have their own privacy policies. We encourage you to review their 
                   privacy practices.
+                </p>
+
+                <h2>Advertising</h2>
+                <p>
+                  We use Google AdSense to display ads on some pages. Third-party vendors, including Google, use
+                  cookies to serve ads based on your prior visits to this website or other websites. Google's use
+                  of advertising cookies enables it and its partners to serve ads to you based on your visits to
+                  this site and/or other sites on the internet.
+                </p>
+                <p>
+                  You may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Google Ads Settings</a>. You can also opt out of some
+                  third-party vendors' use of cookies for personalized advertising by visiting <a href="https://optout.aboutads.info/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">www.aboutads.info</a>. To learn
+                  how Google uses information from websites that show its ads, see <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">How Google uses information from sites or apps that use its services</a>. Visitors in the
+                  European Economic Area, the United Kingdom and Switzerland are asked for consent before
+                  personalized ads are shown. Advertisers do not receive your name, email address or anything
+                  you type into our forms or tools.
                 </p>
 
                 <h2>Your Rights and Choices</h2>

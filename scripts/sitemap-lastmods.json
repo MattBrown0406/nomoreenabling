@@ -1080,8 +1080,8 @@
     "lastmod": "2026-11-01"
   },
   "src/pages/CookiePolicy.tsx": {
-    "hash": "e768337079d05b692e70a2816740b2ac8a05d9ef",
-    "lastmod": "2026-05-01"
+    "hash": "29f5eb1a6841dbf91059b11255fe0c10aab86ecf",
+    "lastmod": "2026-12-10"
   },
   "src/pages/EnablingAnswerCenter.tsx": {
     "hash": "b251d92d7e0a737358e46b4440216a55ef557c70",
@@ -1132,8 +1132,8 @@
     "lastmod": "2026-08-03"
   },
   "src/pages/PrivacyPolicy.tsx": {
-    "hash": "27bd551f873ddbe2092a999b835092f1f43a0659",
-    "lastmod": "2026-05-01"
+    "hash": "d883a6338d41522b98eccff8d3530fabb2d252bb",
+    "lastmod": "2026-12-10"
   },
   "src/pages/ProfessionalGuidanceSigns.tsx": {
     "hash": "114414b0cd9c183bd095ff9302d5460c362ed9be",
