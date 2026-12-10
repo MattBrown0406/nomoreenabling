@@ -53,7 +53,7 @@ const HeroSection = () => {
   };
 
   return (
-    <section className="nme-hero" aria-labelledby="nme-hero-title">
+    <section id="home-hero" className="nme-hero" aria-labelledby="nme-hero-title">
       <div className="nme-paper-noise" aria-hidden="true" />
       <div className="nme-hero-inner">
         <div className="nme-hero-main">
