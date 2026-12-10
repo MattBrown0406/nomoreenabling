@@ -204,6 +204,7 @@ import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-o
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
 import familyBlameImage from "@/assets/family-blame-in-addiction-why-families-turn-on-each-other.jpg.asset.json";
+import menCodependencyImage from "@/assets/codependency-in-men-fathers-husbands-brothers-enabling-addiction.jpg.asset.json";
 import workplaceCodependencyImage from "@/assets/codependency-at-work-family-members-of-addicts-caretaking-at-the-office.jpg.asset.json";
 import codependentPatternsImage from "@/assets/codependent-relationship-patterns-why-do-i-keep-falling-for-people-with-addiction.jpg.asset.json";
 import holidayCodependencyImage from "@/assets/codependency-during-the-holidays-family-roles-addiction.jpg.asset.json";
@@ -225,6 +226,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "codependency-in-men-fathers-husbands-brothers-enabling-addiction",
+    title: "Codependency in Men: How Fathers, Husbands, and Brothers Enable Without Realizing It",
+    excerpt: "Codependency in men often looks like fixing, paying, and staying quiet. Learn how fathers, husbands, and brothers enable addiction and how to finally stop.",
+    category: "Codependency",
+    categories: ["Codependency", "Enabling", "Family Dynamics"],
+    readTime: "6 min read",
+    date: "December 10, 2026",
+    image: menCodependencyImage.url,
+    slug: "codependency-in-men-fathers-husbands-brothers-enabling-addiction",
+    metaTitle: "Codependency in Men: How Fathers & Husbands Enable",
+    metaDescription: "Codependency in men often looks like fixing, paying, and staying quiet. Learn how fathers, husbands, and brothers enable addiction and how to finally stop.",
+  },
   {
     id: "codependency-at-work-family-members-of-addicts-caretaking-at-the-office",
     title: "Codependency at Work: When Caretaking for an Addicted Loved One Follows You to the Office",

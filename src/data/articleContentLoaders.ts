@@ -1,6 +1,7 @@
 export type ArticleContentModule = { default: string };
 
 export const articleContentLoaders: Record<string, () => Promise<ArticleContentModule>> = {
+  "codependency-in-men-fathers-husbands-brothers-enabling-addiction": () => import("./article-content/codependency-in-men-fathers-husbands-brothers-enabling-addiction"),
   "codependency-at-work-family-members-of-addicts-caretaking-at-the-office": () => import("./article-content/codependency-at-work-family-members-of-addicts-caretaking-at-the-office"),
   "family-blame-in-addiction-why-families-turn-on-each-other": () => import("./article-content/family-blame-in-addiction-why-families-turn-on-each-other"),
   "codependent-relationship-patterns-why-do-i-keep-falling-for-people-with-addiction": () => import("./article-content/codependent-relationship-patterns-why-do-i-keep-falling-for-people-with-addiction"),
