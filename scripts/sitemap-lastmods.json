@@ -211,6 +211,10 @@
     "hash": "4a33b0dbba397c2399036791962e21504e70ab58",
     "lastmod": "2026-04-25"
   },
+  "src/data/article-content/codependency-in-men-fathers-husbands-brothers-enabling-addiction.ts": {
+    "hash": "07b44afb0be92bbb0d971f5138e21a28e8f10492",
+    "lastmod": "2026-12-10"
+  },
   "src/data/article-content/codependency-responsibility-trap-addiction-families.ts": {
     "hash": "e92cdba1bd303a700ab2ee5fd56b503278323948",
     "lastmod": "2026-08-31"
@@ -1028,7 +1032,7 @@
     "lastmod": "2026-08-31"
   },
   "src/data/blogPostMeta.ts": {
-    "hash": "985eda91cbe8079ddf5f826d78ce257e5a63805c",
+    "hash": "b94b318777f73bd35b867a25ed294e1abf5d25dd",
     "lastmod": "2026-12-10"
   },
   "src/data/commercialIntentPages.ts": {
