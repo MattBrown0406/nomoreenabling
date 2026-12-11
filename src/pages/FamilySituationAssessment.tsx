@@ -23,7 +23,6 @@ import { supabase } from "@/integrations/supabase/client";
 import { getSupportOffer, type SupportOfferSlug } from "@/data/supportOffers";
 import { trackFunnelEvent } from "@/lib/funnelAnalytics";
 import { friendlyInvokeError, readInvokeError } from "@/lib/invokeError";
-import { trackGAConversion } from "@/lib/gaConversions";
 import NewsletterTurnstile from "@/components/newsletter/NewsletterTurnstile";
 import useNewsletterTurnstile from "@/hooks/useNewsletterTurnstile";
 
@@ -393,23 +392,13 @@ export default function FamilySituationAssessment() {
     if (!result || completedTracked.current) return;
 
     completedTracked.current = true;
-    void trackFunnelEvent("assessment_completed", {
-      source: "family_situation_assessment",
-      assessmentResult: result.id,
-      offerSlug: result.offerSlug,
-    });
-    trackGAConversion("assessment_completed", {
-      assessment_result: result.id,
-      offer_slug: result.offerSlug,
-    });
+    void trackFunnelEvent("assessment_completed", { source: "family_situation_assessment" });
   }, [result]);
 
   const handleAnswer = (questionId: string, value: string) => {
     if (!startedTracked.current) {
       startedTracked.current = true;
-      void trackFunnelEvent("assessment_started", {
-        source: "family_situation_assessment",
-      });
+      void trackFunnelEvent("assessment_started", { source: "family_situation_assessment" });
     }
 
     setAnswers((current) => ({ ...current, [questionId]: value }));
@@ -429,11 +418,7 @@ export default function FamilySituationAssessment() {
     }
 
     setIsSubmitting(true);
-    void trackFunnelEvent("email_capture_attempt", {
-      source: "family_situation_assessment",
-      assessmentResult: result.id,
-      offerSlug: offer?.slug,
-    });
+    void trackFunnelEvent("email_capture_attempt", { source: "family_situation_assessment" });
 
     try {
       const { data, error } = await supabase.functions.invoke("newsletter-signup", {
@@ -458,15 +443,7 @@ export default function FamilySituationAssessment() {
       // (double opt-in), not from the browser.
 
       setCaptureComplete(true);
-      void trackFunnelEvent("email_capture_success", {
-        source: "family_situation_assessment",
-        assessmentResult: result.id,
-        offerSlug: offer?.slug,
-      });
-      trackGAConversion("assessment_email_capture", {
-        assessment_result: result.id,
-        offer_slug: offer?.slug,
-      });
+      void trackFunnelEvent("email_capture_success", { source: "family_situation_assessment" });
       toast({
         title: "Check your inbox to confirm.",
         description: "Use the result below now, then confirm your email before follow-up guidance begins.",
@@ -476,12 +453,7 @@ export default function FamilySituationAssessment() {
     } catch (err) {
       resetTurnstile();
       const serverMessage = friendlyInvokeError(await readInvokeError(err));
-      void trackFunnelEvent("email_capture_failure", {
-        source: "family_situation_assessment",
-        assessmentResult: result.id,
-        offerSlug: offer?.slug,
-        metadata: { reason: serverMessage },
-      });
+      void trackFunnelEvent("email_capture_failure", { source: "family_situation_assessment" });
       toast({
         title: serverMessage ? "Could not subscribe" : "Something went wrong",
         description: serverMessage ?? "Your result is still available below. Please try the email form again later.",
@@ -624,12 +596,7 @@ export default function FamilySituationAssessment() {
                           <Link
                             to={`/support/${offer.slug}`}
                             onClick={() => {
-                              void trackFunnelEvent("assessment_route_click", {
-                                source: "family_situation_assessment",
-                                assessmentResult: result.id,
-                                offerSlug: offer.slug,
-                                targetHref: `/support/${offer.slug}`,
-                              });
+                              void trackFunnelEvent("assessment_route_click", { source: "family_situation_assessment" });
                             }}
                           >
                             See why {offer.name} fits
@@ -706,11 +673,7 @@ export default function FamilySituationAssessment() {
                     <button
                       type="button"
                       onClick={() => {
-                        void trackFunnelEvent("email_capture_failure", {
-                          source: "family_situation_assessment",
-                          assessmentResult: result.id,
-                          metadata: { skipped: true, no_email: true },
-                        });
+                        void trackFunnelEvent("email_capture_failure", { source: "family_situation_assessment" });
                         setCaptureSkipped(true);
                         setCaptureComplete(true);
                       }}

@@ -1,4 +1,6 @@
 import { useEffect, useRef } from "react";
+import { useLocation } from "react-router-dom";
+import { isAssessmentPrivacyPath } from "@/lib/assessmentPrivacy";
 import { cn } from "@/lib/utils";
 import { ADSENSE_CLIENT, ADSENSE_SLOTS, type AdSenseSlotKey } from "@/config/adsense";
 
@@ -30,18 +32,22 @@ const GoogleAdSense = ({
   style,
   minHeight = 120,
 }: GoogleAdSenseProps) => {
+  const { pathname } = useLocation();
+  const excluded = isAssessmentPrivacyPath(pathname);
   const slot = ADSENSE_SLOTS[slotKey];
   const pushedRef = useRef(false);
 
   useEffect(() => {
-    if (!slot || pushedRef.current) return;
+    if (excluded || !slot || pushedRef.current) return;
     try {
       (window.adsbygoogle = window.adsbygoogle || []).push({});
       pushedRef.current = true;
     } catch {
       // AdSense may not be loaded yet (e.g. blocked). Silently ignore.
     }
-  }, [slot]);
+  }, [excluded, slot]);
+
+  if (excluded) return null;
 
   // Nothing to render in production if the slot isn't configured yet.
   if (!slot) {

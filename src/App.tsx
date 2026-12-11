@@ -51,6 +51,7 @@ import FamilyAddictionHelp from "./pages/FamilyAddictionHelp";
 import HelpForParents from "./pages/HelpForParents";
 import ContactFormWidget from "@/components/ContactFormWidget";
 import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
+import { isAssessmentPrivacyPath } from "@/lib/assessmentPrivacy";
 import SocialShareUrlGuard from "@/components/SocialShareUrlGuard";
 import ScrollToTop from "@/components/ScrollToTop";
 import {
@@ -72,6 +73,16 @@ export const AppRoutes = () => {
   useEffect(() => {
     if (needsCleanDocument) window.location.replace("/next-step");
   }, [needsCleanDocument]);
+  // An AdSense script loaded on the last SPA route can keep its listeners.
+  // Cross this boundary in a fresh document; never mount the destination first.
+  const isolatedDocument = typeof document === "undefined"
+    ? isAssessmentPrivacyPath(pathname)
+    : document.documentElement.dataset.nmeAssessmentPrivacy === "true";
+  const crossesPrivacyBoundary = isAssessmentPrivacyPath(pathname) !== isolatedDocument;
+  useEffect(() => {
+    if (crossesPrivacyBoundary && !needsCleanDocument) window.location.reload();
+  }, [crossesPrivacyBoundary, needsCleanDocument]);
+  if (crossesPrivacyBoundary && !needsCleanDocument) return <p>Opening page…</p>;
   if (isPrivateGuide) return needsCleanDocument ? <p>Opening private guide…</p> : <NextStep />;
   return (
   <>

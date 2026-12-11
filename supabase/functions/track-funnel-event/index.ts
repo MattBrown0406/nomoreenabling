@@ -1,5 +1,6 @@
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+import { assessmentCountOnly } from "./assessmentPrivacy.ts";
 
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
@@ -82,7 +83,7 @@ serve(async (req) => {
       );
     }
 
-    const { error } = await supabase.from("funnel_events").insert({
+    const row = assessmentCountOnly(eventName, payload) ?? {
       event_name: eventName,
       page_path: sanitizeText(payload.page_path, 500),
       page_title: sanitizeText(payload.page_title, 500),
@@ -93,7 +94,8 @@ serve(async (req) => {
       offer_slug: sanitizeText(payload.offer_slug, 120),
       target_href: sanitizeText(payload.target_href, 500),
       metadata,
-    });
+    };
+    const { error } = await supabase.from("funnel_events").insert(row);
 
     if (error) {
       console.error("Funnel event insert error:", error.message);

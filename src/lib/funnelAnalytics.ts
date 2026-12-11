@@ -33,12 +33,27 @@ interface FunnelEventProperties {
   metadata?: Record<string, unknown>;
 }
 
+const ASSESSMENT_PATH = "/family-situation-assessment";
+const ASSESSMENT_SOURCE = "family_situation_assessment";
+const ASSESSMENT_EVENTS = new Set<FunnelEventName>([
+  "assessment_started",
+  "assessment_completed",
+  "assessment_route_click",
+]);
+
 export const trackFunnelEvent = async (eventName: FunnelEventName, properties: FunnelEventProperties = {}) => {
   if (typeof window === "undefined") return;
 
+  const countOnly = ASSESSMENT_EVENTS.has(eventName) || properties.source === ASSESSMENT_SOURCE ||
+    window.location.pathname.replace(/\/+$/, "").toLowerCase() === ASSESSMENT_PATH;
+
   try {
     await supabase.functions.invoke("track-funnel-event", {
-      body: {
+      body: countOnly ? {
+        event_name: eventName,
+        page_path: ASSESSMENT_PATH,
+        source: ASSESSMENT_SOURCE,
+      } : {
         event_name: eventName,
         page_path: window.location.pathname,
         page_title: document.title,
