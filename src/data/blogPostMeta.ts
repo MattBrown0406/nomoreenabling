@@ -204,6 +204,7 @@ import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-o
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
 import familyBlameImage from "@/assets/family-blame-in-addiction-why-families-turn-on-each-other.jpg.asset.json";
+import overExplainingImage from "@/assets/over-explaining-boundaries-addicted-loved-one-jade.jpg.asset.json";
 import menCodependencyImage from "@/assets/codependency-in-men-fathers-husbands-brothers-enabling-addiction.jpg.asset.json";
 import workplaceCodependencyImage from "@/assets/codependency-at-work-family-members-of-addicts-caretaking-at-the-office.jpg.asset.json";
 import codependentPatternsImage from "@/assets/codependent-relationship-patterns-why-do-i-keep-falling-for-people-with-addiction.jpg.asset.json";
@@ -228,6 +229,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "over-explaining-boundaries-addicted-loved-one-jade",
+    title: "Over-Explaining Boundaries: Why You Don't Owe Your Addicted Loved One a Defense",
+    excerpt: "Over-explaining boundaries turns limits into debates. Learn why families do it, how the JADE trap works, and how to say no to an addicted loved one kindly.",
+    category: "Boundaries",
+    categories: ["Boundaries", "Enabling", "Communication"],
+    readTime: "6 min read",
+    date: "December 11, 2026",
+    image: overExplainingImage.url,
+    slug: "over-explaining-boundaries-addicted-loved-one-jade",
+    metaTitle: "Over-Explaining Boundaries: The JADE Trap for Families",
+    metaDescription: "Over-explaining boundaries turns limits into debates. Learn why families do it, how the JADE trap works, and how to say no to an addicted loved one kindly.",
+  },
   {
     id: "codependency-in-men-fathers-husbands-brothers-enabling-addiction",
     title: "Codependency in Men: How Fathers, Husbands, and Brothers Enable Without Realizing It",
