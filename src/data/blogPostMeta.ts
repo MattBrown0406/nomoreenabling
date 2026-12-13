@@ -204,6 +204,7 @@ import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-o
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
 import familyBlameImage from "@/assets/family-blame-in-addiction-why-families-turn-on-each-other.jpg.asset.json";
+import separatePersonImage from "@/assets/separate-the-person-from-the-addiction-boundaries.jpg.asset.json";
 import overExplainingImage from "@/assets/over-explaining-boundaries-addicted-loved-one-jade.jpg.asset.json";
 import menCodependencyImage from "@/assets/codependency-in-men-fathers-husbands-brothers-enabling-addiction.jpg.asset.json";
 import workplaceCodependencyImage from "@/assets/codependency-at-work-family-members-of-addicts-caretaking-at-the-office.jpg.asset.json";
@@ -229,6 +230,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "separate-the-person-from-the-addiction-boundaries",
+    title: "How to Separate the Person From the Addiction When You Set Boundaries",
+    excerpt: "Learn how to separate the person from the addiction so your boundaries stop the harmful behavior without rejecting the loved one you still believe in.",
+    category: "Boundaries",
+    categories: ["Boundaries", "Enabling", "Communication"],
+    readTime: "6 min read",
+    date: "December 12, 2026",
+    image: separatePersonImage.url,
+    slug: "separate-the-person-from-the-addiction-boundaries",
+    metaTitle: "Separate the Person From the Addiction With Boundaries",
+    metaDescription: "Learn how to separate the person from the addiction so your boundaries stop the harmful behavior without rejecting the loved one you still believe in.",
+  },
   {
     id: "over-explaining-boundaries-addicted-loved-one-jade",
     title: "Over-Explaining Boundaries: Why You Don't Owe Your Addicted Loved One a Defense",

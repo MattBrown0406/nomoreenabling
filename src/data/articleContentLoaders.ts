@@ -1,6 +1,7 @@
 export type ArticleContentModule = { default: string };
 
 export const articleContentLoaders: Record<string, () => Promise<ArticleContentModule>> = {
+  "separate-the-person-from-the-addiction-boundaries": () => import("./article-content/separate-the-person-from-the-addiction-boundaries"),
   "over-explaining-boundaries-addicted-loved-one-jade": () => import("./article-content/over-explaining-boundaries-addicted-loved-one-jade"),
   "codependency-in-men-fathers-husbands-brothers-enabling-addiction": () => import("./article-content/codependency-in-men-fathers-husbands-brothers-enabling-addiction"),
   "codependency-at-work-family-members-of-addicts-caretaking-at-the-office": () => import("./article-content/codependency-at-work-family-members-of-addicts-caretaking-at-the-office"),
