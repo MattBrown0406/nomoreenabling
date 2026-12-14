@@ -23,7 +23,7 @@ const moneyPathMap = [
   {
     stage: "1",
     title: "No More Enabling",
-    description: "Answer the question, name the pattern, and help the reader stop spinning.",
+    description: "Start with the situation you’re facing, from requests for money to a boundary that keeps getting crossed.",
     href: "/start-here",
     cta: "Choose a path",
     internal: true,
@@ -31,7 +31,7 @@ const moneyPathMap = [
   {
     stage: "2",
     title: "Sober Helpline",
-    description: "Move the reader into live support, Family Squares, or private coaching when the family needs help applying the answer.",
+    description: "Explore questions about family support, group meetings and private coaching.",
     href: withOwnedUtm("https://soberhelpline.com/family-addiction-answers", {
       medium: "answer_library",
       content: "money_path_map",
@@ -42,7 +42,7 @@ const moneyPathMap = [
   {
     stage: "3",
     title: "Freedom Interventions",
-    description: "Route high-risk readers into intervention readiness when treatment refusal, relapse, or safety has crossed the line.",
+    description: "If you’re considering an intervention, review the questions about readiness with your family.",
     href: withOwnedUtm("https://freedominterventions.com/intervention-readiness", {
       medium: "answer_library",
       content: "money_path_map",
@@ -109,7 +109,7 @@ export default function Answers() {
                 <p className="mt-6 max-w-3xl text-lg text-muted-foreground md:text-xl">
                   This page turns No More Enabling into an answer library for families and search engines. Start with the question closest to what is happening today, then move into the guide, assessment, or support path that fits.
                 </p>
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <div className="mt-8 flex flex-col flex-wrap gap-3 sm:flex-row [&>a]:h-auto [&>a]:min-h-11 [&>a]:whitespace-normal [&>a]:py-3 [&>a]:text-center">
                   <Button asChild size="lg">
                     <Link to="/family-situation-assessment">
                       Take the family assessment
@@ -153,12 +153,12 @@ export default function Answers() {
             </Link>
             <div className="rounded-2xl border border-primary/20 bg-primary/5 p-6 md:p-8">
               <div className="mb-6 max-w-3xl">
-                <p className="text-sm font-semibold uppercase tracking-wide text-primary">Cross-site money path</p>
+                <p className="text-sm font-semibold uppercase tracking-wide text-primary">Family support options</p>
                 <h2 className="mt-2 font-serif text-3xl font-bold text-foreground">
-                  Education here should hand off to support, coaching, or intervention.
+                  What kind of help are you looking for?
                 </h2>
                 <p className="mt-3 text-muted-foreground">
-                  No More Enabling is the search and trust layer. Sober Helpline is the support and coaching layer. Freedom Interventions is the high-ticket intervention layer when the family needs structure.
+                  You can start with a guide, learn about family support or explore what an intervention involves. Choose the option that fits your family today.
                 </p>
               </div>
               <div className="grid gap-4 md:grid-cols-3">
@@ -327,7 +327,7 @@ export default function Answers() {
               <CardContent className="p-6">
                 <CheckCircle2 className="h-8 w-8 text-primary" />
                 <h2 className="mt-4 font-serif text-2xl font-bold text-foreground">Private guidance</h2>
-                <p className="mt-3 text-sm text-muted-foreground">When the question is no longer theoretical, route the family into coaching or intervention guidance.</p>
+                <p className="mt-3 text-sm text-muted-foreground">Have a question specific to your family? Explore a private consultation.</p>
                 <Link to="/family-addiction-consultation" className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary">
                   Request guidance
                   <ArrowRight className="h-4 w-4" />
