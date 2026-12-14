@@ -204,6 +204,7 @@ import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-o
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
 import familyBlameImage from "@/assets/family-blame-in-addiction-why-families-turn-on-each-other.jpg.asset.json";
+import peoplePleasingImage from "@/assets/people-pleasing-and-boundaries-fawn-response-addicted-loved-one.jpg.asset.json";
 import separatePersonImage from "@/assets/separate-the-person-from-the-addiction-boundaries.jpg.asset.json";
 import overExplainingImage from "@/assets/over-explaining-boundaries-addicted-loved-one-jade.jpg.asset.json";
 import menCodependencyImage from "@/assets/codependency-in-men-fathers-husbands-brothers-enabling-addiction.jpg.asset.json";
@@ -230,6 +231,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "people-pleasing-and-boundaries-fawn-response-addicted-loved-one",
+    title: "People-Pleasing and Boundaries: Why Saying No to Your Addicted Loved One Feels So Scary",
+    excerpt: "Why does saying no to your addicted loved one feel so scary? Learn how people-pleasing and the fawn response block boundaries, and how to start small today.",
+    category: "Boundaries",
+    categories: ["Boundaries", "Codependency", "Enabling"],
+    readTime: "6 min read",
+    date: "December 13, 2026",
+    image: peoplePleasingImage.url,
+    slug: "people-pleasing-and-boundaries-fawn-response-addicted-loved-one",
+    metaTitle: "People-Pleasing and Boundaries: Why Saying No Is Scary",
+    metaDescription: "Why does saying no to your addicted loved one feel so scary? Learn how people-pleasing and the fawn response block boundaries, and how to start small today.",
+  },
   {
     id: "separate-the-person-from-the-addiction-boundaries",
     title: "How to Separate the Person From the Addiction When You Set Boundaries",
