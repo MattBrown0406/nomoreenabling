@@ -1,6 +1,7 @@
 export type ArticleContentModule = { default: string };
 
 export const articleContentLoaders: Record<string, () => Promise<ArticleContentModule>> = {
+  "boundary-letter-to-an-addicted-loved-one-sample-template": () => import("./article-content/boundary-letter-to-an-addicted-loved-one-sample-template"),
   "people-pleasing-and-boundaries-fawn-response-addicted-loved-one": () => import("./article-content/people-pleasing-and-boundaries-fawn-response-addicted-loved-one"),
   "separate-the-person-from-the-addiction-boundaries": () => import("./article-content/separate-the-person-from-the-addiction-boundaries"),
   "over-explaining-boundaries-addicted-loved-one-jade": () => import("./article-content/over-explaining-boundaries-addicted-loved-one-jade"),

@@ -204,6 +204,7 @@ import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-o
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
 import familyBlameImage from "@/assets/family-blame-in-addiction-why-families-turn-on-each-other.jpg.asset.json";
+import boundaryLetterImage from "@/assets/boundary-letter-to-an-addicted-loved-one-sample-template.jpg.asset.json";
 import peoplePleasingImage from "@/assets/people-pleasing-and-boundaries-fawn-response-addicted-loved-one.jpg.asset.json";
 import separatePersonImage from "@/assets/separate-the-person-from-the-addiction-boundaries.jpg.asset.json";
 import overExplainingImage from "@/assets/over-explaining-boundaries-addicted-loved-one-jade.jpg.asset.json";
@@ -231,6 +232,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "boundary-letter-to-an-addicted-loved-one-sample-template",
+    title: "How to Write a Boundary Letter to an Addicted Loved One (With a Sample Template)",
+    excerpt: "Learn how to write a boundary letter to an addicted loved one: what to include, what to leave out, a sample template, and how to hold the line afterward.",
+    category: "Boundaries",
+    categories: ["Boundaries", "Communication", "Enabling"],
+    readTime: "5 min read",
+    date: "December 17, 2026",
+    image: boundaryLetterImage.url,
+    slug: "boundary-letter-to-an-addicted-loved-one-sample-template",
+    metaTitle: "How to Write a Boundary Letter to an Addicted Loved One",
+    metaDescription: "Learn how to write a boundary letter to an addicted loved one: what to include, what to leave out, a sample template, and how to hold the line afterward.",
+  },
   {
     id: "people-pleasing-and-boundaries-fawn-response-addicted-loved-one",
     title: "People-Pleasing and Boundaries: Why Saying No to Your Addicted Loved One Feels So Scary",
