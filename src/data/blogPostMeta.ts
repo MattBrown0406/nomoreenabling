@@ -204,6 +204,7 @@ import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-o
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
 import familyBlameImage from "@/assets/family-blame-in-addiction-why-families-turn-on-each-other.jpg.asset.json";
+import coParentingImage from "@/assets/co-parenting-with-an-addict-boundaries-protect-kids-without-enabling.jpg.asset.json";
 import boundaryLetterImage from "@/assets/boundary-letter-to-an-addicted-loved-one-sample-template.jpg.asset.json";
 import peoplePleasingImage from "@/assets/people-pleasing-and-boundaries-fawn-response-addicted-loved-one.jpg.asset.json";
 import separatePersonImage from "@/assets/separate-the-person-from-the-addiction-boundaries.jpg.asset.json";
@@ -232,6 +233,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "co-parenting-with-an-addict-boundaries-protect-kids-without-enabling",
+    title: "Co-Parenting With an Addict: How to Set Boundaries That Protect Your Kids Without Enabling",
+    excerpt: "Co-parenting with an addict? Learn how to set boundaries that keep your kids safe, avoid enabling your ex, and handle tested limits with calm and confidence.",
+    category: "Boundaries",
+    categories: ["Boundaries", "Enabling", "Family Dynamics"],
+    readTime: "6 min read",
+    date: "December 18, 2026",
+    image: coParentingImage.url,
+    slug: "co-parenting-with-an-addict-boundaries-protect-kids-without-enabling",
+    metaTitle: "Co-Parenting With an Addict: Boundaries That Protect Kids",
+    metaDescription: "Co-parenting with an addict? Learn how to set boundaries that keep your kids safe, avoid enabling your ex, and handle tested limits with calm and confidence.",
+  },
   {
     id: "boundary-letter-to-an-addicted-loved-one-sample-template",
     title: "How to Write a Boundary Letter to an Addicted Loved One (With a Sample Template)",
