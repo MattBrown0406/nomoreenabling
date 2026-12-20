@@ -27,6 +27,7 @@ import SoberHelplineAppBanner from "@/components/ads/SoberHelplineAppBanner";
 import { trackFunnelEvent } from "@/lib/funnelAnalytics";
 import LeadMagnetCard from "@/components/LeadMagnetCard";
 import SoberHelplineBridgeCallout from "@/components/blog/SoberHelplineBridgeCallout";
+import MondayMeetingInvite from "@/components/blog/MondayMeetingInvite";
 import { getLeadMagnetForArticle } from "@/data/leadMagnets";
 import { getCommercialIntentPageForContext } from "@/data/commercialIntentPages";
 import { getInternalMoneyPageLink } from "@/data/internalMoneyPageLinks";
@@ -1078,6 +1079,10 @@ const ArticlePage = () => {
                       </div>
                     </div>
                   )}
+
+                  <div className="mb-8">
+                    <MondayMeetingInvite articleSlug={article.slug} />
+                  </div>
 
                   <div className="rounded-2xl bg-secondary/40 border border-border p-6 mb-8">
                     <p className="text-sm uppercase tracking-wide text-primary font-medium">Need a steadier next step?</p>
