@@ -204,6 +204,7 @@ import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-o
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
 import familyBlameImage from "@/assets/family-blame-in-addiction-why-families-turn-on-each-other.jpg.asset.json";
+import yearEndReviewImage from "@/assets/reviewing-boundaries-with-an-addicted-loved-one-year-end-check-in.jpg.asset.json";
 import coParentingImage from "@/assets/co-parenting-with-an-addict-boundaries-protect-kids-without-enabling.jpg.asset.json";
 import boundaryLetterImage from "@/assets/boundary-letter-to-an-addicted-loved-one-sample-template.jpg.asset.json";
 import peoplePleasingImage from "@/assets/people-pleasing-and-boundaries-fawn-response-addicted-loved-one.jpg.asset.json";
@@ -233,6 +234,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "reviewing-boundaries-with-an-addicted-loved-one-year-end-check-in",
+    title: "Reviewing Boundaries with an Addicted Loved One: A Year-End Check-In for Families",
+    excerpt: "Reviewing boundaries with an addicted loved one before the new year? Use this gentle year-end check-in to see what worked, what didn't, and what to reset.",
+    category: "Boundaries",
+    categories: ["Boundaries", "Enabling", "Family Dynamics"],
+    readTime: "6 min read",
+    date: "December 20, 2026",
+    image: yearEndReviewImage.url,
+    slug: "reviewing-boundaries-with-an-addicted-loved-one-year-end-check-in",
+    metaTitle: "Reviewing Boundaries with an Addicted Loved One: Year-End",
+    metaDescription: "Reviewing boundaries with an addicted loved one before the new year? Use this gentle year-end check-in to see what worked, what didn't, and what to reset.",
+  },
   {
     id: "co-parenting-with-an-addict-boundaries-protect-kids-without-enabling",
     title: "Co-Parenting With an Addict: How to Set Boundaries That Protect Your Kids Without Enabling",
