@@ -204,6 +204,7 @@ import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-o
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
 import familyBlameImage from "@/assets/family-blame-in-addiction-why-families-turn-on-each-other.jpg.asset.json";
+import journalingImage from "@/assets/journaling-for-families-of-addicts-prompts-to-stop-enabling.jpg.asset.json";
 import yearEndReviewImage from "@/assets/reviewing-boundaries-with-an-addicted-loved-one-year-end-check-in.jpg.asset.json";
 import coParentingImage from "@/assets/co-parenting-with-an-addict-boundaries-protect-kids-without-enabling.jpg.asset.json";
 import boundaryLetterImage from "@/assets/boundary-letter-to-an-addicted-loved-one-sample-template.jpg.asset.json";
@@ -234,6 +235,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "journaling-for-families-of-addicts-prompts-to-stop-enabling",
+    title: "Journaling for Families of Addicts: How Writing Helps You Stop Enabling and Start Healing",
+    excerpt: "Journaling for families of addicts can help you spot enabling patterns, calm the worry, and reconnect with yourself. Simple prompts and a 5-minute routine.",
+    category: "Enabling",
+    categories: ["Enabling", "Self-Care", "Family Support"],
+    readTime: "6 min read",
+    date: "December 21, 2026",
+    image: journalingImage.url,
+    slug: "journaling-for-families-of-addicts-prompts-to-stop-enabling",
+    metaTitle: "Journaling for Families of Addicts: Prompts to Stop Enabling",
+    metaDescription: "Journaling for families of addicts can help you spot enabling patterns, calm the worry, and reconnect with yourself. Simple prompts and a 5-minute routine.",
+  },
   {
     id: "reviewing-boundaries-with-an-addicted-loved-one-year-end-check-in",
     title: "Reviewing Boundaries with an Addicted Loved One: A Year-End Check-In for Families",

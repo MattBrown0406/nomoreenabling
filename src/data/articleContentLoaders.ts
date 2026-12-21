@@ -1,6 +1,7 @@
 export type ArticleContentModule = { default: string };
 
 export const articleContentLoaders: Record<string, () => Promise<ArticleContentModule>> = {
+  "journaling-for-families-of-addicts-prompts-to-stop-enabling": () => import("./article-content/journaling-for-families-of-addicts-prompts-to-stop-enabling"),
   "reviewing-boundaries-with-an-addicted-loved-one-year-end-check-in": () => import("./article-content/reviewing-boundaries-with-an-addicted-loved-one-year-end-check-in"),
   "co-parenting-with-an-addict-boundaries-protect-kids-without-enabling": () => import("./article-content/co-parenting-with-an-addict-boundaries-protect-kids-without-enabling"),
   "boundary-letter-to-an-addicted-loved-one-sample-template": () => import("./article-content/boundary-letter-to-an-addicted-loved-one-sample-template"),
