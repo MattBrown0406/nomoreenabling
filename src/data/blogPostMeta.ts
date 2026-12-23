@@ -204,6 +204,7 @@ import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-o
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
 import familyBlameImage from "@/assets/family-blame-in-addiction-why-families-turn-on-each-other.jpg.asset.json";
+import acceptingHelpImage from "@/assets/accepting-help-when-loved-one-has-addiction-why-its-hard-to-say-yes.jpg.asset.json";
 import journalingImage from "@/assets/journaling-for-families-of-addicts-prompts-to-stop-enabling.jpg.asset.json";
 import yearEndReviewImage from "@/assets/reviewing-boundaries-with-an-addicted-loved-one-year-end-check-in.jpg.asset.json";
 import coParentingImage from "@/assets/co-parenting-with-an-addict-boundaries-protect-kids-without-enabling.jpg.asset.json";
@@ -235,6 +236,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "accepting-help-when-loved-one-has-addiction-why-its-hard-to-say-yes",
+    title: "Accepting Help When a Loved One Has an Addiction: Why It's So Hard to Say Yes",
+    excerpt: "Accepting help when a loved one has an addiction can feel impossible. Learn why families struggle to say yes and how receiving support helps you stop enabling.",
+    category: "Family Support",
+    categories: ["Family Support", "Enabling", "Self-Care"],
+    readTime: "6 min read",
+    date: "December 23, 2026",
+    image: acceptingHelpImage.url,
+    slug: "accepting-help-when-loved-one-has-addiction-why-its-hard-to-say-yes",
+    metaTitle: "Accepting Help When a Loved One Has an Addiction",
+    metaDescription: "Accepting help when a loved one has an addiction can feel impossible. Learn why families struggle to say yes and how receiving support helps you stop enabling.",
+  },
   {
     id: "journaling-for-families-of-addicts-prompts-to-stop-enabling",
     title: "Journaling for Families of Addicts: How Writing Helps You Stop Enabling and Start Healing",
