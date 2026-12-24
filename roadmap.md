@@ -5,6 +5,9 @@
 
 # Article publication
 
+- [x] Prepare the December 24 unhealthy coping article and symbolic illustration.
+- [x] Verify the December 24 article on desktop and mobile in preview without publishing.
+
 - [x] Prepare the December 20 year-end boundaries check-in article and symbolic illustration.
 - [x] Verify the December 20 article on desktop and mobile in preview without publishing.
 
