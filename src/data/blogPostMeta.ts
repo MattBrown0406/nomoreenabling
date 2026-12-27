@@ -204,6 +204,7 @@ import sleepWorryImage from "@/assets/cant-sleep-worrying-about-addicted-loved-o
 import holidayGiftsImage from "@/assets/gifts-for-an-addicted-loved-one-holiday-giving-without-enabling.jpg.asset.json";
 import grandparentsRaisingImage from "@/assets/grandparents-raising-grandchildren-addiction.jpg.asset.json";
 import familyBlameImage from "@/assets/family-blame-in-addiction-why-families-turn-on-each-other.jpg.asset.json";
+import privacyInRecoveryImage from "@/assets/respecting-loved-ones-privacy-in-recovery-what-families-dont-need-to-know.jpg.asset.json";
 import unhealthyCopingImage from "@/assets/unhealthy-coping-mechanisms-families-of-addicts-numbing-your-own-pain.jpg.asset.json";
 import acceptingHelpImage from "@/assets/accepting-help-when-loved-one-has-addiction-why-its-hard-to-say-yes.jpg.asset.json";
 import journalingImage from "@/assets/journaling-for-families-of-addicts-prompts-to-stop-enabling.jpg.asset.json";
@@ -237,6 +238,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "respecting-loved-ones-privacy-in-recovery-what-families-dont-need-to-know",
+    title: "Respecting Privacy in Recovery: What Families Don't Need to Know (and What You Do)",
+    excerpt: "Wondering how much you should know about a loved one's recovery? Learn how respecting privacy in recovery builds trust without enabling or controlling.",
+    category: "Recovery",
+    categories: ["Recovery", "Enabling", "Boundaries"],
+    readTime: "6 min read",
+    date: "December 27, 2026",
+    image: privacyInRecoveryImage.url,
+    slug: "respecting-loved-ones-privacy-in-recovery-what-families-dont-need-to-know",
+    metaTitle: "Privacy in Recovery: What Families Don't Need to Know",
+    metaDescription: "Wondering how much you should know about a loved one's recovery? Learn how respecting privacy in recovery builds trust without enabling or controlling.",
+  },
   {
     id: "unhealthy-coping-mechanisms-families-of-addicts-numbing-your-own-pain",
     title: "Unhealthy Coping Mechanisms for Families of Addicts: Are You Numbing Your Own Pain?",
