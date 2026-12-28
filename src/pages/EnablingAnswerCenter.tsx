@@ -142,6 +142,12 @@ export default function EnablingAnswerCenter() {
               </article>
             ))}
           </div>
+          <nav aria-label="Common family questions" className="mt-6 flex flex-col items-start font-semibold text-primary underline">
+            <Link className="inline-flex min-h-11 items-center" to="/answers/pay-rent">Should I pay my adult child’s rent?</Link>
+            <Link className="inline-flex min-h-11 items-center" to="/answers/spouse-wont-stop-drinking">What if my spouse won’t stop drinking?</Link>
+            <Link className="inline-flex min-h-11 items-center" to="/answers/what-to-say-refuses-rehab">What can I say when someone refuses rehab?</Link>
+            <Link className="inline-flex min-h-11 items-center" to="/answers">Browse all family questions</Link>
+          </nav>
         </section>
 
         <section className="border-y border-border bg-muted/30 py-12">

@@ -94,7 +94,7 @@ const HubPage = () => {
         </script>
       </Helmet>
       <Header />
-      <main className="flex-1">
+      <main className="family-guide-layout flex-1">
         <section className="container mx-auto px-4 py-14 md:py-20">
           <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
             <div>
@@ -234,7 +234,7 @@ const StatePage = ({ state }: { state: WesternState }) => {
         ]}
       />
       <Header />
-      <main className="flex-1">
+      <main className="family-guide-layout flex-1">
         <nav aria-label="Breadcrumb" className="container mx-auto px-4 pt-8 text-sm text-muted-foreground">
           <Link to={INTERVENTION_HUB_PATH} className="hover:text-primary">Intervention services</Link>
           <span aria-hidden="true"> / </span>

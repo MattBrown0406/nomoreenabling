@@ -146,7 +146,7 @@ const HubPage = () => {
         </script>
       </Helmet>
       <Header />
-      <main className="flex-1">
+      <main className="family-guide-layout flex-1">
         <section className="container mx-auto px-4 py-14 md:py-20 max-w-5xl">
           <span className="inline-flex items-center gap-2 rounded-full bg-primary/10 text-primary px-4 py-1.5 text-sm font-medium mb-6">
             <HeartHandshake className="h-4 w-4" aria-hidden="true" />
@@ -335,7 +335,7 @@ const MetroDetail = ({ metro }: { metro: MetroPage }) => {
         ]}
       />
       <Header />
-      <main className="flex-1">
+      <main className="family-guide-layout flex-1">
         <nav aria-label="Breadcrumb" className="container mx-auto px-4 pt-8 text-sm text-muted-foreground">
           <Link to={FAMILY_HELP_HUB_PATH} className="hover:text-primary">Family addiction help</Link>
           <span aria-hidden="true"> / </span>

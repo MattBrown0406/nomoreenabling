@@ -91,7 +91,7 @@ export default function TopicHubDetail() {
       />
       <Header />
 
-      <main className="flex-1 container mx-auto px-4 py-14 md:py-20">
+      <main className="family-guide-layout flex-1 container mx-auto px-4 py-14 md:py-20">
         <div className="max-w-5xl">
           <Link to="/topic-hubs" className="text-sm text-muted-foreground hover:text-foreground transition-colors">← Back to topic hubs</Link>
           <div className="mt-5 rounded-3xl border border-primary/15 bg-gradient-to-br from-primary/10 via-background to-secondary/30 p-8 md:p-10">
@@ -201,26 +201,31 @@ export default function TopicHubDetail() {
                   </div>
                 ))}
               </div>
+              {hub.slug === "boundaries" && (
+                <Link className="mt-4 inline-flex min-h-11 items-center font-semibold text-primary underline" to="/answers/boundaries-vs-ultimatums">
+                  What’s the difference between a boundary and an ultimatum?
+                </Link>
+              )}
             </section>
 
             <div className="rounded-2xl border border-border bg-card p-6">
-              <p className="text-sm uppercase tracking-wide text-primary font-medium">Why families trust this</p>
-              <h2 className="font-serif text-2xl font-bold text-foreground mt-2">The goal is clarity, not content for content’s sake</h2>
+              <p className="text-sm uppercase tracking-wide text-primary font-medium">Using this guide</p>
+              <h2 className="font-serif text-3xl font-bold text-foreground mt-2">Start with one recent conversation</h2>
               <p className="mt-3 text-muted-foreground">
-                This hub is meant to help families read in a smarter order, spot the pattern faster, and take one sturdier step instead of circling the same fear.
+                Think about what your loved one asked for, how you responded and what happened afterward. What would you like to do differently next time?
               </p>
               <div className="mt-5 grid gap-3 sm:grid-cols-3">
                 <div className="rounded-xl bg-secondary/40 p-4">
-                  <p className="font-medium text-foreground">Pattern-first</p>
-                  <p className="text-sm text-muted-foreground mt-1">Less random reading. More useful sequencing.</p>
+                  <p className="font-medium text-foreground">Notice the pattern</p>
+                  <p className="text-sm text-muted-foreground mt-1">Has this same request come up before?</p>
                 </div>
                 <div className="rounded-xl bg-secondary/40 p-4">
                   <p className="font-medium text-foreground">Built from field experience</p>
                   <p className="text-sm text-muted-foreground mt-1">Grounded in real intervention and family support work.</p>
                 </div>
                 <div className="rounded-xl bg-secondary/40 p-4">
-                  <p className="font-medium text-foreground">Action-oriented</p>
-                  <p className="text-sm text-muted-foreground mt-1">Every hub should leave you with a next move.</p>
+                  <p className="font-medium text-foreground">Find your words</p>
+                  <p className="text-sm text-muted-foreground mt-1">Write down one sentence you feel comfortable saying.</p>
                 </div>
               </div>
             </div>

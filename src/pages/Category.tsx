@@ -86,7 +86,7 @@ const Category = () => {
       )}
       <Header />
       
-      <main className="container mx-auto px-4 py-12">
+      <main className="container mx-auto px-4 py-12 [&_.grid>*]:min-w-0">
         <Link 
           to="/articles" 
           className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors mb-8"

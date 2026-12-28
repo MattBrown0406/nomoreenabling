@@ -2,6 +2,16 @@
 @tailwind components;
 @tailwind utilities;
 
+.family-guide-layout :is(.grid, .flex) > * { min-width: 0; }
+.family-guide-layout :is(h1, h2, h3, p, a, button) { overflow-wrap: anywhere; }
+.family-guide-layout :is(a, button).whitespace-nowrap {
+  white-space: normal;
+  text-align: center;
+  max-width: 100%;
+  height: auto;
+  min-height: 44px;
+}
+
 @layer base {
   :root {
     --background: 40 25% 97%;
