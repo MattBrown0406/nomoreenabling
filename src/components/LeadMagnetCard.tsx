@@ -185,7 +185,7 @@ const LeadMagnetCard = ({ magnet, source, articleSlug, hubSlug, compact = false 
               value={firstName}
               onChange={(event) => setFirstName(event.target.value)}
             />
-            <div className="grid gap-3 sm:grid-cols-[1fr_auto]">
+            <div className="grid min-w-0 grid-cols-1 gap-3">
               <Input
                 type="email"
                 placeholder="Email address"
@@ -193,11 +193,12 @@ const LeadMagnetCard = ({ magnet, source, articleSlug, hubSlug, compact = false 
                 onChange={(event) => setEmail(event.target.value)}
                 required
               />
-              <Button type="submit" disabled={isSubmitting || !turnstileToken}>
+              <Button type="submit" className="h-auto min-h-11 whitespace-normal" disabled={isSubmitting || !turnstileToken}>
                 {isSubmitting ? "Unlocking..." : magnet.formTitle}
               </Button>
             </div>
             <NewsletterTurnstile
+              size="compact"
               resetKey={turnstileResetKey}
               onTokenChange={setTurnstileToken}
             />

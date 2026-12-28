@@ -4,6 +4,7 @@ interface NewsletterTurnstileProps {
   onTokenChange: (token: string | null) => void;
   resetKey?: number;
   className?: string;
+  size?: "compact" | "flexible";
 }
 
 const siteKey = import.meta.env.VITE_TURNSTILE_SITE_KEY as string | undefined;
@@ -17,6 +18,7 @@ const siteKey = import.meta.env.VITE_TURNSTILE_SITE_KEY as string | undefined;
 const NewsletterTurnstile = ({
   onTokenChange,
   resetKey = 0,
+  size = "flexible",
   className = "flex min-h-0 justify-center",
 }: NewsletterTurnstileProps) => {
   if (!siteKey) {
@@ -43,7 +45,7 @@ const NewsletterTurnstile = ({
         refreshExpired: "auto",
         refreshTimeout: "auto",
         responseField: false,
-        size: "flexible",
+        size,
         theme: "auto",
       }}
     />
