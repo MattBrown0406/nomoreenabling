@@ -1,6 +1,7 @@
 export type ArticleContentModule = { default: string };
 
 export const articleContentLoaders: Record<string, () => Promise<ArticleContentModule>> = {
+  "enabling-after-rehab-slipping-back-into-old-habits-family-guide": () => import("./article-content/enabling-after-rehab-slipping-back-into-old-habits-family-guide"),
   "respecting-loved-ones-privacy-in-recovery-what-families-dont-need-to-know": () => import("./article-content/respecting-loved-ones-privacy-in-recovery-what-families-dont-need-to-know"),
   "unhealthy-coping-mechanisms-families-of-addicts-numbing-your-own-pain": () => import("./article-content/unhealthy-coping-mechanisms-families-of-addicts-numbing-your-own-pain"),
   "accepting-help-when-loved-one-has-addiction-why-its-hard-to-say-yes": () => import("./article-content/accepting-help-when-loved-one-has-addiction-why-its-hard-to-say-yes"),

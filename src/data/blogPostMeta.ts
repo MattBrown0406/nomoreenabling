@@ -1,3 +1,4 @@
+import enablingAfterRehabImage from "@/assets/enabling-after-rehab-slipping-back-into-old-habits-family-guide.jpg.asset.json";
 import addictionFamilyCommunicationImage from "@/assets/addiction-family-communication.jpg";
 import holdLimitsPushesBackImage from "@/assets/hold-limits-addicted-pushes-back.jpg";
 import reclaimingIdentityImage from "@/assets/reclaiming-identity-after-enabling.jpg";
@@ -238,6 +239,20 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "enabling-after-rehab-slipping-back-into-old-habits-family-guide",
+    title: "Enabling After Rehab: How to Catch Yourself Slipping Back Into Old Habits",
+    excerpt: "Slipping back into old habits now that your loved one is sober? Learn the signs of enabling after rehab and gentle steps to support recovery without rescuing.",
+    category: "Recovery",
+    categories: ["Recovery", "Enabling", "Boundaries"],
+    readTime: "6 min read",
+    date: "December 28, 2026",
+    image: enablingAfterRehabImage.url,
+    slug: "enabling-after-rehab-slipping-back-into-old-habits-family-guide",
+    metaTitle: "Enabling After Rehab: Catching Old Habits Early",
+    metaDescription: "Slipping back into old habits now that your loved one is sober? Learn the signs of enabling after rehab and gentle steps to support recovery without rescuing.",
+  },
+
   {
     id: "respecting-loved-ones-privacy-in-recovery-what-families-dont-need-to-know",
     title: "Respecting Privacy in Recovery: What Families Don't Need to Know (and What You Do)",
