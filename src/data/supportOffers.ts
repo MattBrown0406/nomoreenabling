@@ -124,20 +124,19 @@ export const supportOffers: SupportOffer[] = [
   {
     slug: "party-wreckers",
     name: "Party Wreckers",
-    eyebrow: "Prevention and sober culture",
-    headline: "Support healthier choices before the crisis gets louder",
+    eyebrow: "Family podcast",
+    headline: "Conversations about addiction and recovery",
     description:
-      "Party Wreckers is the bridge for families, schools, and communities that want prevention, substance-free momentum, and a stronger alternative to drinking or drug-centered social pressure.",
+      "Listen to Matt Brown and guests on The Party Wreckers Podcast as they discuss enabling, family boundaries, intervention and recovery.",
     bestFor: [
-      "Parents worried about teen or young adult substance use",
-      "Schools, groups, or communities looking for prevention messaging",
-      "Families who want to interrupt risky social patterns earlier",
-      "Readers who need a prevention-minded resource, not only crisis guidance",
+      "Families who prefer listening to reading",
+      "Parents and partners trying to understand enabling",
+      "Anyone who wants to hear how others talk about recovery",
     ],
     whatHappensNext: [
-      "Move the conversation upstream before addiction is the only topic",
-      "Create language around social pressure, parties, drinking, and risk",
-      "Point younger audiences toward healthier belonging and identity",
+      "Browse episodes by the question on your mind",
+      "Listen on your own or share an episode with a family member",
+      "Write down one idea you’d like to discuss together",
     ],
     notFor: [
       "A replacement for treatment when a substance use disorder is already active",
@@ -145,13 +144,13 @@ export const supportOffers: SupportOffer[] = [
       "Shame-based scare tactics",
     ],
     whyItFits:
-      "If you’re worried about drinking or drug use at parties, Party Wreckers offers a starting point for talking with your teen or young adult about social pressure.",
+      "If you keep having the same argument about helping versus enabling, listening to an episode about boundaries together can give you a different place to start.",
     primaryLabel: "Visit Party Wreckers",
     primaryHref: "https://partywreckers.com",
-    secondaryLabel: "Read family prevention articles",
+    secondaryLabel: "Read family articles",
     secondaryHref: "/articles",
     external: true,
-    keywords: "party wreckers, youth substance use prevention, sober events, addiction prevention families",
+    keywords: "party wreckers podcast, family boundaries, addiction recovery, intervention",
   },
   {
     slug: "no-more-enabling",

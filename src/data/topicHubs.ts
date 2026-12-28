@@ -514,11 +514,11 @@ export const topicHubs: TopicHub[] = [
       },
       {
         heading: "When something happens at home",
-        body: "Finding drugs in the house, discovering theft, or hearing a threat can leave you shaken. You don’t have to settle a disagreement about what happened before asking for help. If anyone is in immediate danger, seek emergency help first.",
+        body: "Finding drugs in the house, discovering theft, or hearing a threat can leave you shaken. You don’t have to settle a disagreement about what happened before asking for help.",
       },
       {
         heading: "Who can help if the situation is getting worse?",
-        body: "In an emergency, contact emergency services. If the situation is getting worse but it’s not an emergency, you can talk with Sober Helpline, Matt, or Freedom Interventions about what’s happening at home and what to do next.",
+        body: "Emergencies call for emergency help. If the situation is getting worse but it’s not an emergency, you can talk with Sober Helpline, Matt, or Freedom Interventions about what’s happening at home and what to do next.",
       },
     ],
   },

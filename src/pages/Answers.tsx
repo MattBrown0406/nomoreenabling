@@ -122,7 +122,7 @@ export default function Answers() {
                   Short answers for families who need the next right step.
                 </h1>
                 <p className="mt-6 max-w-3xl text-lg text-muted-foreground md:text-xl">
-                  This page turns No More Enabling into an answer library for families and search engines. Start with the question closest to what is happening today, then move into the guide, assessment, or support path that fits.
+                  Should I pay my adult child’s rent? What can I say when my spouse refuses help? Pick the question closest to what’s happening at home. Each answer includes a step you can take.
                 </p>
                 <div className="mt-8 flex flex-col flex-wrap gap-3 sm:flex-row [&>a]:h-auto [&>a]:min-h-11 [&>a]:whitespace-normal [&>a]:py-3 [&>a]:text-center">
                   <Button asChild size="lg">
@@ -276,8 +276,8 @@ export default function Answers() {
                   <p className="text-sm font-semibold text-foreground">Next step</p>
                   <p className="mt-1 text-sm text-muted-foreground">{answer.nextStep}</p>
                 </div>
-                <Link to={answerDetailPath(answer)} className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary">
-                  Open answer page
+                <Link to={answerDetailPath(answer)} aria-label={`Read the full answer: ${answer.question}`} className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary">
+                  Read the full answer
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </article>

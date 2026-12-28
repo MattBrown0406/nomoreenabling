@@ -55,7 +55,7 @@ const BridgeButton = ({
 
   if (isExternalHref(href)) {
     return (
-      <Button variant={variant} size="lg" asChild>
+      <Button variant={variant} size="lg" className="min-h-11 h-auto min-w-0 whitespace-normal py-3 px-4 text-center" asChild>
         <a href={trackedHref} target="_blank" rel="noreferrer" onClick={trackClick}>
           {content}
         </a>
@@ -64,7 +64,7 @@ const BridgeButton = ({
   }
 
   return (
-    <Button variant={variant} size="lg" asChild>
+    <Button variant={variant} size="lg" className="min-h-11 h-auto min-w-0 whitespace-normal py-3 px-4 text-center" asChild>
       <Link to={trackedHref} onClick={trackClick}>{content}</Link>
     </Button>
   );
@@ -127,7 +127,7 @@ export default function SupportBridge() {
                 <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-3xl">
                   {offer.description}
                 </p>
-                <div className="mt-8 flex flex-col sm:flex-row gap-3">
+                <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
                   <BridgeButton href={offer.primaryHref} offerSlug={offer.slug} placement="hero_primary">{offer.primaryLabel}</BridgeButton>
                   <BridgeButton href={offer.secondaryHref} offerSlug={offer.slug} placement="hero_secondary" variant="outline">{offer.secondaryLabel}</BridgeButton>
                 </div>
@@ -195,7 +195,7 @@ export default function SupportBridge() {
                 <p className="text-muted-foreground">
                   If you’re unsure where to begin, try the family assessment. Think about one recent situation and what you’d like to handle differently next time.
                 </p>
-                <div className="mt-6 flex flex-col sm:flex-row gap-3">
+                <div className="mt-6 flex flex-col sm:flex-row sm:flex-wrap gap-3">
                   <BridgeButton href={offer.primaryHref} offerSlug={offer.slug} placement="final_primary">{offer.primaryLabel}</BridgeButton>
                   <BridgeButton href="/family-situation-assessment" offerSlug={offer.slug} placement="final_assessment" variant="outline">Retake the assessment</BridgeButton>
                 </div>
