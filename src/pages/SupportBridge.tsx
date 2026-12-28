@@ -193,7 +193,7 @@ export default function SupportBridge() {
               </div>
               <div>
                 <p className="text-muted-foreground">
-                  This page exists so No More Enabling readers do not jump from an article straight into the wrong offer. If this route fits, take the next step. If it does not, use the assessment and get rerouted.
+                  If you’re unsure where to begin, try the family assessment. Think about one recent situation and what you’d like to handle differently next time.
                 </p>
                 <div className="mt-6 flex flex-col sm:flex-row gap-3">
                   <BridgeButton href={offer.primaryHref} offerSlug={offer.slug} placement="final_primary">{offer.primaryLabel}</BridgeButton>

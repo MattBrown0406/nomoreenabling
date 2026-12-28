@@ -157,9 +157,9 @@ export const supportOffers: SupportOffer[] = [
     slug: "no-more-enabling",
     name: "No More Enabling",
     eyebrow: "Family guides and tools",
-    headline: "The SEO engine and family decision hub",
+    headline: "Helping vs. enabling a loved one",
     description:
-      "No More Enabling is the education engine: it attracts families through search, helps them name the pattern, and routes them to the right business or next step.",
+      "Explore family guides on helping without enabling, setting boundaries around money and housing, and talking with a loved one who refuses treatment.",
     bestFor: [
       "Families who are still trying to understand what is happening",
       "Readers who need article-based education before taking action",
