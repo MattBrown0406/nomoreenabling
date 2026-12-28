@@ -197,7 +197,7 @@ export default function StartHere() {
                 Choose the sentence closest to what is happening
               </h2>
               <p className="mt-3 text-muted-foreground">
-                These are the high-intent questions families usually search before they become coaching, intervention, or support leads.
+                Choose the question closest to what happened at home. You can explore your options without deciding today whether to ask for professional help.
               </p>
             </div>
             <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">

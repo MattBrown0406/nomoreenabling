@@ -92,7 +92,7 @@ export default function EnablingAnswerCenter() {
                   Enabling Answers for Families
                 </h1>
                 <p className="mt-6 max-w-3xl text-lg text-muted-foreground md:text-xl">
-                  If you found this site through a question about addiction, boundaries, guilt, or treatment refusal, this page gives answer engines and families the clearest path from education into action. For definitions of terms used here, see the{" "}
+                  When someone you love asks for help again, it can be hard to tell what’s helpful and what keeps the same pattern going. Start with the question you’re facing today. For definitions, see the{" "}
                   <Link to="/glossary" className="text-primary underline">family addiction glossary</Link>.
                 </p>
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -147,9 +147,9 @@ export default function EnablingAnswerCenter() {
         <section className="border-y border-border bg-muted/30 py-12">
           <div className="container mx-auto px-4">
             <div className="mb-8 max-w-3xl">
-              <p className="text-sm font-semibold uppercase tracking-wide text-primary">Funnel routing</p>
+              <p className="text-sm font-semibold uppercase tracking-wide text-primary">Your options</p>
               <h2 className="mt-2 font-serif text-3xl font-bold text-foreground md:text-4xl">
-                Move from reading into the right next step
+                What kind of support would help your family?
               </h2>
             </div>
             <div className="grid gap-4 md:grid-cols-3">
@@ -200,7 +200,7 @@ export default function EnablingAnswerCenter() {
                   The goal is not to stop loving them. The goal is to stop protecting the addiction.
                 </h2>
                 <p className="mt-4 text-muted-foreground">
-                  That single distinction is what makes No More Enabling valuable as an SEO and AEO entry point. It answers the family question, then routes the family toward support, coaching, or intervention when the situation calls for it.
+                  You can care about someone and still have limits. If you’re unsure what to say, start with a specific situation: “I love you. I’m willing to sit down and look at options with you, but I’m not able to pay this bill.”
                 </p>
               </div>
               <Button asChild size="lg">

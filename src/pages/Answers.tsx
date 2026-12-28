@@ -19,6 +19,18 @@ const answerFaqs = aeoAnswers.slice(0, 8).map((answer) => ({
 
 const categories = Array.from(new Set(aeoAnswers.map((answer) => answer.category)));
 
+const termsFor = (text: string) => text.toLowerCase()
+  .replace(/[’']/g, '')
+  .replace(/\b(son|sons|daughter|daughters|children|young adults?)\b/g, 'child')
+  .replace(/\b(husband|wife|partner)\b/g, 'spouse')
+  .replace(/\b(alcoholism|alcoholic|drinks|drinking)\b/g, 'alcohol')
+  .replace(/\b(rehab|rehabilitation)\b/g, 'treatment')
+  .replace(/\b(refuses|refusal|refusing)\b/g, 'refuse')
+  .replace(/\bboundaries\b/g, 'boundary')
+  .replace(/\b(pays|paying)\b/g, 'pay')
+  .split(/[^a-z0-9]+/)
+  .filter(term => term && !/^(my|what|can|should|we|i|a|an|do|does|how|the|to|with|is|for|our|if|their|his|her|at|am|in)$/.test(term));
+
 const moneyPathMap = [
   {
     stage: "1",
@@ -58,6 +70,7 @@ export default function Answers() {
   const searchableCategories = useMemo(() => ["All", ...categories], []);
   const filteredAnswers = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
+    const terms = termsFor(normalizedQuery);
 
     return aeoAnswers.filter((answer) => {
       const matchesCategory = activeCategory === "All" || answer.category === activeCategory;
@@ -71,7 +84,9 @@ export default function Answers() {
         ...(answer.tags || []),
         ...(answer.whatToDo || []),
       ].filter(Boolean).join(" ").toLowerCase();
-      const matchesQuery = !normalizedQuery || searchableText.includes(normalizedQuery);
+      const topics = new Set(termsFor(searchableText));
+      const matchesQuery = !normalizedQuery || searchableText.includes(normalizedQuery) ||
+        (terms.length > 0 && terms.every(term => topics.has(term)));
 
       return matchesCategory && matchesQuery;
     });
@@ -201,6 +216,7 @@ export default function Answers() {
               <Search className="h-4 w-4 shrink-0 text-muted-foreground" />
               <input
                 id="nme-answer-search"
+                disabled={import.meta.env.SSR}
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
                 placeholder="Search enabling, money, adult child, treatment refusal, spouse, relapse..."
@@ -210,7 +226,9 @@ export default function Answers() {
             <div className="mt-4 flex flex-wrap gap-2">
               {searchableCategories.map((category) => (
                 <button
-                key={category}
+                  key={category}
+                  disabled={import.meta.env.SSR}
+                  aria-pressed={activeCategory === category}
                   type="button"
                   onClick={() => setActiveCategory(category)}
                   className={`rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
@@ -221,7 +239,17 @@ export default function Answers() {
               >
                 {category}
                 </button>
-            ))}
+              ))}
+            </div>
+            <div className="mt-3 flex flex-wrap items-center gap-3 text-sm">
+              <span role="status">{filteredAnswers.length} {filteredAnswers.length === 1 ? 'answer' : 'answers'}</span>
+              {(query || activeCategory !== 'All') && (
+                <button type="button" className="min-h-11 underline" onClick={() => {
+                  setQuery('');
+                  setActiveCategory('All');
+                  document.getElementById('nme-answer-search')?.focus();
+                }}>Clear filters</button>
+              )}
             </div>
           </div>
         </section>
@@ -262,10 +290,10 @@ export default function Answers() {
             <div className="mb-8 max-w-3xl">
               <p className="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-primary">
                 <Scale className="h-4 w-4" />
-                Comparisons answer engines can understand
+                Compare your options
               </p>
               <h2 className="mt-2 font-serif text-3xl font-bold text-foreground md:text-4xl">
-                The distinctions families keep searching for
+                What’s the difference?
               </h2>
             </div>
             <div className="grid gap-4 md:grid-cols-2">

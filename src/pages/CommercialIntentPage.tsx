@@ -18,7 +18,7 @@ import mattHeadshot from "@/assets/matt-brown-headshot.jpeg";
 
 const urgencyLabels = {
   urgent: "Safety-sensitive",
-  high: "High-intent",
+  high: "Family guidance",
   steady: "Planning support",
 };
 
@@ -232,7 +232,7 @@ export default function CommercialIntentPage({ pageSlug }: CommercialIntentPageP
                 </div>
                 <h2 className="font-serif text-2xl font-bold text-foreground mt-3">Do not wait for the next crisis to build the plan</h2>
                 <p className="mt-3 text-sm text-muted-foreground">
-                  If this page describes your family, the useful next move is to share enough context for Matt to understand the pattern and route the situation.
+                  Tell Matt what happened most recently and what decision you’re facing. You don’t have to explain your whole family history.
                 </p>
                 <Button className="w-full mt-5" asChild>
                   <a href="#consultation-form" onClick={() => trackPageCta(`Sidebar ${primaryCtaLabel.toLowerCase()}`, "#consultation-form")}>
@@ -257,10 +257,10 @@ export default function CommercialIntentPage({ pageSlug }: CommercialIntentPageP
               submitLabel="Send private request"
             />
             <div className="rounded-2xl border border-border bg-card p-6">
-              <p className="text-sm uppercase tracking-wide text-primary font-medium">Lead quality signal</p>
-              <h2 className="font-serif text-2xl font-bold text-foreground mt-2">Why this page exists</h2>
+              <p className="text-sm uppercase tracking-wide text-primary font-medium">Your request</p>
+              <h2 className="font-serif text-2xl font-bold text-foreground mt-2">What would you like help with?</h2>
               <p className="mt-3 text-muted-foreground">
-                Searches like this usually come from people closer to action. The form captures the concern, urgency, source page, and lead intent so follow-up can prioritize the families most likely to need coaching or intervention support.
+                You might start with one question, like “What can I say the next time they ask for money?” Your request includes your concern, how urgent it feels, the page you came from and the type of support associated with it. That helps Matt understand what you’re asking about.
               </p>
             </div>
           </div>

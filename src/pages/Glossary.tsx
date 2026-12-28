@@ -34,7 +34,7 @@ export default function Glossary() {
               Addiction family terms, explained plainly.
             </h1>
             <p className="mt-6 max-w-3xl text-lg text-muted-foreground md:text-xl">
-              These definitions help families and answer engines understand the language behind No More Enabling: enabling, boundaries, codependency, treatment refusal, intervention, and recovery support.
+              What’s the difference between helping and enabling? What does a boundary sound like? Look up these terms and others you may hear when a loved one refuses treatment or starts recovery.
             </p>
           </div>
         </section>

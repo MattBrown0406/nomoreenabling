@@ -917,7 +917,7 @@ const ArticlePage = () => {
                   <div className="sticky top-24 z-20 mb-8 lg:hidden">
                     <ArticleStickyCTA
                       title="Choose your next step"
-                      description="If this article sounds like your family, use the short assessment to route the situation before the next hard conversation."
+                      description="If this sounds familiar, try the short assessment to sort out what you want to address in your next family conversation."
                       primaryLabel="Take the family assessment"
                       primaryHref="/family-situation-assessment"
                       secondaryLabel={primaryCta.label}

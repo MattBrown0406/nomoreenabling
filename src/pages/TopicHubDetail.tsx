@@ -170,7 +170,7 @@ export default function TopicHubDetail() {
             )}
 
             <section className="rounded-2xl border border-border bg-card p-6">
-              <p className="text-sm uppercase tracking-wide text-primary font-medium">Pillar guide</p>
+              <p className="text-sm uppercase tracking-wide text-primary font-medium">Family guide</p>
               <h2 className="font-serif text-3xl font-bold text-foreground mt-2">{hub.shortTitle} guidance for families affected by addiction</h2>
               <p className="mt-4 text-muted-foreground">{hub.searchIntent}</p>
               <div className="mt-6 space-y-6">
@@ -193,7 +193,7 @@ export default function TopicHubDetail() {
 
             <section className="rounded-2xl border border-border bg-card p-6">
               <p className="text-sm uppercase tracking-wide text-primary font-medium">Questions this hub answers</p>
-              <h2 className="font-serif text-2xl font-bold text-foreground mt-2">Common searches families bring here</h2>
+              <h2 className="font-serif text-2xl font-bold text-foreground mt-2">Related family concerns</h2>
               <div className="mt-5 grid gap-3 sm:grid-cols-2">
                 {hub.keyQuestions.map((question) => (
                   <div key={question} className="rounded-xl bg-secondary/40 p-4">

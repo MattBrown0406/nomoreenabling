@@ -46,7 +46,7 @@ const CommercialIntentCTA = ({ page, source, articleSlug, hubSlug, compact = fal
           <ClipboardList className="h-5 w-5" />
         </div>
         <div className="min-w-0">
-          <p className="text-sm uppercase tracking-wide text-primary font-medium">High-intent next step</p>
+          <p className="text-sm uppercase tracking-wide text-primary font-medium">Support for your family</p>
           <h2 className={`font-serif font-bold text-foreground mt-2 ${compact ? "text-2xl" : "text-2xl md:text-3xl"}`}>
             {page.title}
           </h2>
