@@ -136,6 +136,8 @@ export default function SupportBridge() {
               <div className="rounded-2xl border border-primary/20 bg-card p-6">
                 <p className="text-sm uppercase tracking-wide text-primary font-medium">Why this route fits</p>
                 <p className="mt-3 text-muted-foreground">{offer.whyItFits}</p>
+                <h3 className="mt-5 font-semibold text-foreground">{faqs[1].question}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{faqs[1].answer}</p>
               </div>
             </div>
           </div>
