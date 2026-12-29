@@ -1,3 +1,4 @@
+import bringingUpPastImage from "@/assets/bringing-up-the-past-in-recovery-how-families-talk-about-old-hurts.jpg.asset.json";
 import enablingAfterRehabImage from "@/assets/enabling-after-rehab-slipping-back-into-old-habits-family-guide.jpg.asset.json";
 import addictionFamilyCommunicationImage from "@/assets/addiction-family-communication.jpg";
 import holdLimitsPushesBackImage from "@/assets/hold-limits-addicted-pushes-back.jpg";
@@ -239,6 +240,20 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "bringing-up-the-past-in-recovery-how-families-talk-about-old-hurts",
+    title: "Bringing Up the Past in Recovery: How Families Talk About Old Hurts Without Derailing Progress",
+    excerpt: "Is bringing up the past in recovery helpful or harmful? Learn when and how families can talk about old hurts honestly, without blame or staying silent.",
+    category: "Recovery",
+    categories: ["Recovery", "Communication", "Enabling"],
+    readTime: "6 min read",
+    date: "December 29, 2026",
+    image: bringingUpPastImage.url,
+    slug: "bringing-up-the-past-in-recovery-how-families-talk-about-old-hurts",
+    metaTitle: "Bringing Up the Past in Recovery: Talking About Old Hurts",
+    metaDescription: "Is bringing up the past in recovery helpful or harmful? Learn when and how families can talk about old hurts honestly, without blame or staying silent.",
+  },
+
   {
     id: "enabling-after-rehab-slipping-back-into-old-habits-family-guide",
     title: "Enabling After Rehab: How to Catch Yourself Slipping Back Into Old Habits",
