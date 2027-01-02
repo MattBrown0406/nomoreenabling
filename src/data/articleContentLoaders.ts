@@ -1,6 +1,7 @@
 export type ArticleContentModule = { default: string };
 
 export const articleContentLoaders: Record<string, () => Promise<ArticleContentModule>> = {
+  "enabling-prescription-drug-abuse-how-families-keep-the-pills-coming": () => import("./article-content/enabling-prescription-drug-abuse-how-families-keep-the-pills-coming"),
   "bringing-up-the-past-in-recovery-how-families-talk-about-old-hurts": () => import("./article-content/bringing-up-the-past-in-recovery-how-families-talk-about-old-hurts"),
   "enabling-after-rehab-slipping-back-into-old-habits-family-guide": () => import("./article-content/enabling-after-rehab-slipping-back-into-old-habits-family-guide"),
   "respecting-loved-ones-privacy-in-recovery-what-families-dont-need-to-know": () => import("./article-content/respecting-loved-ones-privacy-in-recovery-what-families-dont-need-to-know"),

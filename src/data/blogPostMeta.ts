@@ -1,3 +1,4 @@
+import prescriptionEnablingImage from "@/assets/enabling-prescription-drug-abuse-how-families-keep-the-pills-coming.jpg.asset.json";
 import bringingUpPastImage from "@/assets/bringing-up-the-past-in-recovery-how-families-talk-about-old-hurts.jpg.asset.json";
 import enablingAfterRehabImage from "@/assets/enabling-after-rehab-slipping-back-into-old-habits-family-guide.jpg.asset.json";
 import addictionFamilyCommunicationImage from "@/assets/addiction-family-communication.jpg";
@@ -240,6 +241,19 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  {
+    id: "enabling-prescription-drug-abuse-how-families-keep-the-pills-coming",
+    title: "Enabling Prescription Drug Abuse: The Quiet Ways Families Keep the Pills Coming (and How to Stop)",
+    excerpt: "Enabling prescription drug abuse often looks like love: sharing pills, picking up refills, covering for them. Learn the signs and how families can stop safely.",
+    category: "Enabling",
+    categories: ["Enabling", "Addiction", "Boundaries"],
+    readTime: "6 min read",
+    date: "January 2, 2027",
+    image: prescriptionEnablingImage.url,
+    slug: "enabling-prescription-drug-abuse-how-families-keep-the-pills-coming",
+    metaTitle: "Enabling Prescription Drug Abuse: How Families Can Stop",
+    metaDescription: "Enabling prescription drug abuse often looks like love: sharing pills, picking up refills, covering for them. Learn the signs and how families can stop safely.",
+  },
   {
     id: "bringing-up-the-past-in-recovery-how-families-talk-about-old-hurts",
     title: "Bringing Up the Past in Recovery: How Families Talk About Old Hurts Without Derailing Progress",

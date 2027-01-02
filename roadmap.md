@@ -5,6 +5,9 @@
 
 # Article publication
 
+- [x] Prepare the January 2 prescription enabling article and symbolic illustration.
+- [x] Verify the January 2 article on desktop and mobile in preview without publishing.
+
 - [x] Prepare the December 29 bringing-up-the-past article and symbolic illustration.
 - [x] Verify the December 29 article on desktop and mobile in preview without publishing.
 
